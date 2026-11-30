@@ -1,0 +1,150 @@
+# Menu
+
+`<md-menu>` · `<md-menu-item>` · `<md-sub-menu>`
+
+![preview](./preview.png)
+
+> Menus with sub-menus and a tertiary “pink” variant.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/menu/md-menu.js"></script>
+```
+
+```js
+import './src/components/menu/md-menu.js';
+```
+
+Also registers: `focus-ring`, `ripple` (used inside the shadow DOM).
+
+## API
+
+### `<md-menu>`
+
+Class `MdMenu`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `anchor` | `anchor` | String |  |  |
+| `positioning` | `positioning` | String | `'popover'` |  |
+| `quick` | `quick` | Boolean |  | ✓ |
+| `has-overflow` | `hasOverflow` | Boolean |  | ✓ |
+| `open` | `open` | Boolean |  | ✓ |
+| `x-offset` | `xOffset` | Number | `0` |  |
+| `y-offset` | `yOffset` | Number | `0` |  |
+| `typeahead-delay` | `typeaheadDelay` | Number | `200` |  |
+| `anchor-corner` | `anchorCorner` | String | `'end-start'` |  |
+| `menu-corner` | `menuCorner` | String | `'start-start'` |  |
+| `stay-open-on-outside-click` | `stayOpenOnOutsideClick` | Boolean |  | ✓ |
+| `stay-open-on-focusout` | `stayOpenOnFocusout` | Boolean |  | ✓ |
+| `skip-restore-focus` | `skipRestoreFocus` | Boolean |  | ✓ |
+| `default-focus` | `defaultFocus` | String | `'first-item'` |  |
+| `variant` | `variant` | String |  | ✓ |
+| `match-anchor-width` | `matchAnchorWidth` | Boolean |  |  |
+| `clamp-width` | `clampWidth` | Boolean |  |  |
+| `role` | `role` | String | `'menu'` |  |
+
+**Other properties:** `anchorElement`, `items`, `surfaceElement`
+
+**Methods:** `show()`, `close()`
+
+**Events:** `opening`, `opened`, `closing`, `closed`
+
+**Slots:** `(default)`
+
+**CSS parts:** `menu`
+
+### `<md-menu-item>`
+
+Class `MdMenuItem`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `disabled` | `disabled` | Boolean |  | ✓ |
+| `type` | `type` | String | `'menuitem'` | ✓ |
+| `href` | `href` | String |  | ✓ |
+| `target` | `target` | String |  | ✓ |
+| `keep-open` | `keepOpen` | Boolean |  | ✓ |
+| `selected` | `selected` | Boolean |  | ✓ |
+| `typeahead-text` | `typeaheadText` | String |  |  |
+
+**Other properties:** `isMenuItem`
+
+**Methods:** `focus()`
+
+**Events:** `close-menu`
+
+**Slots:** `start`, `overline`, `headline`, `supporting-text`, `trailing-supporting-text`, `end`, `(default)`
+
+**CSS parts:** `item`, `ripple`, `focus-ring`
+
+### `<md-sub-menu>`
+
+Class `MdSubMenu`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `anchor-corner` | `anchorCorner` | String | `'start-end'` |  |
+| `menu-corner` | `menuCorner` | String | `'start-start'` |  |
+| `hover-open-delay` | `hoverOpenDelay` | Number | `400` |  |
+| `hover-close-delay` | `hoverCloseDelay` | Number | `400` |  |
+
+**Other properties:** `isSubMenu`, `item`, `menu`
+
+**Methods:** `show()`, `close()`
+
+**Slots:** `item`, `menu`
+
+## CSS custom properties
+
+<details><summary>15 tokens</summary>
+
+- `--md-menu-container-color`
+- `--md-menu-container-shadow`
+- `--md-menu-container-shape`
+- `--md-menu-item-container-height`
+- `--md-menu-item-container-shape`
+- `--md-menu-item-hover-color`
+- `--md-menu-item-icon-color`
+- `--md-menu-item-label-text-color`
+- `--md-menu-item-padding`
+- `--md-menu-item-selected-container-color`
+- `--md-menu-item-selected-label-text-color`
+- `--md-menu-item-supporting-text-color`
+- `--md-menu-max-width`
+- `--md-menu-min-width`
+- `--md-menu-z-index`
+
+</details>
+
+## Notes
+
+`anchor` is the id of the anchor element. Also: `open`, `positioning` (popover by default), `anchor-corner` (end-start), `menu-corner` (start-start), `x-offset`, `y-offset`, `quick`, `stay-open-on-outside-click`, `stay-open-on-focusout`, `skip-restore-focus`, `default-focus` (first-item), `typeahead-delay` (200 ms), `match-anchor-width`, `clamp-width`. Menus are positioned in the top layer and flip when space is short.
+
+## Examples
+
+Live demos: `index.html#/menus`
+
+### Menu
+
+```html
+<md-filled-button id="m1" onclick="menu1.open=!menu1.open">Menu</md-filled-button><md-menu id="menu1" anchor="m1"><md-menu-item><div slot="headline">Cut</div></md-menu-item><md-menu-item><div slot="headline">Copy</div></md-menu-item><md-sub-menu><md-menu-item slot="item"><div slot="headline">More</div></md-menu-item><md-menu slot="menu"><md-menu-item><div slot="headline">Sub A</div></md-menu-item></md-menu></md-sub-menu></md-menu>
+```
+
+### variant="pink"
+
+```html
+<md-filled-tonal-button id="m2" onclick="menu2.open=!menu2.open">Pink menu</md-filled-tonal-button><md-menu id="menu2" anchor="m2" variant="pink"><md-menu-item><div slot="headline">Share</div></md-menu-item><md-menu-item><div slot="headline">Rename</div></md-menu-item></md-menu>
+```
+
+### Split button
+
+```html
+<md-split-button><md-menu slot="menu"><md-menu-item><div slot="headline">Save as draft</div></md-menu-item><md-menu-item><div slot="headline">Schedule</div></md-menu-item></md-menu>Publish</md-split-button>
+```
+
+---
+<sub>Generated by `scripts/build-docs.mjs` from the sources and `index.html` — do not edit by hand.</sub>
