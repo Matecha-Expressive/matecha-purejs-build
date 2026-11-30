@@ -1,0 +1,4543 @@
+# matecha
+
+> Material 3 Expressive web components, API-compatible with @material/web 2.5.0 (same tag names, attributes, properties, events, slots, parts and --md-* tokens). Dependency-free; 86 custom elements; version 3.9.0.
+
+Load everything with one module script (`matecha-3.9.0-all.js`), or load a single component file such as `src/components/button/md-button.js`; each component imports its own dependencies. Theme with the global `MateCha` (setSeed, setDark, setVariant, toast) or plain --md-sys-color-* tokens. Machine-readable API: custom-elements.json.
+
+## Docs
+
+- [README](README.md): usage, layout, build commands
+- [Component index](src/components/README.md): every component with its elements
+- [custom-elements.json](custom-elements.json): Custom Elements Manifest (attributes, events, slots, parts, CSS properties)
+- [Demo catalogue](index.html): live examples for every component (#/<page-id>)
+
+## Actions
+
+- [button](src/components/button/README.md): <md-elevated-button> <md-filled-button> <md-filled-tonal-button> <md-outlined-button> <md-text-button> — Five button types, with icons, square shape and full-width block. Shapes morph on press.
+- [connected-button-group](src/components/connected-button-group/README.md): <md-connected-button> <md-connected-button-group> — Connected buttons: the selected item widens and reveals its label.
+- [fab](src/components/fab/README.md): <md-fab> <md-branded-fab> — FAB, small FAB, extended FAB and branded FAB.
+- [fab-menu](src/components/fab-menu/README.md): <md-fab-menu-item> <md-fab-menu> — A FAB that expands into staggered action pills.
+- [icon-button](src/components/icon-button/README.md): <md-icon-button> <md-filled-icon-button> <md-filled-tonal-icon-button> <md-outlined-icon-button> — Standard, filled, tonal and outlined icon buttons, plus toggle.
+- [split-button](src/components/split-button/README.md): <md-split-button> — A main action plus a chevron that toggles a slotted menu.
+- [toggle-button](src/components/toggle-button/README.md): <md-toggle-button> — Off is a pill, on is a rounded square. Pressing morphs the shape. New in 3.7.0.
+
+## Communication
+
+- [badge](src/components/badge/README.md): <md-badge> — Small status badges, with or without a value.
+- [dialog](src/components/dialog/README.md): <md-dialog> — Basic, fullscreen and stacked dialogs built on the native dialog element.
+- [loading-indicator](src/components/loading-indicator/README.md): <md-loading-indicator> — A morphing-shape loader. The motion follows the Material reference animation since 3.8.0.
+- [progress](src/components/progress/README.md): <md-linear-progress> <md-circular-progress> — Linear and circular, determinate or indeterminate, with wavy and thick options.
+- [pull-to-refresh](src/components/pull-to-refresh/README.md): <md-pull-to-refresh> — Wrap scrollable content; drag down at the top to refresh. New in 3.5.0.
+- [snackbar](src/components/snackbar/README.md): <md-snackbar> — Transient messages with a queue and a promise result.
+- [tooltip](src/components/tooltip/README.md): <md-tooltip> — Plain and rich tooltips attached with the for attribute.
+- [top-popup](src/components/top-popup/README.md): <md-top-popup> — A card that slides down from the top edge. Swipe up to dismiss. New in 3.5.0.
+
+## Containment
+
+- [avatar](src/components/avatar/README.md): <md-avatar> — Avatars with initials or icons and four tones.
+- [bottom-app-bar](src/components/bottom-app-bar/README.md): <md-bottom-app-bar> — Action buttons with a FAB slot. New in 3.7.0.
+- [bottom-sheet](src/components/bottom-sheet/README.md): <md-bottom-sheet> — Modal or standard sheets with a drag handle and partial or expanded heights. New in 3.7.0.
+- [card](src/components/card/README.md): <md-card> — Filled, elevated, outlined and tonal cards, optionally interactive.
+- [carousel](src/components/carousel/README.md): <md-carousel-item> <md-carousel> — Drag or swipe through items. Four layouts. New in 3.7.0.
+- [divider](src/components/divider/README.md): <md-divider> — A thin line that separates content.
+- [fab-toolbar](src/components/fab-toolbar/README.md): <md-toolbar-fab> <md-fab-toolbar> — Floating or standard pill toolbar with an optional fab slot.
+- [list](src/components/list/README.md): <md-item> <md-list-item> <md-list> — The layout primitive behind list items: leading, headline, supporting text and trailing content.
+- [menu](src/components/menu/README.md): <md-menu> <md-menu-item> <md-sub-menu> — Menus with sub-menus and a tertiary “pink” variant.
+- [swipe](src/components/swipe/README.md): <md-swipe-action> <md-swipe-item> — Filled, elevated, outlined and tonal cards, optionally interactive.
+- [toolbar](src/components/toolbar/README.md): <md-toolbar> — Floating or standard pill toolbar with an optional fab slot.
+- [top-app-bar](src/components/top-app-bar/README.md): <md-top-app-bar> — Top app bars in small, center-aligned, medium and large sizes, with a built-in circled back button.
+
+## Navigation
+
+- [navigation-bar](src/components/navigation-bar/README.md): <md-navigation-tab> <md-navigation-bar> — Bottom or side navigation with a pill indicator and badges.
+- [navigation-drawer](src/components/navigation-drawer/README.md): <md-navigation-drawer-item> <md-navigation-drawer-header> <md-navigation-drawer-divider> <md-navigation-drawer> — Modal or standard drawer with header, items and dividers.
+- [navigation-rail](src/components/navigation-rail/README.md): <md-navigation-rail-item> <md-navigation-rail> — A vertical navigation bar. Press the menu button to expand it from 96 px to full width; labels move inside the pill. New in 3.6.0.
+- [tabs](src/components/tabs/README.md): <md-primary-tab> <md-secondary-tab> <md-tabs> — Primary and secondary tabs.
+
+## Selection
+
+- [checkbox](src/components/checkbox/README.md): <md-checkbox> — Checked, unchecked, indeterminate and disabled.
+- [chip](src/components/chip/README.md): <md-assist-chip> <md-suggestion-chip> <md-filter-chip> <md-input-chip> <md-chip-set> — Assist, filter, input and suggestion chips in a chip set.
+- [date-picker](src/components/date-picker/README.md): <md-date-picker> — Pick a date from a calendar or type it in. Localised through Intl, with min and max. New in 3.8.0.
+- [radio](src/components/radio/README.md): <md-radio> — Radio buttons grouped by name.
+- [segmented-button](src/components/segmented-button/README.md): <md-segmented-button> <md-segmented-button-set> <md-outlined-segmented-button> <md-outlined-segmented-button-set> — Single or multi choice in a segmented set. md-outlined-* aliases exist.
+- [slider](src/components/slider/README.md): <md-slider> — Thick track, detached handle. Sizes, vertical and icon were added in 3.5.0.
+- [switch](src/components/switch/README.md): <md-switch> — A 52×32 pill with a spring thumb.
+- [switch-bar](src/components/switch-bar/README.md): <md-switch-bar> — A full-width main-switch pill; the whole bar toggles. New in 3.5.0.
+- [time-picker](src/components/time-picker/README.md): <md-time-picker> — Pick a time on a dial, with the keyboard or with a scroll wheel. Modal or inline, 12 or 24 hour. New in 3.8.0.
+
+## Text inputs
+
+- [field](src/components/field/README.md): <md-filled-field> <md-outlined-field> — Filled and outlined text fields, plus the low-level field elements.
+- [search-bar](src/components/search-bar/README.md): <md-search-bar> — A pill search bar and the expanded search view (3.5.0), docked or fullscreen.
+- [search-view](src/components/search-view/README.md): <md-search-view> — A pill search bar and the expanded search view (3.5.0), docked or fullscreen.
+- [select](src/components/select/README.md): <md-select-option> <md-filled-select> <md-outlined-select> — Filled and outlined select with options.
+- [text-field](src/components/text-field/README.md): <md-filled-text-field> <md-outlined-text-field> — Stacks filled text fields into one connected block. New in 3.7.0.
+- [text-field-group](src/components/text-field-group/README.md): <md-text-field-group> — Stacks filled text fields into one connected block. New in 3.7.0.
+
+## Foundations
+
+- [elevation](src/components/elevation/README.md): <md-elevation> — The primitives every component is built from.
+- [focus-ring](src/components/focus-ring/README.md): <md-focus-ring> — The primitives every component is built from.
+- [icon](src/components/icon/README.md): <md-icon> — Material Symbols Rounded via md-icon. Set window.MATECHA_NO_FONTS to skip the font.
+- [ripple](src/components/ripple/README.md): <md-ripple> — The primitives every component is built from.
+
+## Core
+
+- [src/core/mate-element.js](src/core/mate-element.js): MateElement reactive base class, defineElement, css``, BASE_CSS, MOTION
+- [src/core/tokens.js](src/core/tokens.js): design tokens, injectTokens(), MateCha (HCT dynamic colour engine)
+- [src/core/utils.js](src/core/utils.js): shared helpers (ticker, swipe controller, popup placement, SVG constants)
+- [src/all.js](src/all.js): imports every component and fills window.MateChaComponents
+
+## Optional
+
+- [llms-full.txt](llms-full.txt): this index plus every component README inlined
+- [Bundle](matecha-3.9.0-all.js): single-file build
+
+---
+
+# Avatar
+
+`<md-avatar>`
+
+> Avatars with initials or icons and four tones.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/avatar/md-avatar.js"></script>
+```
+
+```js
+import './src/components/avatar/md-avatar.js';
+```
+
+## API
+
+### `<md-avatar>`
+
+Class `MdAvatar`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `src` | `src` | String |  |  |
+| `alt` | `alt` | String |  |  |
+| `tone` | `tone` | String | `'primary'` | ✓ |
+
+**Slots:** `(default)`
+
+**CSS parts:** `image`
+
+## CSS custom properties
+
+<details><summary>2 tokens</summary>
+
+- `--md-avatar-size`
+- `--md-icon-size`
+
+</details>
+
+## Notes
+
+`tone`: purple (default) · lavender · pink · soft. `src` and `alt` show an image.
+
+## Examples
+
+Live demos: `index.html#/avatars`
+
+### Tones
+
+```html
+<md-avatar>AB</md-avatar><md-avatar tone="lavender">CD</md-avatar><md-avatar tone="pink">EF</md-avatar><md-avatar tone="soft"><md-icon>person</md-icon></md-avatar>
+```
+
+
+---
+
+# Badge
+
+`<md-badge>`
+
+> Small status badges, with or without a value.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/badge/md-badge.js"></script>
+```
+
+```js
+import './src/components/badge/md-badge.js';
+```
+
+## API
+
+### `<md-badge>`
+
+Class `MdBadge`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `value` | `value` | String |  | ✓ |
+| `floating` | `floating` | Boolean |  | ✓ |
+
+**CSS parts:** `label`
+
+## CSS custom properties
+
+<details><summary>2 tokens</summary>
+
+- `--md-badge-color`
+- `--md-badge-label-color`
+
+</details>
+
+## Examples
+
+Live demos: `index.html#/badges`
+
+### Badge
+
+```html
+<md-badge value="3"></md-badge><md-badge value="99+"></md-badge><md-badge></md-badge>
+```
+
+
+---
+
+# Bottom App Bar
+
+`<md-bottom-app-bar>`
+
+> Action buttons with a FAB slot. New in 3.7.0.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/bottom-app-bar/md-bottom-app-bar.js"></script>
+```
+
+```js
+import './src/components/bottom-app-bar/md-bottom-app-bar.js';
+```
+
+## API
+
+### `<md-bottom-app-bar>`
+
+Class `MdBottomAppBar`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `fab-position` | `fabPosition` | String | `'end'` | ✓ |
+| `fixed` | `fixed` | Boolean |  | ✓ |
+| `hide` | `hide` | Boolean |  | ✓ |
+| `hide-on-scroll` | `hideOnScroll` | Boolean |  | ✓ |
+| `scroll-target` | `scrollTarget` | String |  |  |
+
+**Slots:** `fab`, `(default)`
+
+**CSS parts:** `bar`
+
+## CSS custom properties
+
+<details><summary>3 tokens</summary>
+
+- `--md-bottom-app-bar-container-color`
+- `--md-bottom-app-bar-height`
+- `--md-bottom-app-bar-z-index`
+
+</details>
+
+## Notes
+
+`fab-position`: end (default) or center. `fixed` pins the bar to the viewport. `hide` slides it away, and `hide-on-scroll` with `scroll-target` does it automatically.
+
+## Examples
+
+Live demos: `index.html#/bottom-app-bar`
+
+### FAB at the end
+
+```html
+<md-bottom-app-bar style="width:100%"><md-icon-button><md-icon>search</md-icon></md-icon-button><md-icon-button><md-icon>delete</md-icon></md-icon-button><md-icon-button><md-icon>archive</md-icon></md-icon-button><md-fab slot="fab" size="small" aria-label="Add"><md-icon slot="icon">add</md-icon></md-fab></md-bottom-app-bar>
+```
+
+### FAB in the centre
+
+```html
+<md-bottom-app-bar fab-position="center" style="width:100%"><md-icon-button><md-icon>home</md-icon></md-icon-button><md-icon-button><md-icon>search</md-icon></md-icon-button><md-fab slot="fab" size="small" aria-label="Add"><md-icon slot="icon">add</md-icon></md-fab><md-icon-button><md-icon>favorite</md-icon></md-icon-button><md-icon-button><md-icon>settings</md-icon></md-icon-button></md-bottom-app-bar>
+```
+
+
+---
+
+# Bottom Sheet
+
+`<md-bottom-sheet>`
+
+> Modal or standard sheets with a drag handle and partial or expanded heights. New in 3.7.0.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/bottom-sheet/md-bottom-sheet.js"></script>
+```
+
+```js
+import './src/components/bottom-sheet/md-bottom-sheet.js';
+```
+
+## API
+
+### `<md-bottom-sheet>`
+
+Class `MdBottomSheet`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `open` | `open` | Boolean |  | ✓ |
+| `standard` | `standard` | Boolean |  | ✓ |
+| `expanded` | `expanded` | Boolean |  | ✓ |
+| `no-drag-handle` | `noDragHandle` | Boolean |  | ✓ |
+| `quick` | `quick` | Boolean |  | ✓ |
+| `return-value` | `returnValue` | String |  |  |
+
+**Methods:** `show()`, `close()`, `toggle()`
+
+**Events:** `cancel`, `open`, `opened`, `close`, `closed`
+
+**Slots:** `(default)`
+
+**CSS parts:** `root`, `scrim`, `sheet`, `drag-handle`, `content`
+
+## CSS custom properties
+
+<details><summary>10 tokens</summary>
+
+- `--md-bottom-sheet-container-color`
+- `--md-bottom-sheet-container-shadow`
+- `--md-bottom-sheet-container-shape`
+- `--md-bottom-sheet-expanded-gap`
+- `--md-bottom-sheet-handle-color`
+- `--md-bottom-sheet-max-width`
+- `--md-bottom-sheet-padding`
+- `--md-bottom-sheet-partial-height`
+- `--md-bottom-sheet-scrim-color`
+- `--md-bottom-sheet-z-index`
+
+</details>
+
+## Notes
+
+Attributes: `open`, `standard`, `expanded`, `no-drag-handle`, `quick`. Methods: `show()`, `close()`, `toggle()`. Events: `open`, `opened`, `close`, `closed`, `cancel`, `expand`, `collapse`. Any element with `dialog-action` closes the sheet. Tokens: `--md-bottom-sheet-container-color`, `-container-shape`, `-partial-height`, `-expanded-gap`, `-max-width`.
+
+## Examples
+
+Live demos: `index.html#/bottom-sheet`
+
+### Modal
+
+```html
+<md-filled-button onclick="bs1.show()">Open modal sheet</md-filled-button><md-bottom-sheet id="bs1"><div style="padding:0 24px 24px"><h3 style="margin:0 0 8px;font-weight:500">Share</h3><md-list flat><md-list-item><md-icon slot="start">link</md-icon><div slot="headline">Copy link</div></md-list-item><md-list-item><md-icon slot="start">mail</md-icon><div slot="headline">Email</div></md-list-item></md-list><md-text-button dialog-action="close">Close</md-text-button></div></md-bottom-sheet>
+```
+
+### Standard (no scrim)
+
+```html
+<md-outlined-button onclick="bs2.toggle()">Toggle standard sheet</md-outlined-button><md-bottom-sheet id="bs2" standard><div style="padding:0 24px 24px">Drag the handle up to expand, down to collapse or dismiss.</div></md-bottom-sheet>
+```
+
+
+---
+
+# Button
+
+`<md-elevated-button>` · `<md-filled-button>` · `<md-filled-tonal-button>` · `<md-outlined-button>` · `<md-text-button>`
+
+> Five button types, with icons, square shape and full-width block. Shapes morph on press.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/button/md-button.js"></script>
+```
+
+```js
+import './src/components/button/md-button.js';
+```
+
+Also registers: `elevation`, `focus-ring`, `ripple` (used inside the shadow DOM).
+
+## API
+
+### `<md-elevated-button>` · `<md-filled-button>` · `<md-filled-tonal-button>` · `<md-outlined-button>` · `<md-text-button>`
+
+Class `MdElevatedButton`, `MdFilledButton`, `MdFilledTonalButton`, `MdOutlinedButton`, `MdTextButton` — extends `MdButtonBase`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `disabled` | `disabled` | Boolean |  | ✓ |
+| `soft-disabled` | `softDisabled` | Boolean |  | ✓ |
+| `href` | `href` | String |  | ✓ |
+| `download` | `download` | String |  | ✓ |
+| `target` | `target` | String |  | ✓ |
+| `trailing-icon` | `trailingIcon` | Boolean |  | ✓ |
+| `has-icon` | `hasIcon` | Boolean |  | ✓ |
+| `type` | `type` | String | `'submit'` | ✓ |
+| `value` | `value` | String |  | ✓ |
+| `name` | `name` | String |  | ✓ |
+| `toggle` | `toggle` | Boolean |  | ✓ |
+| `selected` | `selected` | Boolean |  | ✓ |
+| `shape` | `shape` | String |  | ✓ |
+| `size` | `size` | String |  | ✓ |
+
+**Other properties:** `form`, `labels`
+
+**Methods:** `contentHTML()`, `focus()`, `blur()`, `click()`
+
+**Events:** `input`, `change`
+
+**Slots:** `icon`, `(default)`
+
+**CSS parts:** `button`, `focus-ring`, `elevation`, `ripple`
+
+## CSS custom properties
+
+<details><summary>85 tokens</summary>
+
+- `--md-block-button-height`
+- `--md-block-button-shape`
+- `--md-button-icon-size`
+- `--md-elevated-button-container-color`
+- `--md-elevated-button-container-height`
+- `--md-elevated-button-container-shape`
+- `--md-elevated-button-hover-state-layer-color`
+- `--md-elevated-button-icon-color`
+- `--md-elevated-button-label-text-color`
+- `--md-elevated-button-outline-color`
+- `--md-elevated-button-pressed-container-shape`
+- `--md-elevated-button-pressed-state-layer-color`
+- `--md-elevated-button-pressed-state-layer-opacity`
+- `--md-elevated-button-selected-container-color`
+- `--md-elevated-button-selected-container-shape`
+- `--md-elevated-button-selected-label-text-color`
+- `--md-elevated-button-selected-pressed-container-shape`
+- `--md-elevated-button-unselected-container-color`
+- `--md-elevated-button-unselected-label-text-color`
+- `--md-filled-button-container-color`
+- `--md-filled-button-container-height`
+- `--md-filled-button-container-shape`
+- `--md-filled-button-hover-state-layer-color`
+- `--md-filled-button-icon-color`
+- `--md-filled-button-label-text-color`
+- `--md-filled-button-outline-color`
+- `--md-filled-button-pressed-container-shape`
+- `--md-filled-button-pressed-state-layer-color`
+- `--md-filled-button-pressed-state-layer-opacity`
+- `--md-filled-button-selected-container-color`
+- `--md-filled-button-selected-container-shape`
+- `--md-filled-button-selected-label-text-color`
+- `--md-filled-button-selected-pressed-container-shape`
+- `--md-filled-button-unselected-container-color`
+- `--md-filled-button-unselected-label-text-color`
+- `--md-filled-tonal-button-container-color`
+- `--md-filled-tonal-button-container-height`
+- `--md-filled-tonal-button-container-shape`
+- `--md-filled-tonal-button-hover-state-layer-color`
+- `--md-filled-tonal-button-icon-color`
+- `--md-filled-tonal-button-label-text-color`
+- `--md-filled-tonal-button-outline-color`
+- `--md-filled-tonal-button-pressed-container-shape`
+- `--md-filled-tonal-button-pressed-state-layer-color`
+- `--md-filled-tonal-button-pressed-state-layer-opacity`
+- `--md-filled-tonal-button-selected-container-color`
+- `--md-filled-tonal-button-selected-container-shape`
+- `--md-filled-tonal-button-selected-label-text-color`
+- `--md-filled-tonal-button-selected-pressed-container-shape`
+- `--md-filled-tonal-button-unselected-container-color`
+- `--md-filled-tonal-button-unselected-label-text-color`
+- `--md-icon-size`
+- `--md-outlined-button-container-color`
+- `--md-outlined-button-container-height`
+- `--md-outlined-button-container-shape`
+- `--md-outlined-button-hover-state-layer-color`
+- `--md-outlined-button-icon-color`
+- `--md-outlined-button-label-text-color`
+- `--md-outlined-button-outline-color`
+- `--md-outlined-button-pressed-container-shape`
+- `--md-outlined-button-pressed-state-layer-color`
+- `--md-outlined-button-pressed-state-layer-opacity`
+- `--md-outlined-button-selected-container-color`
+- `--md-outlined-button-selected-container-shape`
+- `--md-outlined-button-selected-label-text-color`
+- `--md-outlined-button-selected-pressed-container-shape`
+- `--md-outlined-button-unselected-container-color`
+- `--md-outlined-button-unselected-label-text-color`
+- `--md-text-button-container-color`
+- `--md-text-button-container-height`
+- `--md-text-button-container-shape`
+- `--md-text-button-hover-state-layer-color`
+- `--md-text-button-icon-color`
+- `--md-text-button-label-text-color`
+- `--md-text-button-outline-color`
+- `--md-text-button-pressed-container-color`
+- `--md-text-button-pressed-container-shape`
+- `--md-text-button-pressed-state-layer-color`
+- `--md-text-button-pressed-state-layer-opacity`
+- `--md-text-button-selected-container-color`
+- `--md-text-button-selected-container-shape`
+- `--md-text-button-selected-label-text-color`
+- `--md-text-button-selected-pressed-container-shape`
+- `--md-text-button-unselected-container-color`
+- `--md-text-button-unselected-label-text-color`
+
+</details>
+
+## Notes
+
+`size` sets the height to 32 / 40 / 56 / 96 / 136 dp for every button, icon button and split button; padding, icon and label scale with it. `block` makes a button full width and 48 px high (`--md-block-button-height`). It is set automatically inside a `stacked` dialog.
+
+## Examples
+
+Live demos: `index.html#/buttons`
+
+### Types
+
+```html
+<md-elevated-button>Elevated</md-elevated-button><md-filled-button>Filled</md-filled-button><md-filled-tonal-button>Tonal</md-filled-tonal-button><md-outlined-button>Outlined</md-outlined-button><md-text-button>Text</md-text-button>
+```
+
+### Icon and disabled
+
+```html
+<md-filled-button><md-icon slot="icon">add</md-icon>Add</md-filled-button><md-outlined-button disabled>Disabled</md-outlined-button>
+```
+
+### shape="square"
+
+```html
+<md-filled-button shape="square">Square</md-filled-button><md-filled-tonal-button shape="square">Square</md-filled-tonal-button><md-outlined-button shape="square">Square</md-outlined-button>
+```
+
+### block (3.5.0)
+
+```html
+<md-filled-button block style="width:100%">Full width</md-filled-button><md-outlined-button block style="width:100%">Full width</md-outlined-button>
+```
+
+### Sizes xs to xl (3.7.0)
+
+```html
+<md-filled-button size="xs">XS</md-filled-button><md-filled-button size="s">S</md-filled-button><md-filled-button size="m">M</md-filled-button><md-filled-button size="l">L</md-filled-button><md-filled-button size="xl">XL</md-filled-button>
+```
+
+
+---
+
+# Card
+
+`<md-card>`
+
+> Filled, elevated, outlined and tonal cards, optionally interactive.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/card/md-card.js"></script>
+```
+
+```js
+import './src/components/card/md-card.js';
+```
+
+Also registers: `elevation`, `focus-ring`, `ripple` (used inside the shadow DOM).
+
+## API
+
+### `<md-card>`
+
+Class `MdCard`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `variant` | `variant` | String | `'filled'` | ✓ |
+| `interactive` | `interactive` | Boolean |  | ✓ |
+| `disabled` | `disabled` | Boolean |  | ✓ |
+| `href` | `href` | String |  | ✓ |
+| `swipe-open` | `swipeOpen` | Boolean |  | ✓ |
+| `tap-toggle` | `tapToggle` | Boolean |  |  |
+
+**Slots:** `swipe-actions`, `media`, `header`, `actions`, `(default)`
+
+**CSS parts:** `swipe`, `swipe-actions`, `container`, `ripple`, `focus-ring`
+
+## CSS custom properties
+
+<details><summary>4 tokens</summary>
+
+- `--md-card-container-color`
+- `--md-card-container-shape`
+- `--md-card-padding`
+- `--md-card-pressed-container-color`
+
+</details>
+
+## Examples
+
+Live demos: `index.html#/cards`
+
+### Variants
+
+```html
+<md-card variant="filled" style="padding:16px;width:180px">Filled</md-card><md-card variant="elevated" style="padding:16px;width:180px">Elevated</md-card><md-card variant="outlined" style="padding:16px;width:180px">Outlined</md-card><md-card variant="tonal" interactive style="padding:16px;width:180px">Tonal, interactive</md-card>
+```
+
+### Swipe actions (3.6.0)
+
+```html
+<md-card tap-toggle style="padding:16px;width:260px">Tap or swipe<md-swipe-action slot="swipe-actions" label="Delete" variant="error"><md-icon>delete</md-icon></md-swipe-action></md-card>
+```
+
+
+---
+
+# Carousel
+
+`<md-carousel-item>` · `<md-carousel>`
+
+> Drag or swipe through items. Four layouts. New in 3.7.0.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/carousel/md-carousel.js"></script>
+```
+
+```js
+import './src/components/carousel/md-carousel.js';
+```
+
+## API
+
+### `<md-carousel-item>`
+
+Class `MdCarouselItem`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `label` | `label` | String |  |  |
+
+**Slots:** `(default)`
+
+**CSS parts:** `item`
+
+### `<md-carousel>`
+
+Class `MdCarousel`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `variant` | `variant` | String | `'multi-browse'` | ✓ |
+| `active-index` | `activeIndex` | Number | `0` | ✓ |
+| `item-width` | `itemWidth` | Number | `200` |  |
+| `gap` | `gap` | Number | `8` |  |
+
+**Other properties:** `items`
+
+**Methods:** `next()`, `prev()`, `scrollToIndex()`
+
+**Events:** `change`
+
+**Slots:** `(default)`
+
+**CSS parts:** `track`
+
+## CSS custom properties
+
+<details><summary>4 tokens</summary>
+
+- `--md-carousel-height`
+- `--md-carousel-item-container-color`
+- `--md-carousel-item-pressed-shape`
+- `--md-carousel-item-shape`
+
+</details>
+
+## Notes
+
+`variant`: multi-browse · hero · uncontained · full-screen. Also `active-index`, `item-width` (uncontained, default 200) and `gap` (default 8). Methods: `next()`, `prev()`, `scrollToIndex(i)`. Event: `change` with `detail.index`. Items are `md-carousel-item` with a `label`; images fill the item.
+
+## Examples
+
+Live demos: `index.html#/carousel`
+
+### Multi-browse (default)
+
+```html
+<md-carousel variant="multi-browse" style="width:100%;height:200px"><md-carousel-item label="Item 1"><div style="background:var(--md-sys-color-primary-container);color:var(--md-sys-color-on-primary-container);display:grid;place-items:center;font-size:28px">1</div></md-carousel-item><md-carousel-item label="Item 2"><div style="background:var(--md-sys-color-secondary-container);color:var(--md-sys-color-on-secondary-container);display:grid;place-items:center;font-size:28px">2</div></md-carousel-item><md-carousel-item label="Item 3"><div style="background:var(--md-sys-color-tertiary-container);color:var(--md-sys-color-on-tertiary-container);display:grid;place-items:center;font-size:28px">3</div></md-carousel-item><md-carousel-item label="Item 4"><div style="background:var(--md-sys-color-primary-container);color:var(--md-sys-color-on-primary-container);display:grid;place-items:center;font-size:28px">4</div></md-carousel-item><md-carousel-item label="Item 5"><div style="background:var(--md-sys-color-secondary-container);color:var(--md-sys-color-on-secondary-container);display:grid;place-items:center;font-size:28px">5</div></md-carousel-item></md-carousel>
+```
+
+### Hero
+
+```html
+<md-carousel variant="hero" style="width:100%;height:200px"><md-carousel-item label="Item 1"><div style="background:var(--md-sys-color-primary-container);color:var(--md-sys-color-on-primary-container);display:grid;place-items:center;font-size:28px">1</div></md-carousel-item><md-carousel-item label="Item 2"><div style="background:var(--md-sys-color-secondary-container);color:var(--md-sys-color-on-secondary-container);display:grid;place-items:center;font-size:28px">2</div></md-carousel-item><md-carousel-item label="Item 3"><div style="background:var(--md-sys-color-tertiary-container);color:var(--md-sys-color-on-tertiary-container);display:grid;place-items:center;font-size:28px">3</div></md-carousel-item><md-carousel-item label="Item 4"><div style="background:var(--md-sys-color-primary-container);color:var(--md-sys-color-on-primary-container);display:grid;place-items:center;font-size:28px">4</div></md-carousel-item><md-carousel-item label="Item 5"><div style="background:var(--md-sys-color-secondary-container);color:var(--md-sys-color-on-secondary-container);display:grid;place-items:center;font-size:28px">5</div></md-carousel-item></md-carousel>
+```
+
+### Uncontained
+
+```html
+<md-carousel variant="uncontained" style="width:100%;height:200px" item-width="180"><md-carousel-item label="Item 1"><div style="background:var(--md-sys-color-primary-container);color:var(--md-sys-color-on-primary-container);display:grid;place-items:center;font-size:28px">1</div></md-carousel-item><md-carousel-item label="Item 2"><div style="background:var(--md-sys-color-secondary-container);color:var(--md-sys-color-on-secondary-container);display:grid;place-items:center;font-size:28px">2</div></md-carousel-item><md-carousel-item label="Item 3"><div style="background:var(--md-sys-color-tertiary-container);color:var(--md-sys-color-on-tertiary-container);display:grid;place-items:center;font-size:28px">3</div></md-carousel-item><md-carousel-item label="Item 4"><div style="background:var(--md-sys-color-primary-container);color:var(--md-sys-color-on-primary-container);display:grid;place-items:center;font-size:28px">4</div></md-carousel-item><md-carousel-item label="Item 5"><div style="background:var(--md-sys-color-secondary-container);color:var(--md-sys-color-on-secondary-container);display:grid;place-items:center;font-size:28px">5</div></md-carousel-item></md-carousel>
+```
+
+### Full-screen
+
+```html
+<md-carousel variant="full-screen" style="width:100%;height:200px"><md-carousel-item label="Item 1"><div style="background:var(--md-sys-color-primary-container);color:var(--md-sys-color-on-primary-container);display:grid;place-items:center;font-size:28px">1</div></md-carousel-item><md-carousel-item label="Item 2"><div style="background:var(--md-sys-color-secondary-container);color:var(--md-sys-color-on-secondary-container);display:grid;place-items:center;font-size:28px">2</div></md-carousel-item><md-carousel-item label="Item 3"><div style="background:var(--md-sys-color-tertiary-container);color:var(--md-sys-color-on-tertiary-container);display:grid;place-items:center;font-size:28px">3</div></md-carousel-item><md-carousel-item label="Item 4"><div style="background:var(--md-sys-color-primary-container);color:var(--md-sys-color-on-primary-container);display:grid;place-items:center;font-size:28px">4</div></md-carousel-item><md-carousel-item label="Item 5"><div style="background:var(--md-sys-color-secondary-container);color:var(--md-sys-color-on-secondary-container);display:grid;place-items:center;font-size:28px">5</div></md-carousel-item></md-carousel>
+```
+
+
+---
+
+# Checkbox
+
+`<md-checkbox>`
+
+> Checked, unchecked, indeterminate and disabled.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/checkbox/md-checkbox.js"></script>
+```
+
+```js
+import './src/components/checkbox/md-checkbox.js';
+```
+
+Also registers: `focus-ring`, `ripple` (used inside the shadow DOM).
+
+## API
+
+### `<md-checkbox>`
+
+Class `MdCheckbox` — extends `MdFormControl`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `checked` | `checked` | Boolean |  | ✓ |
+| `indeterminate` | `indeterminate` | Boolean |  | ✓ |
+| `disabled` | `disabled` | Boolean |  | ✓ |
+| `required` | `required` | Boolean |  | ✓ |
+| `error` | `error` | Boolean |  | ✓ |
+| `value` | `value` | String | `'on'` |  |
+| `name` | `name` | String |  | ✓ |
+
+**Other properties:** `form`, `labels`, `validity`, `validationMessage`, `willValidate`
+
+**Methods:** `checkValidity()`, `reportValidity()`, `setCustomValidity()`, `formDisabledCallback()`, `focus()`, `blur()`, `formResetCallback()`, `formStateRestoreCallback()`
+
+**CSS parts:** `focus-ring`
+
+## CSS custom properties
+
+<details><summary>6 tokens</summary>
+
+- `--md-checkbox-container-shape`
+- `--md-checkbox-container-size`
+- `--md-checkbox-outline-color`
+- `--md-checkbox-selected-container-color`
+- `--md-checkbox-selected-icon-color`
+- `--md-checkbox-state-layer-size`
+
+</details>
+
+## Examples
+
+Live demos: `index.html#/checkbox`
+
+### States
+
+```html
+<label><md-checkbox checked></md-checkbox> Checked</label><label><md-checkbox></md-checkbox> Unchecked</label><label><md-checkbox indeterminate></md-checkbox> Indeterminate</label><label><md-checkbox disabled></md-checkbox> Disabled</label>
+```
+
+
+---
+
+# Chip
+
+`<md-assist-chip>` · `<md-suggestion-chip>` · `<md-filter-chip>` · `<md-input-chip>` · `<md-chip-set>`
+
+> Assist, filter, input and suggestion chips in a chip set.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/chip/md-chip.js"></script>
+```
+
+```js
+import './src/components/chip/md-chip.js';
+```
+
+Also registers: `elevation`, `focus-ring`, `ripple` (used inside the shadow DOM).
+
+## API
+
+### `<md-assist-chip>` · `<md-suggestion-chip>`
+
+Class `MdAssistChip`, `MdSuggestionChip` — extends `MdChip`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `disabled` | `disabled` | Boolean |  | ✓ |
+| `soft-disabled` | `softDisabled` | Boolean |  | ✓ |
+| `always-focusable` | `alwaysFocusable` | Boolean |  | ✓ |
+| `label` | `label` | String |  | ✓ |
+| `elevated` | `elevated` | Boolean |  | ✓ |
+| `href` | `href` | String |  | ✓ |
+| `target` | `target` | String |  | ✓ |
+| `download` | `download` | String |  |  |
+| `has-icon` | `hasIcon` | Boolean |  | ✓ |
+
+**Methods:** `actionHTML()`, `setTabbable()`, `focus()`, `blur()`
+
+**Events:** `remove`
+
+**Slots:** `icon`, `label`, `remove-button`, `(default)`
+
+**CSS parts:** `container`, `focus-ring`, `elevation`, `action`, `ripple`, `label`, `remove-button`
+
+### `<md-filter-chip>`
+
+Class `MdFilterChip` — extends `MdChip`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `disabled` | `disabled` | Boolean |  | ✓ |
+| `soft-disabled` | `softDisabled` | Boolean |  | ✓ |
+| `always-focusable` | `alwaysFocusable` | Boolean |  | ✓ |
+| `label` | `label` | String |  | ✓ |
+| `elevated` | `elevated` | Boolean |  | ✓ |
+| `href` | `href` | String |  | ✓ |
+| `target` | `target` | String |  | ✓ |
+| `download` | `download` | String |  |  |
+| `has-icon` | `hasIcon` | Boolean |  | ✓ |
+| `selected` | `selected` | Boolean |  | ✓ |
+| `removable` | `removable` | Boolean |  | ✓ |
+| `has-selected-icon` | `hasSelectedIcon` | Boolean |  | ✓ |
+
+**Other properties:** `isRemovable`
+
+**Methods:** `actionHTML()`, `setTabbable()`, `focus()`, `blur()`
+
+**Events:** `remove`, `input`, `change`
+
+**Slots:** `icon`, `label`, `remove-button`, `(default)`, `selected-icon`
+
+**CSS parts:** `container`, `focus-ring`, `elevation`, `action`, `ripple`, `label`, `remove-button`
+
+### `<md-input-chip>`
+
+Class `MdInputChip` — extends `MdChip`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `disabled` | `disabled` | Boolean |  | ✓ |
+| `soft-disabled` | `softDisabled` | Boolean |  | ✓ |
+| `always-focusable` | `alwaysFocusable` | Boolean |  | ✓ |
+| `label` | `label` | String |  | ✓ |
+| `elevated` | `elevated` | Boolean |  | ✓ |
+| `href` | `href` | String |  | ✓ |
+| `target` | `target` | String |  | ✓ |
+| `download` | `download` | String |  |  |
+| `has-icon` | `hasIcon` | Boolean |  | ✓ |
+| `selected` | `selected` | Boolean |  | ✓ |
+| `remove-only` | `removeOnly` | Boolean |  | ✓ |
+| `avatar` | `avatar` | Boolean |  | ✓ |
+
+**Methods:** `actionHTML()`, `setTabbable()`, `focus()`, `blur()`
+
+**Events:** `remove`, `input`, `change`
+
+**Slots:** `icon`, `label`, `remove-button`, `(default)`
+
+**CSS parts:** `container`, `focus-ring`, `elevation`, `action`, `ripple`, `label`, `remove-button`
+
+### `<md-chip-set>`
+
+Class `MdChipSet`
+
+**Other properties:** `chips`
+
+**Slots:** `(default)`
+
+## CSS custom properties
+
+<details><summary>16 tokens</summary>
+
+- `--md-chip-container-color`
+- `--md-chip-container-height`
+- `--md-chip-container-shape`
+- `--md-chip-elevated-container-color`
+- `--md-chip-icon-color`
+- `--md-chip-icon-size`
+- `--md-chip-label-text-color`
+- `--md-chip-outline-color`
+- `--md-chip-outline-width`
+- `--md-chip-pressed-container-shape`
+- `--md-filter-chip-selected-container-color`
+- `--md-filter-chip-selected-label-text-color`
+- `--md-icon-size`
+- `--md-input-chip-avatar-shape`
+- `--md-input-chip-selected-container-color`
+- `--md-input-chip-selected-label-text-color`
+
+</details>
+
+## Examples
+
+Live demos: `index.html#/chips`
+
+### Chip set
+
+```html
+<md-chip-set><md-assist-chip label="Assist"><md-icon slot="icon">event</md-icon></md-assist-chip><md-filter-chip label="Filter" selected></md-filter-chip><md-filter-chip label="Filter"></md-filter-chip><md-input-chip label="Input" removable></md-input-chip><md-suggestion-chip label="Suggestion"></md-suggestion-chip></md-chip-set>
+```
+
+
+---
+
+# Connected Button Group
+
+`<md-connected-button>` · `<md-connected-button-group>`
+
+> Connected buttons: the selected item widens and reveals its label.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/connected-button-group/md-connected-button-group.js"></script>
+```
+
+```js
+import './src/components/connected-button-group/md-connected-button-group.js';
+```
+
+Also registers: `focus-ring`, `ripple` (used inside the shadow DOM).
+
+## API
+
+### `<md-connected-button>`
+
+Class `MdConnectedButton`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `selected` | `selected` | Boolean |  | ✓ |
+| `disabled` | `disabled` | Boolean |  | ✓ |
+| `value` | `value` | String |  | ✓ |
+| `label` | `label` | String |  |  |
+| `has-icon` | `hasIcon` | Boolean |  | ✓ |
+| `data-pos` | `pos` | String |  | ✓ |
+
+**Methods:** `focus()`
+
+**Slots:** `icon`, `(default)`
+
+**CSS parts:** `button`, `ripple`, `focus-ring`
+
+### `<md-connected-button-group>`
+
+Class `MdConnectedButtonGroup`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `multiple` | `multiple` | Boolean |  | ✓ |
+| `show-labels` | `showLabels` | Boolean |  | ✓ |
+
+**Other properties:** `buttons`, `value`
+
+**Events:** `change`, `input`
+
+**Slots:** `(default)`
+
+## CSS custom properties
+
+<details><summary>6 tokens</summary>
+
+- `--md-connected-button-container-color`
+- `--md-connected-button-container-height`
+- `--md-connected-button-label-text-color`
+- `--md-connected-button-selected-container-color`
+- `--md-connected-button-selected-label-text-color`
+- `--md-icon-size`
+
+</details>
+
+## Examples
+
+Live demos: `index.html#/connected-button-group`
+
+### Group
+
+```html
+<md-connected-button-group><md-connected-button selected>Day</md-connected-button><md-connected-button>Week</md-connected-button><md-connected-button>Month</md-connected-button></md-connected-button-group>
+```
+
+
+---
+
+# Date Picker
+
+`<md-date-picker>`
+
+> Pick a date from a calendar or type it in. Localised through Intl, with min and max. New in 3.8.0.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/date-picker/md-date-picker.js"></script>
+```
+
+```js
+import './src/components/date-picker/md-date-picker.js';
+```
+
+Also registers: `text-field` (used inside the shadow DOM).
+
+## API
+
+### `<md-date-picker>`
+
+Class `MdDatePicker` — extends `MdPickerBase`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `open` | `open` | Boolean |  | ✓ |
+| `inline` | `inline` | Boolean |  | ✓ |
+| `quick` | `quick` | Boolean |  | ✓ |
+| `locale` | `locale` | String |  |  |
+| `ok-label` | `okLabel` | String | `'OK'` |  |
+| `cancel-label` | `cancelLabel` | String | `'Cancel'` |  |
+| `value` | `value` | String |  |  |
+| `min` | `min` | String |  |  |
+| `max` | `max` | String |  |  |
+| `mode` | `mode` | String | `'calendar'` | ✓ |
+| `first-day` | `firstDay` | Number | `-1` |  |
+
+**Methods:** `init()`, `show()`, `close()`, `valid()`, `detail()`, `refresh()`, `sync()`, `opened()`
+
+**Events:** `cancel`, `change`, `open`, `opened`, `close`, `closed`, `input`
+
+**CSS parts:** `dialog`, `scrim`, `container`, `body`, `actions`
+
+## CSS custom properties
+
+<details><summary>1 tokens</summary>
+
+- `--md-picker-width`
+
+</details>
+
+## Notes
+
+`value` is `YYYY-MM-DD`; `min` and `max` use the same form and disable the days outside the range. `mode`: calendar (default) · input. Tapping the month label opens a year grid, and the pencil button switches to typing a date in the order of the locale. `first-day` (0 = Sunday) overrides the first weekday and `locale` the language. `inline`, `open`, `show()`, `close()`, `quick`, `ok-label` and `cancel-label` behave as on the time picker. Events: `input` while choosing, `change` on OK and cancelable `cancel`, with `detail.value` and `detail.date`. Tokens: the shared `--md-picker-*` tokens (container colour, shape, shadow, scrim colour, width and action colour).
+
+## Examples
+
+Live demos: `index.html#/date-picker`
+
+### Modal
+
+```html
+<md-filled-button onclick="dp1.show()"><md-icon slot="icon">calendar_month</md-icon>Pick a date</md-filled-button><md-date-picker id="dp1" value="2026-11-27" min="2026-01-01" max="2026-12-31" onchange="dpo.textContent=event.detail.value"></md-date-picker><code id="dpo">2026-11-27</code>
+```
+
+### Inline calendar
+
+```html
+<md-date-picker inline value="2026-11-27"></md-date-picker>
+```
+
+### Text input mode
+
+```html
+<md-date-picker inline mode="input" value="2026-11-27"></md-date-picker>
+```
+
+### Japanese locale, week starts on Monday
+
+```html
+<md-date-picker inline locale="ja" first-day="1" value="2026-11-27"></md-date-picker>
+```
+
+
+---
+
+# Dialog
+
+`<md-dialog>`
+
+> Basic, fullscreen and stacked dialogs built on the native dialog element.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/dialog/md-dialog.js"></script>
+```
+
+```js
+import './src/components/dialog/md-dialog.js';
+```
+
+## API
+
+### `<md-dialog>`
+
+Class `MdDialog`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `open` | `open` | Boolean |  | ✓ |
+| `quick` | `quick` | Boolean |  | ✓ |
+| `return-value` | `returnValue` | String |  |  |
+| `type` | `type` | String |  | ✓ |
+| `no-focus-trap` | `noFocusTrap` | Boolean |  | ✓ |
+| `fullscreen` | `fullscreen` | Boolean |  | ✓ |
+| `stacked` | `stacked` | Boolean |  | ✓ |
+
+**Other properties:** `dialogElement`
+
+**Methods:** `show()`, `close()`
+
+**Events:** `cancel`, `open`, `opened`, `close`, `closed`
+
+**Slots:** `icon`, `headline`, `content`, `actions`, `(default)`
+
+**CSS parts:** `dialog`, `scrim`, `container`, `headline`, `content`, `actions`
+
+## CSS custom properties
+
+<details><summary>11 tokens</summary>
+
+- `--md-dialog-container-color`
+- `--md-dialog-container-max-height`
+- `--md-dialog-container-max-width`
+- `--md-dialog-container-shadow`
+- `--md-dialog-container-shape`
+- `--md-dialog-container-width`
+- `--md-dialog-headline-color`
+- `--md-dialog-icon-color`
+- `--md-dialog-scrim-color`
+- `--md-dialog-supporting-text-color`
+- `--md-icon-size`
+
+</details>
+
+## Notes
+
+Also: `type` (alert for an alertdialog), `quick`, `no-focus-trap`, `return-value`; any element with `dialog-action` closes it. `stacked` centres the headline, sets the panel to `--md-dialog-container-width` and gives slotted buttons the `block` attribute.
+
+## Examples
+
+Live demos: `index.html#/dialogs`
+
+### Basic
+
+```html
+<md-filled-button onclick="dl1.show()">Open dialog</md-filled-button><md-dialog id="dl1"><div slot="headline">Discard draft?</div><form slot="content" method="dialog">Your changes will be lost.</form><div slot="actions"><md-text-button onclick="dl1.close()">Cancel</md-text-button><md-text-button onclick="dl1.close()">Discard</md-text-button></div></md-dialog>
+```
+
+### Fullscreen
+
+```html
+<md-outlined-button onclick="dl2.show()">Open fullscreen</md-outlined-button><md-dialog id="dl2" fullscreen><div slot="headline">Fullscreen</div><div slot="content">A full-screen slide-up dialog.</div><div slot="actions"><md-text-button onclick="dl2.close()">Close</md-text-button></div></md-dialog>
+```
+
+### Stacked (3.5.0)
+
+```html
+<md-outlined-button onclick="dl3.show()">Open stacked</md-outlined-button><md-dialog id="dl3" stacked><div slot="headline">Stacked</div><div slot="content">Vertical full-width actions.</div><div slot="actions"><md-filled-button onclick="dl3.close()">Confirm</md-filled-button><md-text-button onclick="dl3.close()">Cancel</md-text-button></div></md-dialog>
+```
+
+
+---
+
+# Divider
+
+`<md-divider>`
+
+> A thin line that separates content.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/divider/md-divider.js"></script>
+```
+
+```js
+import './src/components/divider/md-divider.js';
+```
+
+## API
+
+### `<md-divider>`
+
+Class `MdDivider`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `inset` | `inset` | Boolean |  | ✓ |
+| `inset-start` | `insetStart` | Boolean |  | ✓ |
+| `inset-end` | `insetEnd` | Boolean |  | ✓ |
+
+## CSS custom properties
+
+<details><summary>2 tokens</summary>
+
+- `--md-divider-color`
+- `--md-divider-thickness`
+
+</details>
+
+## Examples
+
+Live demos: `index.html#/divider`
+
+### Divider
+
+```html
+<div style="width:100%"><p>Above</p><md-divider></md-divider><p>Below</p></div>
+```
+
+
+---
+
+# Elevation
+
+`<md-elevation>`
+
+> The primitives every component is built from.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/elevation/md-elevation.js"></script>
+```
+
+```js
+import './src/components/elevation/md-elevation.js';
+```
+
+## API
+
+### `<md-elevation>`
+
+Class `MdElevation`
+
+## CSS custom properties
+
+<details><summary>2 tokens</summary>
+
+- `--md-elevation-level`
+- `--md-elevation-shadow-color`
+
+</details>
+
+## Notes
+
+`md-elevation` takes `inset`, `inset-start` and `inset-end`, and reads `--md-elevation-level`. `md-ripple` shows press feedback without a wave unless you add `wave`. `md-focus-ring` appears for keyboard focus only.
+
+## Examples
+
+Live demos: `index.html#/foundations`
+
+### Elevation and ripple
+
+```html
+<div style="position:relative;width:160px;height:96px;border-radius:16px;background:var(--scl);display:grid;place-items:center;--md-elevation-level:3"><md-elevation></md-elevation><md-ripple></md-ripple>Press me</div>
+```
+
+
+---
+
+# Fab
+
+`<md-fab>` · `<md-branded-fab>`
+
+> FAB, small FAB, extended FAB and branded FAB.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/fab/md-fab.js"></script>
+```
+
+```js
+import './src/components/fab/md-fab.js';
+```
+
+## API
+
+### `<md-fab>` · `<md-branded-fab>`
+
+Class `MdFab`, `MdBrandedFab` — extends `MdButtonBase`, `MdFabBase`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `disabled` | `disabled` | Boolean |  | ✓ |
+| `soft-disabled` | `softDisabled` | Boolean |  | ✓ |
+| `href` | `href` | String |  | ✓ |
+| `download` | `download` | String |  | ✓ |
+| `target` | `target` | String |  | ✓ |
+| `trailing-icon` | `trailingIcon` | Boolean |  | ✓ |
+| `has-icon` | `hasIcon` | Boolean |  | ✓ |
+| `type` | `type` | String | `'submit'` | ✓ |
+| `value` | `value` | String |  | ✓ |
+| `name` | `name` | String |  | ✓ |
+| `toggle` | `toggle` | Boolean |  | ✓ |
+| `selected` | `selected` | Boolean |  | ✓ |
+| `shape` | `shape` | String |  | ✓ |
+| `size` | `size` | String | `'medium'` | ✓ |
+| `variant` | `variant` | String | `'surface'` | ✓ |
+| `label` | `label` | String |  | ✓ |
+| `lowered` | `lowered` | Boolean |  | ✓ |
+
+**Other properties:** `form`, `labels`
+
+**Methods:** `contentHTML()`, `focus()`, `blur()`, `click()`
+
+**Events:** `input`, `change`
+
+**Slots:** `icon`, `(default)`, `icon-fallback`
+
+**CSS parts:** `button`, `focus-ring`, `elevation`, `ripple`
+
+## CSS custom properties
+
+<details><summary>7 tokens</summary>
+
+- `--md-fab-container-color`
+- `--md-fab-icon-color`
+- `--md-fab-primary-container-color`
+- `--md-fab-primary-icon-color`
+- `--md-fab-secondary-container-color`
+- `--md-fab-tertiary-container-color`
+- `--md-icon-size`
+
+</details>
+
+## Notes
+
+`size`: small · medium (default) · large. Add `label` for an extended FAB.
+
+## Examples
+
+Live demos: `index.html#/fab`
+
+### FABs
+
+```html
+<md-fab aria-label="Edit"><md-icon slot="icon">edit</md-icon></md-fab><md-fab size="small" aria-label="Edit"><md-icon slot="icon">edit</md-icon></md-fab><md-fab label="Compose"><md-icon slot="icon">edit</md-icon></md-fab><md-branded-fab aria-label="Brand"><md-icon slot="icon">palette</md-icon></md-branded-fab>
+```
+
+### Sizes
+
+```html
+<md-fab size="small" aria-label="Small"><md-icon slot="icon">add</md-icon></md-fab><md-fab size="medium" aria-label="Medium"><md-icon slot="icon">add</md-icon></md-fab><md-fab size="large" aria-label="Large"><md-icon slot="icon">add</md-icon></md-fab><md-branded-fab size="large" aria-label="Large brand"><md-icon slot="icon">palette</md-icon></md-branded-fab>
+```
+
+
+---
+
+# Fab Menu
+
+`<md-fab-menu-item>` · `<md-fab-menu>`
+
+> A FAB that expands into staggered action pills.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/fab-menu/md-fab-menu.js"></script>
+```
+
+```js
+import './src/components/fab-menu/md-fab-menu.js';
+```
+
+Also registers: `focus-ring`, `ripple` (used inside the shadow DOM).
+
+## API
+
+### `<md-fab-menu-item>`
+
+Class `MdFabMenuItem`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `disabled` | `disabled` | Boolean |  | ✓ |
+| `label` | `label` | String |  |  |
+| `href` | `href` | String |  | ✓ |
+| `has-icon` | `hasIcon` | Boolean |  | ✓ |
+
+**Methods:** `focus()`
+
+**Slots:** `icon`, `(default)`
+
+**CSS parts:** `button`
+
+### `<md-fab-menu>`
+
+Class `MdFabMenu`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `open` | `open` | Boolean |  | ✓ |
+| `label` | `label` | String |  |  |
+
+**Other properties:** `items`
+
+**Methods:** `show()`, `close()`, `toggle()`
+
+**Slots:** `icon`, `(default)`
+
+**CSS parts:** `items`, `trigger`
+
+## CSS custom properties
+
+<details><summary>6 tokens</summary>
+
+- `--md-fab-menu-collapsed-container-color`
+- `--md-fab-menu-container-color`
+- `--md-fab-menu-icon-color`
+- `--md-fab-menu-item-container-color`
+- `--md-fab-menu-item-label-text-color`
+- `--md-icon-size`
+
+</details>
+
+## Examples
+
+Live demos: `index.html#/fab-menu`
+
+### FAB menu
+
+```html
+<md-fab-menu><md-fab-menu-item label="Photo"><md-icon slot="icon">image</md-icon></md-fab-menu-item><md-fab-menu-item label="Note"><md-icon slot="icon">note</md-icon></md-fab-menu-item></md-fab-menu>
+```
+
+
+---
+
+# Fab Toolbar
+
+`<md-toolbar-fab>` · `<md-fab-toolbar>`
+
+> Floating or standard pill toolbar with an optional fab slot.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/fab-toolbar/md-fab-toolbar.js"></script>
+```
+
+```js
+import './src/components/fab-toolbar/md-fab-toolbar.js';
+```
+
+Also registers: `focus-ring`, `ripple` (used inside the shadow DOM).
+
+## API
+
+### `<md-toolbar-fab>`
+
+Class `MdToolbarFab`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `disabled` | `disabled` | Boolean |  | ✓ |
+| `vertical` | `vertical` | Boolean |  | ✓ |
+| `label` | `label` | String |  |  |
+
+**Methods:** `focus()`
+
+**Slots:** `(default)`
+
+**CSS parts:** `button`
+
+### `<md-fab-toolbar>`
+
+Class `MdFabToolbar`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `expanded` | `expanded` | Boolean |  | ✓ |
+| `horizontal` | `horizontal` | Boolean |  | ✓ |
+| `variant` | `variant` | String | `'vibrant'` | ✓ |
+| `auto-close` | `autoClose` | Boolean |  | ✓ |
+
+**Methods:** `toggle()`, `show()`, `close()`
+
+**Events:** `toggle`, `expanded-change`
+
+**Slots:** `fab`, `(default)`
+
+**CSS parts:** `toolbar`
+
+## CSS custom properties
+
+<details><summary>10 tokens</summary>
+
+- `--md-fab-toolbar-container-color`
+- `--md-fab-toolbar-icon-color`
+- `--md-icon-button-hover-icon-color`
+- `--md-icon-button-icon-color`
+- `--md-icon-button-pressed-container-color`
+- `--md-icon-button-pressed-icon-color`
+- `--md-icon-button-pressed-rotation`
+- `--md-icon-size`
+- `--md-toolbar-fab-container-color`
+- `--md-toolbar-fab-icon-color`
+
+</details>
+
+## Notes
+
+`variant`: vibrant · standard · primary · tertiary · surface · error. `vertical` lays it out as a column. Slots: default (actions) and `fab`. New in 3.8.0: `distribute` stretches the toolbar to its container and spaces the actions evenly, and `md-toolbar-fab` is the highlighted pill FAB that sits between the icons (it turns upright when the toolbar is `vertical`). Tokens: `--md-toolbar-fab-container-color`, `--md-toolbar-fab-icon-color`. To expand a FAB into a toolbar, see FAB toolbar.
+
+## Examples
+
+Live demos: `index.html#/toolbars`
+
+### Toolbar FAB (3.8.0)
+
+```html
+<md-toolbar><md-icon-button aria-label="Search"><md-icon>search</md-icon></md-icon-button><md-icon-button aria-label="Delete"><md-icon>delete</md-icon></md-icon-button><md-toolbar-fab label="Add"><md-icon>add</md-icon></md-toolbar-fab><md-icon-button aria-label="Archive"><md-icon>archive</md-icon></md-icon-button><md-icon-button aria-label="More"><md-icon>more_vert</md-icon></md-icon-button></md-toolbar><md-toolbar vertical><md-icon-button aria-label="Search"><md-icon>search</md-icon></md-icon-button><md-toolbar-fab label="Add"><md-icon>add</md-icon></md-toolbar-fab><md-icon-button aria-label="Delete"><md-icon>delete</md-icon></md-icon-button></md-toolbar>
+```
+
+### distribute (3.8.0)
+
+```html
+<md-toolbar distribute style="width:100%"><md-icon-button aria-label="Home"><md-icon>home</md-icon></md-icon-button><md-icon-button aria-label="Search"><md-icon>search</md-icon></md-icon-button><md-toolbar-fab label="Add"><md-icon>add</md-icon></md-toolbar-fab><md-icon-button aria-label="Favorites"><md-icon>favorite</md-icon></md-icon-button><md-icon-button aria-label="Settings"><md-icon>settings</md-icon></md-icon-button></md-toolbar>
+```
+
+### Vertical (opens upwards)
+
+```html
+<div style="width:100%;height:320px;display:flex;align-items:flex-end;justify-content:center"><md-fab-toolbar><md-fab slot="fab" variant="tertiary" aria-label="Add"><md-icon slot="icon">add</md-icon></md-fab><md-icon-button aria-label="Edit"><md-icon>edit</md-icon></md-icon-button><md-icon-button aria-label="Share"><md-icon>share</md-icon></md-icon-button><md-icon-button aria-label="Delete"><md-icon>delete</md-icon></md-icon-button></md-fab-toolbar></div>
+```
+
+### Horizontal
+
+```html
+<div style="width:100%;display:flex;justify-content:flex-end"><md-fab-toolbar horizontal><md-fab slot="fab" variant="tertiary" aria-label="Add"><md-icon slot="icon">add</md-icon></md-fab><md-icon-button aria-label="Edit"><md-icon>edit</md-icon></md-icon-button><md-icon-button aria-label="Share"><md-icon>share</md-icon></md-icon-button><md-icon-button aria-label="Delete"><md-icon>delete</md-icon></md-icon-button></md-fab-toolbar></div>
+```
+
+### Variants with auto-close
+
+```html
+<div style="width:100%;height:320px;display:flex;align-items:flex-end;justify-content:space-around"><md-fab-toolbar auto-close><md-fab slot="fab" variant="tertiary" aria-label="Add"><md-icon slot="icon">add</md-icon></md-fab><md-icon-button aria-label="Edit"><md-icon>edit</md-icon></md-icon-button><md-icon-button aria-label="Share"><md-icon>share</md-icon></md-icon-button><md-icon-button aria-label="Delete"><md-icon>delete</md-icon></md-icon-button></md-fab-toolbar><md-fab-toolbar auto-close variant="tonal"><md-fab slot="fab" variant="tertiary" aria-label="Add"><md-icon slot="icon">add</md-icon></md-fab><md-icon-button aria-label="Edit"><md-icon>edit</md-icon></md-icon-button><md-icon-button aria-label="Share"><md-icon>share</md-icon></md-icon-button><md-icon-button aria-label="Delete"><md-icon>delete</md-icon></md-icon-button></md-fab-toolbar><md-fab-toolbar auto-close variant="filled"><md-fab slot="fab" variant="tertiary" aria-label="Add"><md-icon slot="icon">add</md-icon></md-fab><md-icon-button aria-label="Edit"><md-icon>edit</md-icon></md-icon-button><md-icon-button aria-label="Share"><md-icon>share</md-icon></md-icon-button><md-icon-button aria-label="Delete"><md-icon>delete</md-icon></md-icon-button></md-fab-toolbar></div>
+```
+
+### Open from code
+
+```html
+<div style="width:100%;height:320px;display:flex;align-items:flex-end;justify-content:space-between"><md-outlined-button onclick="ft1.show()">Show toolbar</md-outlined-button><md-fab-toolbar id="ft1"><md-fab slot="fab" variant="tertiary" aria-label="Add"><md-icon slot="icon">add</md-icon></md-fab><md-icon-button aria-label="Edit"><md-icon>edit</md-icon></md-icon-button><md-icon-button aria-label="Share"><md-icon>share</md-icon></md-icon-button><md-icon-button aria-label="Delete"><md-icon>delete</md-icon></md-icon-button></md-fab-toolbar></div>
+```
+
+
+---
+
+# Field
+
+`<md-filled-field>` · `<md-outlined-field>`
+
+> Filled and outlined text fields, plus the low-level field elements.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/field/md-field.js"></script>
+```
+
+```js
+import './src/components/field/md-field.js';
+```
+
+## API
+
+### `<md-filled-field>` · `<md-outlined-field>`
+
+Class `MdFilledField`, `MdOutlinedField` — extends `MdFieldBase`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `disabled` | `disabled` | Boolean |  | ✓ |
+| `error` | `error` | Boolean |  | ✓ |
+| `focused` | `focused` | Boolean |  | ✓ |
+| `label` | `label` | String |  |  |
+| `populated` | `populated` | Boolean |  | ✓ |
+| `required` | `required` | Boolean |  | ✓ |
+| `resizable` | `resizable` | Boolean |  | ✓ |
+| `supporting-text` | `supportingText` | String |  |  |
+| `error-text` | `errorText` | String |  |  |
+| `count` | `count` | Number | `-1` |  |
+| `max` | `max` | Number | `-1` |  |
+| `has-start` | `hasStart` | Boolean |  | ✓ |
+| `has-end` | `hasEnd` | Boolean |  | ✓ |
+
+**Other properties:** `floated`
+
+**Methods:** `chrome()`, `reannounceError()`
+
+**Slots:** `start`, `end`, `(default)`
+
+**CSS parts:** `field`, `container`, `label`, `supporting`
+
+## CSS custom properties
+
+<details><summary>15 tokens</summary>
+
+- `--md-field-container-height`
+- `--md-field-focus-label-text-color`
+- `--md-field-icon-color`
+- `--md-field-input-text-color`
+- `--md-field-label-text-color`
+- `--md-field-min-width`
+- `--md-field-supporting-text-color`
+- `--md-filled-field-active-indicator-color`
+- `--md-filled-field-container-color`
+- `--md-filled-field-container-shape`
+- `--md-icon-size`
+- `--md-outlined-field-container-shape`
+- `--md-outlined-field-hover-outline-color`
+- `--md-outlined-field-outline-color`
+- `--md-outlined-field-outline-width`
+
+</details>
+
+## Examples
+
+Live demos: `index.html#/text-fields`
+
+### Fields
+
+```html
+<md-filled-field label="Field" populated style="width:220px"><span>Content</span></md-filled-field><md-outlined-field label="Field" populated style="width:220px"><span>Content</span></md-outlined-field>
+```
+
+
+---
+
+# Focus Ring
+
+`<md-focus-ring>`
+
+> The primitives every component is built from.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/focus-ring/md-focus-ring.js"></script>
+```
+
+```js
+import './src/components/focus-ring/md-focus-ring.js';
+```
+
+## API
+
+### `<md-focus-ring>`
+
+Class `MdFocusRing`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `visible` | `visible` | Boolean |  | ✓ |
+| `inward` | `inward` | Boolean |  | ✓ |
+
+## CSS custom properties
+
+<details><summary>3 tokens</summary>
+
+- `--md-focus-ring-color`
+- `--md-focus-ring-offset`
+- `--md-focus-ring-width`
+
+</details>
+
+## Notes
+
+`md-elevation` takes `inset`, `inset-start` and `inset-end`, and reads `--md-elevation-level`. `md-ripple` shows press feedback without a wave unless you add `wave`. `md-focus-ring` appears for keyboard focus only.
+
+## Examples
+
+Live demos: `index.html#/foundations`
+
+### Focus ring
+
+```html
+<button style="position:relative;padding:10px 18px;border-radius:12px;border:1px solid var(--ol);background:none;color:var(--fg);font:inherit">Reach with Tab<md-focus-ring></md-focus-ring></button>
+```
+
+
+---
+
+# Icon
+
+`<md-icon>`
+
+> Material Symbols Rounded via md-icon. Set window.MATECHA_NO_FONTS to skip the font.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/icon/md-icon.js"></script>
+```
+
+```js
+import './src/components/icon/md-icon.js';
+```
+
+## API
+
+### `<md-icon>`
+
+Class `MdIcon`
+
+**Slots:** `(default)`
+
+## CSS custom properties
+
+<details><summary>3 tokens</summary>
+
+- `--md-icon-fill`
+- `--md-icon-size`
+- `--md-icon-weight`
+
+</details>
+
+## Examples
+
+Live demos: `index.html#/icon`
+
+### Icons
+
+```html
+<md-icon>favorite</md-icon><md-icon>settings</md-icon><md-icon>rocket_launch</md-icon><md-icon>palette</md-icon>
+```
+
+
+---
+
+# Icon Button
+
+`<md-icon-button>` · `<md-filled-icon-button>` · `<md-filled-tonal-icon-button>` · `<md-outlined-icon-button>`
+
+> Standard, filled, tonal and outlined icon buttons, plus toggle.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/icon-button/md-icon-button.js"></script>
+```
+
+```js
+import './src/components/icon-button/md-icon-button.js';
+```
+
+## API
+
+### `<md-icon-button>` · `<md-filled-icon-button>` · `<md-filled-tonal-icon-button>` · `<md-outlined-icon-button>`
+
+Class `MdIconButton`, `MdFilledIconButton`, `MdFilledTonalIconButton`, `MdOutlinedIconButton` — extends `MdButtonBase`, `MdIconButtonBase`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `disabled` | `disabled` | Boolean |  | ✓ |
+| `soft-disabled` | `softDisabled` | Boolean |  | ✓ |
+| `href` | `href` | String |  | ✓ |
+| `download` | `download` | String |  | ✓ |
+| `target` | `target` | String |  | ✓ |
+| `trailing-icon` | `trailingIcon` | Boolean |  | ✓ |
+| `has-icon` | `hasIcon` | Boolean |  | ✓ |
+| `type` | `type` | String | `'submit'` | ✓ |
+| `value` | `value` | String |  | ✓ |
+| `name` | `name` | String |  | ✓ |
+| `toggle` | `toggle` | Boolean |  | ✓ |
+| `selected` | `selected` | Boolean |  | ✓ |
+| `shape` | `shape` | String |  | ✓ |
+| `size` | `size` | String |  | ✓ |
+| `flip-icon-in-rtl` | `flipIconInRtl` | Boolean |  | ✓ |
+| `aria-label-selected` | `ariaLabelSelected` | String |  |  |
+
+**Other properties:** `form`, `labels`
+
+**Methods:** `contentHTML()`, `focus()`, `blur()`, `click()`
+
+**Events:** `input`, `change`
+
+**Slots:** `icon`, `(default)`, `selected`
+
+**CSS parts:** `button`, `focus-ring`, `elevation`, `ripple`
+
+## CSS custom properties
+
+<details><summary>45 tokens</summary>
+
+- `--md-filled-icon-button-container-shape`
+- `--md-filled-icon-button-container-width`
+- `--md-filled-icon-button-icon-color`
+- `--md-filled-icon-button-pressed-container-shape`
+- `--md-filled-icon-button-pressed-state-layer-opacity`
+- `--md-filled-icon-button-selected-container-color`
+- `--md-filled-icon-button-selected-container-shape`
+- `--md-filled-icon-button-selected-icon-color`
+- `--md-filled-icon-button-selected-pressed-container-shape`
+- `--md-filled-icon-button-unselected-icon-color`
+- `--md-filled-tonal-icon-button-container-shape`
+- `--md-filled-tonal-icon-button-container-width`
+- `--md-filled-tonal-icon-button-icon-color`
+- `--md-filled-tonal-icon-button-pressed-container-shape`
+- `--md-filled-tonal-icon-button-pressed-state-layer-opacity`
+- `--md-filled-tonal-icon-button-selected-container-color`
+- `--md-filled-tonal-icon-button-selected-container-shape`
+- `--md-filled-tonal-icon-button-selected-icon-color`
+- `--md-filled-tonal-icon-button-selected-pressed-container-shape`
+- `--md-filled-tonal-icon-button-unselected-icon-color`
+- `--md-icon-button-container-shape`
+- `--md-icon-button-container-width`
+- `--md-icon-button-icon-color`
+- `--md-icon-button-icon-size`
+- `--md-icon-button-pressed-container-color`
+- `--md-icon-button-pressed-container-shape`
+- `--md-icon-button-pressed-rotation`
+- `--md-icon-button-pressed-state-layer-opacity`
+- `--md-icon-button-pressed-toggle-rotation`
+- `--md-icon-button-selected-container-color`
+- `--md-icon-button-selected-container-shape`
+- `--md-icon-button-selected-icon-color`
+- `--md-icon-button-selected-pressed-container-shape`
+- `--md-icon-button-unselected-icon-color`
+- `--md-icon-size`
+- `--md-outlined-icon-button-container-shape`
+- `--md-outlined-icon-button-container-width`
+- `--md-outlined-icon-button-icon-color`
+- `--md-outlined-icon-button-pressed-container-shape`
+- `--md-outlined-icon-button-pressed-state-layer-opacity`
+- `--md-outlined-icon-button-selected-container-color`
+- `--md-outlined-icon-button-selected-container-shape`
+- `--md-outlined-icon-button-selected-icon-color`
+- `--md-outlined-icon-button-selected-pressed-container-shape`
+- `--md-outlined-icon-button-unselected-icon-color`
+
+</details>
+
+## Examples
+
+Live demos: `index.html#/icon-buttons`
+
+### Variants
+
+```html
+<md-icon-button><md-icon>favorite</md-icon></md-icon-button><md-filled-icon-button><md-icon>favorite</md-icon></md-filled-icon-button><md-filled-tonal-icon-button><md-icon>favorite</md-icon></md-filled-tonal-icon-button><md-outlined-icon-button><md-icon>favorite</md-icon></md-outlined-icon-button><md-icon-button toggle><md-icon>star</md-icon><md-icon slot="selected">star</md-icon></md-icon-button>
+```
+
+### Sizes xs to xl (3.7.0)
+
+```html
+<md-filled-tonal-icon-button size="xs"><md-icon>favorite</md-icon></md-filled-tonal-icon-button><md-filled-tonal-icon-button size="s"><md-icon>favorite</md-icon></md-filled-tonal-icon-button><md-filled-tonal-icon-button size="m"><md-icon>favorite</md-icon></md-filled-tonal-icon-button><md-filled-tonal-icon-button size="l"><md-icon>favorite</md-icon></md-filled-tonal-icon-button><md-filled-tonal-icon-button size="xl"><md-icon>favorite</md-icon></md-filled-tonal-icon-button>
+```
+
+
+---
+
+# List
+
+`<md-item>` · `<md-list-item>` · `<md-list>`
+
+> The layout primitive behind list items: leading, headline, supporting text and trailing content.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/list/md-list.js"></script>
+```
+
+```js
+import './src/components/list/md-list.js';
+```
+
+Also registers: `focus-ring`, `ripple` (used inside the shadow DOM).
+
+## API
+
+### `<md-item>`
+
+Class `MdItem`
+
+**Slots:** `container`, `start`, `overline`, `headline`, `supporting-text`, `trailing-supporting-text`, `end`, `(default)`
+
+### `<md-list-item>`
+
+Class `MdListItem`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `type` | `type` | String | `'text'` | ✓ |
+| `href` | `href` | String |  | ✓ |
+| `target` | `target` | String |  | ✓ |
+| `disabled` | `disabled` | Boolean |  | ✓ |
+| `swipe-open` | `swipeOpen` | Boolean |  | ✓ |
+| `tap-toggle` | `tapToggle` | Boolean |  |  |
+
+**Other properties:** `isListItem`
+
+**Methods:** `focus()`
+
+**Slots:** `swipe-actions`, `start`, `overline`, `headline`, `supporting-text`, `trailing-supporting-text`, `end`, `(default)`
+
+**CSS parts:** `swipe`, `swipe-actions`, `item`, `ripple`, `focus-ring`
+
+### `<md-list>`
+
+Class `MdList`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `flat` | `flat` | Boolean |  | ✓ |
+
+**Other properties:** `items`
+
+**Methods:** `activateNextItem()`, `activatePreviousItem()`
+
+**Slots:** `(default)`
+
+## CSS custom properties
+
+<details><summary>7 tokens</summary>
+
+- `--md-item-padding`
+- `--md-list-container-color`
+- `--md-list-item-container-color`
+- `--md-list-item-container-shape`
+- `--md-list-item-padding`
+- `--md-list-item-pressed-container-color`
+- `--md-list-padding`
+
+</details>
+
+## Notes
+
+Slots: `start`, `overline`, `headline`, `supporting-text`, `trailing-supporting-text`, `end`, `container` and the default slot. `md-list-item` adds `type`, `href`, `target` and `disabled` on top.
+
+## Examples
+
+Live demos: `index.html#/item`
+
+### Slots
+
+```html
+<md-item style="width:100%"><div slot="overline">Overline</div><div slot="headline">Headline</div><div slot="supporting-text">Supporting text</div><md-icon slot="start">person</md-icon><div slot="end">100+</div></md-item>
+```
+
+### Grouped
+
+```html
+<md-list style="width:100%"><md-list-item><md-icon slot="start">person</md-icon><div slot="headline">Contacts</div><div slot="supporting-text">12 people</div></md-list-item><md-list-item><md-icon slot="start">folder</md-icon><div slot="headline">Files</div><div slot="supporting-text">340 items</div></md-list-item><md-list-item type="button"><md-icon slot="start">settings</md-icon><div slot="headline">Settings</div><md-icon slot="actions">chevron_right</md-icon></md-list-item></md-list>
+```
+
+### Flat
+
+```html
+<md-list flat style="width:100%"><md-list-item><div slot="headline">Flat A</div></md-list-item><md-divider></md-divider><md-list-item><div slot="headline">Flat B</div></md-list-item></md-list>
+```
+
+### Swipe actions (3.6.0)
+
+```html
+<md-list style="width:100%"><md-list-item tap-toggle><div slot="headline">Tap or swipe me</div><div slot="supporting-text">Reveals actions</div><md-swipe-action slot="swipe-actions" label="Archive" variant="tertiary"><md-icon>archive</md-icon></md-swipe-action><md-swipe-action slot="swipe-actions" label="Delete" variant="error"><md-icon>delete</md-icon></md-swipe-action></md-list-item><md-list-item><div slot="headline">Plain item</div></md-list-item></md-list>
+```
+
+
+---
+
+# Loading Indicator
+
+`<md-loading-indicator>`
+
+> A morphing-shape loader. The motion follows the Material reference animation since 3.8.0.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/loading-indicator/md-loading-indicator.js"></script>
+```
+
+```js
+import './src/components/loading-indicator/md-loading-indicator.js';
+```
+
+## API
+
+### `<md-loading-indicator>`
+
+Class `MdLoadingIndicator`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `contained` | `contained` | Boolean |  | ✓ |
+
+## CSS custom properties
+
+<details><summary>4 tokens</summary>
+
+- `--md-loading-indicator-active-indicator-color`
+- `--md-loading-indicator-contained-active-indicator-color`
+- `--md-loading-indicator-container-color`
+- `--md-loading-indicator-size`
+
+</details>
+
+## Notes
+
+3.8.0 re-times the loader from the Material reference video: it cycles through 7 shapes, spends 667 ms on each (a 4.67 s loop), turns about 139° per shape, and morphs with a quick spring that slightly overshoots. `contained` adds a rounded container, and `--md-loading-indicator-size` sets the size (default 48 px).
+
+## Examples
+
+Live demos: `index.html#/loading-indicator`
+
+### Loading indicator
+
+```html
+<md-loading-indicator></md-loading-indicator>
+```
+
+### Contained and sized
+
+```html
+<md-loading-indicator contained></md-loading-indicator><md-loading-indicator style="--md-loading-indicator-size:72px"></md-loading-indicator><md-loading-indicator contained style="--md-loading-indicator-size:96px"></md-loading-indicator>
+```
+
+
+---
+
+# Menu
+
+`<md-menu>` · `<md-menu-item>` · `<md-sub-menu>`
+
+> Menus with sub-menus and a tertiary “pink” variant.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/menu/md-menu.js"></script>
+```
+
+```js
+import './src/components/menu/md-menu.js';
+```
+
+Also registers: `focus-ring`, `ripple` (used inside the shadow DOM).
+
+## API
+
+### `<md-menu>`
+
+Class `MdMenu`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `anchor` | `anchor` | String |  |  |
+| `positioning` | `positioning` | String | `'popover'` |  |
+| `quick` | `quick` | Boolean |  | ✓ |
+| `has-overflow` | `hasOverflow` | Boolean |  | ✓ |
+| `open` | `open` | Boolean |  | ✓ |
+| `x-offset` | `xOffset` | Number | `0` |  |
+| `y-offset` | `yOffset` | Number | `0` |  |
+| `typeahead-delay` | `typeaheadDelay` | Number | `200` |  |
+| `anchor-corner` | `anchorCorner` | String | `'end-start'` |  |
+| `menu-corner` | `menuCorner` | String | `'start-start'` |  |
+| `stay-open-on-outside-click` | `stayOpenOnOutsideClick` | Boolean |  | ✓ |
+| `stay-open-on-focusout` | `stayOpenOnFocusout` | Boolean |  | ✓ |
+| `skip-restore-focus` | `skipRestoreFocus` | Boolean |  | ✓ |
+| `default-focus` | `defaultFocus` | String | `'first-item'` |  |
+| `variant` | `variant` | String |  | ✓ |
+| `match-anchor-width` | `matchAnchorWidth` | Boolean |  |  |
+| `clamp-width` | `clampWidth` | Boolean |  |  |
+| `role` | `role` | String | `'menu'` |  |
+
+**Other properties:** `anchorElement`, `items`, `surfaceElement`
+
+**Methods:** `show()`, `close()`
+
+**Events:** `opening`, `opened`, `closing`, `closed`
+
+**Slots:** `(default)`
+
+**CSS parts:** `menu`
+
+### `<md-menu-item>`
+
+Class `MdMenuItem`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `disabled` | `disabled` | Boolean |  | ✓ |
+| `type` | `type` | String | `'menuitem'` | ✓ |
+| `href` | `href` | String |  | ✓ |
+| `target` | `target` | String |  | ✓ |
+| `keep-open` | `keepOpen` | Boolean |  | ✓ |
+| `selected` | `selected` | Boolean |  | ✓ |
+| `typeahead-text` | `typeaheadText` | String |  |  |
+
+**Other properties:** `isMenuItem`
+
+**Methods:** `focus()`
+
+**Events:** `close-menu`
+
+**Slots:** `start`, `overline`, `headline`, `supporting-text`, `trailing-supporting-text`, `end`, `(default)`
+
+**CSS parts:** `item`, `ripple`, `focus-ring`
+
+### `<md-sub-menu>`
+
+Class `MdSubMenu`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `anchor-corner` | `anchorCorner` | String | `'start-end'` |  |
+| `menu-corner` | `menuCorner` | String | `'start-start'` |  |
+| `hover-open-delay` | `hoverOpenDelay` | Number | `400` |  |
+| `hover-close-delay` | `hoverCloseDelay` | Number | `400` |  |
+
+**Other properties:** `isSubMenu`, `item`, `menu`
+
+**Methods:** `show()`, `close()`
+
+**Slots:** `item`, `menu`
+
+## CSS custom properties
+
+<details><summary>15 tokens</summary>
+
+- `--md-menu-container-color`
+- `--md-menu-container-shadow`
+- `--md-menu-container-shape`
+- `--md-menu-item-container-height`
+- `--md-menu-item-container-shape`
+- `--md-menu-item-hover-color`
+- `--md-menu-item-icon-color`
+- `--md-menu-item-label-text-color`
+- `--md-menu-item-padding`
+- `--md-menu-item-selected-container-color`
+- `--md-menu-item-selected-label-text-color`
+- `--md-menu-item-supporting-text-color`
+- `--md-menu-max-width`
+- `--md-menu-min-width`
+- `--md-menu-z-index`
+
+</details>
+
+## Notes
+
+`anchor` is the id of the anchor element. Also: `open`, `positioning` (popover by default), `anchor-corner` (end-start), `menu-corner` (start-start), `x-offset`, `y-offset`, `quick`, `stay-open-on-outside-click`, `stay-open-on-focusout`, `skip-restore-focus`, `default-focus` (first-item), `typeahead-delay` (200 ms), `match-anchor-width`, `clamp-width`. Menus are positioned in the top layer and flip when space is short.
+
+## Examples
+
+Live demos: `index.html#/menus`
+
+### Menu
+
+```html
+<md-filled-button id="m1" onclick="menu1.open=!menu1.open">Menu</md-filled-button><md-menu id="menu1" anchor="m1"><md-menu-item><div slot="headline">Cut</div></md-menu-item><md-menu-item><div slot="headline">Copy</div></md-menu-item><md-sub-menu><md-menu-item slot="item"><div slot="headline">More</div></md-menu-item><md-menu slot="menu"><md-menu-item><div slot="headline">Sub A</div></md-menu-item></md-menu></md-sub-menu></md-menu>
+```
+
+### variant="pink"
+
+```html
+<md-filled-tonal-button id="m2" onclick="menu2.open=!menu2.open">Pink menu</md-filled-tonal-button><md-menu id="menu2" anchor="m2" variant="pink"><md-menu-item><div slot="headline">Share</div></md-menu-item><md-menu-item><div slot="headline">Rename</div></md-menu-item></md-menu>
+```
+
+### Split button
+
+```html
+<md-split-button><md-menu slot="menu"><md-menu-item><div slot="headline">Save as draft</div></md-menu-item><md-menu-item><div slot="headline">Schedule</div></md-menu-item></md-menu>Publish</md-split-button>
+```
+
+
+---
+
+# Navigation Bar
+
+`<md-navigation-tab>` · `<md-navigation-bar>`
+
+> Bottom or side navigation with a pill indicator and badges.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/navigation-bar/md-navigation-bar.js"></script>
+```
+
+```js
+import './src/components/navigation-bar/md-navigation-bar.js';
+```
+
+Also registers: `focus-ring`, `ripple` (used inside the shadow DOM).
+
+## API
+
+### `<md-navigation-tab>`
+
+Class `MdNavigationTab`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `active` | `active` | Boolean |  | ✓ |
+| `disabled` | `disabled` | Boolean |  | ✓ |
+| `hide-inactive-label` | `hideInactiveLabel` | Boolean |  | ✓ |
+| `label` | `label` | String |  |  |
+| `badge-value` | `badgeValue` | String |  |  |
+| `show-badge` | `showBadge` | Boolean |  | ✓ |
+| `href` | `href` | String |  | ✓ |
+| `horizontal` | `horizontal` | Boolean |  | ✓ |
+| `has-active-icon` | `hasActiveIcon` | Boolean |  | ✓ |
+
+**Other properties:** `isNavigationTab`
+
+**Methods:** `focus()`
+
+**Events:** `navigation-tab-interaction`
+
+**Slots:** `inactive-icon`, `active-icon`, `(default)`
+
+**CSS parts:** `button`, `focus-ring`, `ripple`
+
+### `<md-navigation-bar>`
+
+Class `MdNavigationBar`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `active-index` | `activeIndex` | Number | `0` | ✓ |
+| `hide-inactive-labels` | `hideInactiveLabels` | Boolean |  | ✓ |
+| `horizontal` | `horizontal` | Boolean |  | ✓ |
+
+**Other properties:** `tabs`, `activeTab`
+
+**Events:** `navigation-bar-activated`, `change`
+
+**Slots:** `(default)`
+
+**CSS parts:** `bar`
+
+## CSS custom properties
+
+<details><summary>7 tokens</summary>
+
+- `--md-icon-fill`
+- `--md-icon-size`
+- `--md-icon-weight`
+- `--md-navigation-bar-active-icon-color`
+- `--md-navigation-bar-active-indicator-color`
+- `--md-navigation-bar-container-color`
+- `--md-navigation-bar-label-text-color`
+
+</details>
+
+## Notes
+
+`horizontal` puts the label inside the pill (“Horizontal Wide Nav Bar”). Badges anchor to the icon (fixed in 3.6.0).
+
+## Examples
+
+Live demos: `index.html#/navigation-bar`
+
+### Navigation bar
+
+```html
+<md-navigation-bar style="width:100%"><md-navigation-tab label="Home" active><md-icon slot="inactive-icon">home</md-icon><md-icon slot="active-icon">home</md-icon></md-navigation-tab><md-navigation-tab label="Search"><md-icon slot="inactive-icon">search</md-icon><md-icon slot="active-icon">search</md-icon></md-navigation-tab><md-navigation-tab label="Library"><md-icon slot="inactive-icon">library_music</md-icon><md-icon slot="active-icon">library_music</md-icon></md-navigation-tab></md-navigation-bar>
+```
+
+### Horizontal (3.6.0)
+
+```html
+<md-navigation-bar horizontal style="width:100%"><md-navigation-tab label="Home" active><md-icon slot="inactive-icon">home</md-icon><md-icon slot="active-icon">home</md-icon></md-navigation-tab><md-navigation-tab label="Search"><md-icon slot="inactive-icon">search</md-icon><md-icon slot="active-icon">search</md-icon></md-navigation-tab><md-navigation-tab label="Library"><md-icon slot="inactive-icon">library_music</md-icon><md-icon slot="active-icon">library_music</md-icon></md-navigation-tab></md-navigation-bar>
+```
+
+
+---
+
+# Navigation Drawer
+
+`<md-navigation-drawer-item>` · `<md-navigation-drawer-header>` · `<md-navigation-drawer-divider>` · `<md-navigation-drawer>`
+
+> Modal or standard drawer with header, items and dividers.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/navigation-drawer/md-navigation-drawer.js"></script>
+```
+
+```js
+import './src/components/navigation-drawer/md-navigation-drawer.js';
+```
+
+Also registers: `focus-ring`, `ripple` (used inside the shadow DOM).
+
+## API
+
+### `<md-navigation-drawer-item>`
+
+Class `MdNavigationDrawerItem`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `active` | `active` | Boolean |  | ✓ |
+| `disabled` | `disabled` | Boolean |  | ✓ |
+| `href` | `href` | String |  | ✓ |
+| `label` | `label` | String |  |  |
+| `has-icon` | `hasIcon` | Boolean |  | ✓ |
+
+**Other properties:** `isDrawerItem`
+
+**Methods:** `focus()`
+
+**Slots:** `icon`, `badge`, `(default)`
+
+**CSS parts:** `item`
+
+### `<md-navigation-drawer-header>`
+
+Class `MdNavigationDrawerHeader`
+
+**Slots:** `(default)`
+
+### `<md-navigation-drawer-divider>`
+
+Class `MdNavigationDrawerDivider`
+
+### `<md-navigation-drawer>`
+
+Class `MdNavigationDrawer`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `open` | `open` | Boolean |  | ✓ |
+| `standard` | `standard` | Boolean |  | ✓ |
+| `keep-open` | `keepOpen` | Boolean |  | ✓ |
+| `pivot` | `pivot` | String |  |  |
+
+**Other properties:** `items`
+
+**Methods:** `show()`, `close()`, `toggle()`
+
+**Events:** `change`, `navigation-drawer-changed`
+
+**Slots:** `(default)`
+
+**CSS parts:** `scrim`, `panel`
+
+## CSS custom properties
+
+<details><summary>10 tokens</summary>
+
+- `--md-icon-fill`
+- `--md-icon-size`
+- `--md-icon-weight`
+- `--md-navigation-drawer-container-color`
+- `--md-navigation-drawer-item-active-container-color`
+- `--md-navigation-drawer-item-active-label-text-color`
+- `--md-navigation-drawer-item-label-text-color`
+- `--md-navigation-drawer-scrim-color`
+- `--md-navigation-drawer-width`
+- `--md-navigation-drawer-z-index`
+
+</details>
+
+## Notes
+
+`open` toggles the drawer. It is modal by default; `standard` makes it a persistent drawer and `keep-open` stops it closing on item click. Items take `label`, `href`, `active` and an `icon` slot.
+
+## Examples
+
+Live demos: `index.html#/navigation-drawer`
+
+### Drawer
+
+```html
+<md-filled-tonal-button onclick="drw.open=!drw.open">Toggle drawer</md-filled-tonal-button><md-navigation-drawer id="drw"><md-navigation-drawer-header>Matecha</md-navigation-drawer-header><md-navigation-drawer-item label="Inbox" active><md-icon slot="icon">inbox</md-icon></md-navigation-drawer-item><md-navigation-drawer-divider></md-navigation-drawer-divider><md-navigation-drawer-item label="Sent"><md-icon slot="icon">send</md-icon></md-navigation-drawer-item></md-navigation-drawer>
+```
+
+
+---
+
+# Navigation Rail
+
+`<md-navigation-rail-item>` · `<md-navigation-rail>`
+
+> A vertical navigation bar. Press the menu button to expand it from 96 px to full width; labels move inside the pill. New in 3.6.0.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/navigation-rail/md-navigation-rail.js"></script>
+```
+
+```js
+import './src/components/navigation-rail/md-navigation-rail.js';
+```
+
+Also registers: `icon-button` (used inside the shadow DOM).
+
+## API
+
+### `<md-navigation-rail-item>`
+
+Class `MdNavigationRailItem` — extends `MdNavigationTab`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `active` | `active` | Boolean |  | ✓ |
+| `disabled` | `disabled` | Boolean |  | ✓ |
+| `hide-inactive-label` | `hideInactiveLabel` | Boolean |  | ✓ |
+| `label` | `label` | String |  |  |
+| `badge-value` | `badgeValue` | String |  |  |
+| `show-badge` | `showBadge` | Boolean |  | ✓ |
+| `href` | `href` | String |  | ✓ |
+| `horizontal` | `horizontal` | Boolean |  | ✓ |
+| `has-active-icon` | `hasActiveIcon` | Boolean |  | ✓ |
+
+**Other properties:** `isNavigationTab`
+
+**Methods:** `focus()`
+
+**Events:** `navigation-tab-interaction`
+
+**Slots:** `inactive-icon`, `active-icon`, `(default)`
+
+**CSS parts:** `button`, `focus-ring`, `ripple`
+
+### `<md-navigation-rail>`
+
+Class `MdNavigationRail` — extends `MdNavigationBar`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `active-index` | `activeIndex` | Number | `0` | ✓ |
+| `hide-inactive-labels` | `hideInactiveLabels` | Boolean |  | ✓ |
+| `horizontal` | `horizontal` | Boolean |  | ✓ |
+| `expanded` | `expanded` | Boolean |  | ✓ |
+| `no-menu` | `noMenu` | Boolean |  | ✓ |
+| `item-align` | `itemAlign` | String | `'start'` | ✓ |
+
+**Other properties:** `tabs`, `activeTab`
+
+**Methods:** `toggle()`, `show()`, `collapse()`
+
+**Events:** `navigation-bar-activated`, `change`, `navigation-rail-toggle`
+
+**Slots:** `(default)`, `menu`, `fab`
+
+**CSS parts:** `bar`, `top`, `menu`, `fab`, `body`, `items`
+
+## CSS custom properties
+
+<details><summary>7 tokens</summary>
+
+- `--md-icon-button-pressed-rotation`
+- `--md-navigation-bar-active-icon-color`
+- `--md-navigation-bar-active-indicator-color`
+- `--md-navigation-rail-active-indicator-color`
+- `--md-navigation-rail-collapsed-width`
+- `--md-navigation-rail-container-color`
+- `--md-navigation-rail-expanded-width`
+
+</details>
+
+## Notes
+
+The built-in menu button toggles `expanded`; you can also call `toggle()`, `show()` or `collapse()`, or set `expanded`. Slots: `menu` (replaces the button), `fab` (becomes extended when expanded, using its `label`) and the items. Other attributes: `no-menu`, `item-align` (start | center | end). Cancelable event: `navigation-rail-toggle` with `detail.expanded`. Items take `label`, `badge-value`, `show-badge` and the same `inactive-icon` / `active-icon` slots as navigation tabs. Tokens: `--md-navigation-rail-collapsed-width`, `-expanded-width`.
+
+## Examples
+
+Live demos: `index.html#/navigation-rail`
+
+### Expandable rail
+
+```html
+<md-navigation-rail id="rail1" style="height:420px"><md-fab slot="fab" size="small" label="Create" aria-label="Create"><md-icon slot="icon">edit</md-icon></md-fab><md-navigation-rail-item label="Home" active><md-icon slot="inactive-icon">home</md-icon><md-icon slot="active-icon">home</md-icon></md-navigation-rail-item><md-navigation-rail-item label="Search"><md-icon slot="inactive-icon">search</md-icon><md-icon slot="active-icon">search</md-icon></md-navigation-rail-item><md-navigation-rail-item label="Library"><md-icon slot="inactive-icon">library_music</md-icon><md-icon slot="active-icon">library_music</md-icon></md-navigation-rail-item></md-navigation-rail>
+```
+
+### Start expanded, no menu button
+
+```html
+<md-navigation-rail expanded no-menu item-align="center" style="height:360px"><md-navigation-rail-item label="Inbox" active><md-icon slot="inactive-icon">inbox</md-icon><md-icon slot="active-icon">inbox</md-icon></md-navigation-rail-item><md-navigation-rail-item label="Sent"><md-icon slot="inactive-icon">send</md-icon><md-icon slot="active-icon">send</md-icon></md-navigation-rail-item><md-navigation-rail-item label="Trash"><md-icon slot="inactive-icon">delete</md-icon><md-icon slot="active-icon">delete</md-icon></md-navigation-rail-item></md-navigation-rail>
+```
+
+
+---
+
+# Progress
+
+`<md-linear-progress>` · `<md-circular-progress>`
+
+> Linear and circular, determinate or indeterminate, with wavy and thick options.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/progress/md-progress.js"></script>
+```
+
+```js
+import './src/components/progress/md-progress.js';
+```
+
+## API
+
+### `<md-linear-progress>`
+
+Class `MdLinearProgress` — extends `MdProgressBase`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `value` | `value` | Number | `0` | ✓ |
+| `max` | `max` | Number | `1` | ✓ |
+| `indeterminate` | `indeterminate` | Boolean |  | ✓ |
+| `four-color` | `fourColor` | Boolean |  | ✓ |
+| `wavy` | `wavy` | Boolean |  | ✓ |
+| `thick` | `thick` | Boolean |  | ✓ |
+| `buffer` | `buffer` | Number | `0` | ✓ |
+
+**CSS parts:** `progress`
+
+### `<md-circular-progress>`
+
+Class `MdCircularProgress` — extends `MdProgressBase`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `value` | `value` | Number | `0` | ✓ |
+| `max` | `max` | Number | `1` | ✓ |
+| `indeterminate` | `indeterminate` | Boolean |  | ✓ |
+| `four-color` | `fourColor` | Boolean |  | ✓ |
+| `wavy` | `wavy` | Boolean |  | ✓ |
+| `thick` | `thick` | Boolean |  | ✓ |
+
+**CSS parts:** `progress`
+
+## CSS custom properties
+
+<details><summary>6 tokens</summary>
+
+- `--md-circular-progress-active-indicator-color`
+- `--md-circular-progress-size`
+- `--md-circular-progress-track-color`
+- `--md-linear-progress-active-indicator-color`
+- `--md-linear-progress-buffer-color`
+- `--md-linear-progress-track-color`
+
+</details>
+
+## Notes
+
+`wavy` draws a wavy path; `thick` uses a 6.5 stroke instead of 3.5. Wavy animation stops under `prefers-reduced-motion`.
+
+## Examples
+
+Live demos: `index.html#/progress`
+
+### Linear
+
+```html
+<md-linear-progress value="0.6" class="sw"></md-linear-progress><md-linear-progress indeterminate class="sw"></md-linear-progress><md-linear-progress wavy thick value="0.5" class="sw"></md-linear-progress>
+```
+
+### Circular
+
+```html
+<md-circular-progress value="0.6"></md-circular-progress><md-circular-progress indeterminate></md-circular-progress><md-circular-progress wavy thick value="0.7"></md-circular-progress>
+```
+
+
+---
+
+# Pull To Refresh
+
+`<md-pull-to-refresh>`
+
+> Wrap scrollable content; drag down at the top to refresh. New in 3.5.0.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/pull-to-refresh/md-pull-to-refresh.js"></script>
+```
+
+```js
+import './src/components/pull-to-refresh/md-pull-to-refresh.js';
+```
+
+Also registers: `loading-indicator`, `progress` (used inside the shadow DOM).
+
+## API
+
+### `<md-pull-to-refresh>`
+
+Class `MdPullToRefresh`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `refreshing` | `refreshing` | Boolean |  | ✓ |
+| `threshold` | `threshold` | Number | `72` |  |
+| `variant` | `variant` | String | `'expressive'` | ✓ |
+| `disabled` | `disabled` | Boolean |  | ✓ |
+
+**Other properties:** `scroller`
+
+**Methods:** `refresh()`, `done()`
+
+**Events:** `pull-ready`, `refresh`
+
+**Slots:** `(default)`
+
+**CSS parts:** `indicator`, `scroller`, `content`
+
+## CSS custom properties
+
+<details><summary>7 tokens</summary>
+
+- `--md-circular-progress-active-indicator-color`
+- `--md-circular-progress-size`
+- `--md-circular-progress-track-color`
+- `--md-loading-indicator-size`
+- `--md-pull-to-refresh-container-color`
+- `--md-pull-to-refresh-container-shadow`
+- `--md-pull-to-refresh-indicator-color`
+
+</details>
+
+## Notes
+
+Attributes: `refreshing`, `disabled`, `threshold` (72 px), `variant` (`expressive` | `classic`). Methods: `refresh()`, `done()`. Events: `pull-ready`, cancelable `refresh` with `detail.done()`.
+
+## Examples
+
+Live demos: `index.html#/pull-to-refresh`
+
+### Expressive and classic
+
+```html
+<md-pull-to-refresh style="height:240px;width:100%" onrefresh="setTimeout(()=>this.done(),1500)"><md-list flat><md-list-item><div slot="headline">Drag down with touch or mouse</div></md-list-item><md-list-item><div slot="headline">Item 2</div></md-list-item><md-list-item><div slot="headline">Item 3</div></md-list-item></md-list></md-pull-to-refresh><md-pull-to-refresh variant="classic" style="height:240px;width:100%" onrefresh="setTimeout(()=>this.done(),1500)"><md-list flat><md-list-item><div slot="headline">classic variant</div></md-list-item><md-list-item><div slot="headline">Item 2</div></md-list-item></md-list></md-pull-to-refresh>
+```
+
+
+---
+
+# Radio
+
+`<md-radio>`
+
+> Radio buttons grouped by name.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/radio/md-radio.js"></script>
+```
+
+```js
+import './src/components/radio/md-radio.js';
+```
+
+Also registers: `focus-ring`, `ripple` (used inside the shadow DOM).
+
+## API
+
+### `<md-radio>`
+
+Class `MdRadio` — extends `MdFormControl`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `checked` | `checked` | Boolean |  | ✓ |
+| `disabled` | `disabled` | Boolean |  | ✓ |
+| `required` | `required` | Boolean |  | ✓ |
+| `value` | `value` | String | `'on'` |  |
+| `name` | `name` | String |  | ✓ |
+
+**Other properties:** `form`, `labels`, `validity`, `validationMessage`, `willValidate`
+
+**Methods:** `checkValidity()`, `reportValidity()`, `setCustomValidity()`, `formDisabledCallback()`, `focus()`, `blur()`, `formResetCallback()`, `formStateRestoreCallback()`
+
+**Events:** `input`, `change`
+
+**CSS parts:** `focus-ring`
+
+## CSS custom properties
+
+<details><summary>4 tokens</summary>
+
+- `--md-radio-icon-color`
+- `--md-radio-icon-size`
+- `--md-radio-selected-icon-color`
+- `--md-radio-state-layer-size`
+
+</details>
+
+## Examples
+
+Live demos: `index.html#/radio`
+
+### Radio group
+
+```html
+<label><md-radio name="r" value="a" checked></md-radio> A</label><label><md-radio name="r" value="b"></md-radio> B</label><label><md-radio name="r" value="c"></md-radio> C</label>
+```
+
+
+---
+
+# Ripple
+
+`<md-ripple>`
+
+> The primitives every component is built from.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/ripple/md-ripple.js"></script>
+```
+
+```js
+import './src/components/ripple/md-ripple.js';
+```
+
+## API
+
+### `<md-ripple>`
+
+Class `MdRipple`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `disabled` | `disabled` | Boolean |  | ✓ |
+
+**Methods:** `connected()`
+
+## CSS custom properties
+
+<details><summary>4 tokens</summary>
+
+- `--md-ripple-hover-color`
+- `--md-ripple-hover-opacity`
+- `--md-ripple-pressed-color`
+- `--md-ripple-pressed-opacity`
+
+</details>
+
+## Notes
+
+`md-elevation` takes `inset`, `inset-start` and `inset-end`, and reads `--md-elevation-level`. `md-ripple` shows press feedback without a wave unless you add `wave`. `md-focus-ring` appears for keyboard focus only.
+
+## Examples
+
+Live demos: `index.html#/foundations`
+
+### Elevation and ripple
+
+```html
+<div style="position:relative;width:160px;height:96px;border-radius:16px;background:var(--scl);display:grid;place-items:center;--md-elevation-level:3"><md-elevation></md-elevation><md-ripple></md-ripple>Press me</div>
+```
+
+
+---
+
+# Search Bar
+
+`<md-search-bar>`
+
+> A pill search bar and the expanded search view (3.5.0), docked or fullscreen.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/search-bar/md-search-bar.js"></script>
+```
+
+```js
+import './src/components/search-bar/md-search-bar.js';
+```
+
+## API
+
+### `<md-search-bar>`
+
+Class `MdSearchBar`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `value` | `value` | String |  |  |
+| `placeholder` | `placeholder` | String | `'Search'` |  |
+| `disabled` | `disabled` | Boolean |  | ✓ |
+| `name` | `name` | String |  | ✓ |
+| `label` | `label` | String |  |  |
+| `clearable` | `clearable` | Boolean | `true` | ✓ |
+| `alignment` | `alignment` | String | `'center'` | ✓ |
+| `has-leading-icon` | `hasLeadingIcon` | Boolean |  | ✓ |
+| `has-trailing-icon` | `hasTrailingIcon` | Boolean |  | ✓ |
+| `size` | `size` | String |  | ✓ |
+| `bar-height` | `barHeight` | Number | `0` |  |
+
+**Other properties:** `form`
+
+**Methods:** `clear()`, `focus()`, `blur()`, `select()`, `formResetCallback()`, `formStateRestoreCallback()`, `formDisabledCallback()`
+
+**Events:** `search`, `input`, `clear`
+
+**Slots:** `leading-icon`, `trailing-icon`
+
+**CSS parts:** `container`, `input`
+
+## CSS custom properties
+
+<details><summary>3 tokens</summary>
+
+- `--md-search-bar-container-color`
+- `--md-search-bar-container-height`
+- `--md-search-bar-container-shape`
+
+</details>
+
+## Notes
+
+`trigger` takes a CSS selector or element ids and opens the view on click; the expand animation starts from the trigger. `show(fromElement)` opens it from code. `bar-height` sets any pixel height on `md-search-bar`. `md-search-view` opens when its `anchor` is clicked or focused. Events: `open`, `opened`, `close`, `closed`, `input`, `search`, `clear`. Escape closes.
+
+## Examples
+
+Live demos: `index.html#/search`
+
+### Search bar
+
+```html
+<md-search-bar placeholder="Search" style="width:100%"></md-search-bar>
+```
+
+### Sizes xs to xl (3.6.0)
+
+```html
+<md-search-bar size="xs" placeholder="xs · 40 px" style="width:100%"></md-search-bar><md-search-bar size="s" placeholder="s · 48 px" style="width:100%"></md-search-bar><md-search-bar size="m" placeholder="m · 56 px" style="width:100%"></md-search-bar><md-search-bar size="l" placeholder="l · 64 px" style="width:100%"></md-search-bar><md-search-bar size="xl" placeholder="xl · 72 px" style="width:100%"></md-search-bar>
+```
+
+### Search view
+
+```html
+<md-search-bar id="sb2" placeholder="Click to open search" style="width:320px"></md-search-bar><md-search-view anchor="sb2"><md-icon slot="leading-icon">search</md-icon><md-list flat><md-list-item><div slot="headline">Recent: Matecha</div></md-list-item><md-list-item><div slot="headline">Recent: Compose</div></md-list-item></md-list></md-search-view>
+```
+
+
+---
+
+# Search View
+
+`<md-search-view>`
+
+> A pill search bar and the expanded search view (3.5.0), docked or fullscreen.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/search-view/md-search-view.js"></script>
+```
+
+```js
+import './src/components/search-view/md-search-view.js';
+```
+
+Also registers: `ripple` (used inside the shadow DOM).
+
+## API
+
+### `<md-search-view>`
+
+Class `MdSearchView`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `open` | `open` | Boolean |  | ✓ |
+| `fullscreen` | `fullscreen` | Boolean |  | ✓ |
+| `anchor` | `anchor` | String |  |  |
+| `trigger` | `trigger` | String |  |  |
+| `value` | `value` | String |  |  |
+| `placeholder` | `placeholder` | String | `'Search'` |  |
+| `quick` | `quick` | Boolean |  | ✓ |
+| `name` | `name` | String |  | ✓ |
+| `no-clear` | `noClear` | Boolean |  | ✓ |
+
+**Other properties:** `anchorElement`
+
+**Methods:** `show()`, `close()`, `toggle()`, `focus()`, `select()`
+
+**Events:** `search`, `input`, `clear`, `open`, `opened`, `close`, `closed`
+
+**Slots:** `leading-icon`, `trailing-icon`, `empty`, `(default)`
+
+**CSS parts:** `root`, `scrim`, `surface`, `header`, `leading`, `input`, `clear`, `body`, `empty`
+
+## CSS custom properties
+
+<details><summary>13 tokens</summary>
+
+- `--md-icon-size`
+- `--md-list-container-color`
+- `--md-search-view-container-color`
+- `--md-search-view-container-shape`
+- `--md-search-view-divider-color`
+- `--md-search-view-docked-max-height`
+- `--md-search-view-fullscreen-container-color`
+- `--md-search-view-fullscreen-header-height`
+- `--md-search-view-header-height`
+- `--md-search-view-icon-color`
+- `--md-search-view-placeholder-color`
+- `--md-search-view-text-color`
+- `--md-search-view-z-index`
+
+</details>
+
+## Notes
+
+`trigger` takes a CSS selector or element ids and opens the view on click; the expand animation starts from the trigger. `show(fromElement)` opens it from code. `bar-height` sets any pixel height on `md-search-bar`. `md-search-view` opens when its `anchor` is clicked or focused. Events: `open`, `opened`, `close`, `closed`, `input`, `search`, `clear`. Escape closes.
+
+## Examples
+
+Live demos: `index.html#/search`
+
+### Search view
+
+```html
+<md-search-bar id="sb2" placeholder="Click to open search" style="width:320px"></md-search-bar><md-search-view anchor="sb2"><md-icon slot="leading-icon">search</md-icon><md-list flat><md-list-item><div slot="headline">Recent: Matecha</div></md-list-item><md-list-item><div slot="headline">Recent: Compose</div></md-list-item></md-list></md-search-view>
+```
+
+### Trigger from any element (3.6.0)
+
+```html
+<md-filled-tonal-button id="trg"><md-icon slot="icon">search</md-icon>Search</md-filled-tonal-button><md-search-view trigger="#trg"><md-icon slot="leading-icon">search</md-icon><md-list flat><md-list-item><div slot="headline">Expands from the button</div></md-list-item></md-list></md-search-view>
+```
+
+
+---
+
+# Segmented Button
+
+`<md-segmented-button>` · `<md-segmented-button-set>` · `<md-outlined-segmented-button>` · `<md-outlined-segmented-button-set>`
+
+> Single or multi choice in a segmented set. md-outlined-* aliases exist.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/segmented-button/md-segmented-button.js"></script>
+```
+
+```js
+import './src/components/segmented-button/md-segmented-button.js';
+```
+
+Also registers: `focus-ring`, `ripple` (used inside the shadow DOM).
+
+## API
+
+### `<md-segmented-button>` · `<md-outlined-segmented-button>`
+
+Class `MdSegmentedButton`, `MdOutlinedSegmentedButton` — extends `MdSegmentedButton`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `selected` | `selected` | Boolean |  | ✓ |
+| `disabled` | `disabled` | Boolean |  | ✓ |
+| `label` | `label` | String |  |  |
+| `value` | `value` | String |  | ✓ |
+| `has-icon` | `hasIcon` | Boolean |  | ✓ |
+| `data-pos` | `pos` | String |  | ✓ |
+| `outlined` | `outlined` | Boolean |  | ✓ |
+
+**Methods:** `focus()`
+
+**Slots:** `icon`, `(default)`
+
+**CSS parts:** `button`
+
+### `<md-segmented-button-set>` · `<md-outlined-segmented-button-set>`
+
+Class `MdSegmentedButtonSet`, `MdOutlinedSegmentedButtonSet` — extends `MdSegmentedButtonSet`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `multiselect` | `multiselect` | Boolean |  | ✓ |
+| `variant` | `variant` | String |  | ✓ |
+
+**Other properties:** `buttons`, `selectedItems`
+
+**Methods:** `selectIndex()`
+
+**Events:** `segmented-button-set-selection`, `change`
+
+**Slots:** `(default)`
+
+## CSS custom properties
+
+<details><summary>12 tokens</summary>
+
+- `--md-icon-size`
+- `--md-outlined-segmented-button-container-color`
+- `--md-outlined-segmented-button-container-shape`
+- `--md-outlined-segmented-button-label-text-color`
+- `--md-outlined-segmented-button-outline-color`
+- `--md-outlined-segmented-button-selected-container-color`
+- `--md-outlined-segmented-button-selected-label-text-color`
+- `--md-segmented-button-container-color`
+- `--md-segmented-button-container-height`
+- `--md-segmented-button-label-text-color`
+- `--md-segmented-button-selected-container-color`
+- `--md-segmented-button-selected-label-text-color`
+
+</details>
+
+## Notes
+
+`multiselect` allows several selected segments. `md-outlined-segmented-button-set` and `md-outlined-segmented-button` are aliases kept for Material Web compatibility. `variant="outlined"` on the set (3.8.0) gives the same outlined look with a check mark on the selected segment, so the outlined style no longer needs the aliases. A button can also take `outlined` on its own.
+
+## Examples
+
+Live demos: `index.html#/segmented-buttons`
+
+### Set
+
+```html
+<md-segmented-button-set><md-segmented-button selected label="Map"></md-segmented-button><md-segmented-button label="List"></md-segmented-button><md-segmented-button label="Grid"></md-segmented-button></md-segmented-button-set>
+```
+
+### Multiselect
+
+```html
+<md-segmented-button-set multiselect><md-segmented-button selected label="Bold"></md-segmented-button><md-segmented-button selected label="Italic"></md-segmented-button><md-segmented-button label="Underline"></md-segmented-button></md-segmented-button-set>
+```
+
+### md-outlined-* aliases
+
+```html
+<md-outlined-segmented-button-set><md-outlined-segmented-button selected label="Day"></md-outlined-segmented-button><md-outlined-segmented-button label="Week"></md-outlined-segmented-button><md-outlined-segmented-button label="Month"></md-outlined-segmented-button></md-outlined-segmented-button-set>
+```
+
+### variant="outlined" (3.8.0)
+
+```html
+<md-segmented-button-set variant="outlined"><md-segmented-button selected label="Day"></md-segmented-button><md-segmented-button label="Week"></md-segmented-button><md-segmented-button label="Month"></md-segmented-button></md-segmented-button-set><md-segmented-button-set variant="outlined" multiselect><md-segmented-button selected label="Bold"></md-segmented-button><md-segmented-button selected label="Italic"></md-segmented-button><md-segmented-button label="Underline"></md-segmented-button></md-segmented-button-set>
+```
+
+
+---
+
+# Select
+
+`<md-select-option>` · `<md-filled-select>` · `<md-outlined-select>`
+
+> Filled and outlined select with options.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/select/md-select.js"></script>
+```
+
+```js
+import './src/components/select/md-select.js';
+```
+
+Also registers: `field` (used inside the shadow DOM).
+
+## API
+
+### `<md-select-option>`
+
+Class `MdSelectOption` — extends `MdMenuItem`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `disabled` | `disabled` | Boolean |  | ✓ |
+| `type` | `type` | String | `'option'` | ✓ |
+| `href` | `href` | String |  | ✓ |
+| `target` | `target` | String |  | ✓ |
+| `keep-open` | `keepOpen` | Boolean |  | ✓ |
+| `selected` | `selected` | Boolean |  | ✓ |
+| `typeahead-text` | `typeaheadText` | String |  |  |
+| `value` | `value` | String |  | ✓ |
+| `display-text` | `displayText` | String |  |  |
+
+**Other properties:** `isMenuItem`, `isSelectOption`, `selectedOptionText`
+
+**Methods:** `focus()`
+
+**Events:** `close-menu`
+
+**Slots:** `start`, `overline`, `headline`, `supporting-text`, `trailing-supporting-text`, `end`, `(default)`
+
+**CSS parts:** `item`, `ripple`, `focus-ring`
+
+### `<md-filled-select>` · `<md-outlined-select>`
+
+Class `MdFilledSelect`, `MdOutlinedSelect` — extends `MdSelectBase`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `quick` | `quick` | Boolean |  | ✓ |
+| `required` | `required` | Boolean |  | ✓ |
+| `error-text` | `errorText` | String |  |  |
+| `label` | `label` | String |  |  |
+| `supporting-text` | `supportingText` | String |  |  |
+| `error` | `error` | Boolean |  | ✓ |
+| `menu-positioning` | `menuPositioning` | String | `'popover'` |  |
+| `clamp-menu-width` | `clampMenuWidth` | Boolean |  |  |
+| `typeahead-delay` | `typeaheadDelay` | Number | `200` |  |
+| `has-leading-icon` | `hasLeadingIcon` | Boolean |  | ✓ |
+| `display-text` | `displayText` | String |  |  |
+| `menu-align` | `menuAlign` | String | `'start'` |  |
+| `disabled` | `disabled` | Boolean |  | ✓ |
+| `name` | `name` | String |  | ✓ |
+| `value` | `value` | String |  |  |
+| `selected-index` | `selectedIndex` | Number | `-1` |  |
+| `open` | `open` | Boolean |  |  |
+
+**Other properties:** `options`, `selectedOptions`, `form`, `labels`, `validity`, `validationMessage`, `willValidate`
+
+**Methods:** `select()`, `selectIndex()`, `reset()`, `checkValidity()`, `reportValidity()`, `setCustomValidity()`, `focus()`, `blur()`, `formResetCallback()`, `formStateRestoreCallback()`, `formDisabledCallback()`
+
+**Events:** `input`, `change`
+
+**Slots:** `leading-icon`, `(default)`
+
+**CSS parts:** `field`, `select-area`
+
+## CSS custom properties
+
+<details><summary>2 tokens</summary>
+
+- `--md-menu-container-color`
+- `--md-select-menu-container-color`
+
+</details>
+
+## Examples
+
+Live demos: `index.html#/select`
+
+### Selects
+
+```html
+<md-filled-select label="Fruit"><md-select-option value="a" selected><div slot="headline">Apple</div></md-select-option><md-select-option value="b"><div slot="headline">Banana</div></md-select-option></md-filled-select><md-outlined-select label="Fruit"><md-select-option value="a"><div slot="headline">Apple</div></md-select-option><md-select-option value="b"><div slot="headline">Banana</div></md-select-option></md-outlined-select>
+```
+
+
+---
+
+# Slider
+
+`<md-slider>`
+
+> Thick track, detached handle. Sizes, vertical and icon were added in 3.5.0.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/slider/md-slider.js"></script>
+```
+
+```js
+import './src/components/slider/md-slider.js';
+```
+
+## API
+
+### `<md-slider>`
+
+Class `MdSlider` — extends `MdFormControl`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `min` | `min` | Number | `0` | ✓ |
+| `max` | `max` | Number | `100` | ✓ |
+| `value` | `value` | Number | `50` |  |
+| `value-start` | `valueStart` | Number | `NaN` |  |
+| `value-end` | `valueEnd` | Number | `NaN` |  |
+| `value-label` | `valueLabel` | String |  |  |
+| `value-label-start` | `valueLabelStart` | String |  |  |
+| `value-label-end` | `valueLabelEnd` | String |  |  |
+| `aria-label-start` | `ariaLabelStart` | String |  |  |
+| `aria-valuetext-start` | `ariaValueTextStart` | String |  |  |
+| `aria-label-end` | `ariaLabelEnd` | String |  |  |
+| `aria-valuetext-end` | `ariaValueTextEnd` | String |  |  |
+| `step` | `step` | Number | `1` | ✓ |
+| `ticks` | `ticks` | Boolean |  | ✓ |
+| `labeled` | `labeled` | Boolean |  | ✓ |
+| `range` | `range` | Boolean |  | ✓ |
+| `disabled` | `disabled` | Boolean |  | ✓ |
+| `required` | `required` | Boolean |  | ✓ |
+| `name` | `name` | String |  | ✓ |
+| `name-start` | `nameStart` | String |  |  |
+| `name-end` | `nameEnd` | String |  |  |
+| `size` | `size` | String |  | ✓ |
+| `vertical` | `vertical` | Boolean |  | ✓ |
+| `track-height` | `trackHeight` | Number | `0` |  |
+| `icon-position` | `iconPosition` | String |  | ✓ |
+| `has-icon` | `hasIcon` | Boolean |  | ✓ |
+| `wavy` | `wavy` | Boolean |  | ✓ |
+| `centered` | `centered` | Boolean |  | ✓ |
+| `origin` | `origin` | Number | `NaN` |  |
+
+**Other properties:** `form`, `labels`, `validity`, `validationMessage`, `willValidate`
+
+**Methods:** `checkValidity()`, `reportValidity()`, `setCustomValidity()`, `formDisabledCallback()`, `focus()`, `blur()`, `formResetCallback()`, `formStateRestoreCallback()`
+
+**Events:** `change`, `input`
+
+**Slots:** `icon`
+
+**CSS parts:** `slider`, `icon`, `input-start`, `input-end`
+
+## CSS custom properties
+
+<details><summary>8 tokens</summary>
+
+- `--md-icon-size`
+- `--md-slider-active-icon-color`
+- `--md-slider-active-track-color`
+- `--md-slider-active-track-height`
+- `--md-slider-handle-color`
+- `--md-slider-icon-color`
+- `--md-slider-inactive-track-color`
+- `--md-slider-track-height`
+
+</details>
+
+## Notes
+
+`size="xxs"` is a 4 px track, and any pixel value works (`size="56px"`); `track-height` takes any pixel value too. `wavy` animates the active track (stroke up to 20 px). `centered` fills from the centre and `origin` from a chosen value (3.6.0). Vertical sliders need a `height`. `size`: xs 16 · s 24 · m 40 · l 56 · xl 96 px. `track-height` overrides it. Tokens: `--md-slider-track-height`, `-icon-color`, `-active-icon-color`.
+
+## Examples
+
+Live demos: `index.html#/sliders`
+
+### Basic, range, ticks
+
+```html
+<md-slider labeled value="40" class="sw"></md-slider><md-slider labeled range value-start="20" value-end="70" class="sw"></md-slider><md-slider ticks step="10" value="50" class="sw"></md-slider>
+```
+
+### Sizes xs to xl
+
+```html
+<md-slider size="xs" value="40" class="sw"></md-slider><md-slider size="s" value="50" class="sw"></md-slider><md-slider size="m" value="60" class="sw"></md-slider><md-slider size="l" value="70" class="sw"><md-icon slot="icon">volume_up</md-icon></md-slider><md-slider size="xl" value="80" class="sw"><md-icon slot="icon">brightness_6</md-icon></md-slider>
+```
+
+### Vertical and icon position
+
+```html
+<md-slider vertical size="m" value="60" style="height:200px"><md-icon slot="icon">volume_up</md-icon></md-slider><md-slider size="l" icon-position="start" value="30" style="width:260px"><md-icon slot="icon">light_mode</md-icon></md-slider>
+```
+
+### Wavy, centered, origin (3.6.0)
+
+```html
+<md-slider wavy value="60" class="sw"></md-slider><md-slider centered value="70" class="sw"></md-slider><md-slider origin="30" value="70" class="sw"></md-slider>
+```
+
+### Thin and pixel sizes (3.7.0)
+
+```html
+<md-slider size="xxs" value="40" class="sw"></md-slider><md-slider size="56px" value="60" class="sw"></md-slider><md-slider track-height="30" value="50" class="sw"></md-slider>
+```
+
+
+---
+
+# Snackbar
+
+`<md-snackbar>`
+
+> Transient messages with a queue and a promise result.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/snackbar/md-snackbar.js"></script>
+```
+
+```js
+import './src/components/snackbar/md-snackbar.js';
+```
+
+## API
+
+### `<md-snackbar>`
+
+Class `MdSnackbar`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `open` | `open` | Boolean |  | ✓ |
+| `message` | `message` | String |  |  |
+| `action-label` | `actionLabel` | String |  |  |
+| `close-button` | `closeButton` | Boolean |  | ✓ |
+| `duration` | `duration` | Number | `4000` |  |
+| `quick` | `quick` | Boolean |  | ✓ |
+
+**Methods:** `show()`, `close()`
+
+**Events:** `action`, `closed`, `opened`
+
+**Slots:** `action`, `(default)`
+
+**CSS parts:** `container`, `message`
+
+## CSS custom properties
+
+<details><summary>6 tokens</summary>
+
+- `--md-snackbar-action-label-text-color`
+- `--md-snackbar-container-color`
+- `--md-snackbar-container-shape`
+- `--md-snackbar-offset`
+- `--md-snackbar-supporting-text-color`
+- `--md-snackbar-z-index`
+
+</details>
+
+## Notes
+
+`md-snackbar` attributes: `open`, `message`, `action-label`, `close-button`, `duration` (4000 ms), `quick`; slots `heading`, `action` and the default slot. Several snackbars queue. The promise from MateCha.toast resolves to `action`, `dismiss`, `timeout` or `replaced`.
+
+## Examples
+
+Live demos: `index.html#/snackbar`
+
+### md-snackbar element
+
+```html
+<md-filled-button onclick="sn1.open=true">Show</md-filled-button><md-snackbar id="sn1" message="Message archived" action-label="Undo" close-button></md-snackbar>
+```
+
+
+---
+
+# Split Button
+
+`<md-split-button>`
+
+> A main action plus a chevron that toggles a slotted menu.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/split-button/md-split-button.js"></script>
+```
+
+```js
+import './src/components/split-button/md-split-button.js';
+```
+
+Also registers: `focus-ring`, `ripple` (used inside the shadow DOM).
+
+## API
+
+### `<md-split-button>`
+
+Class `MdSplitButton`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `variant` | `variant` | String | `'filled'` | ✓ |
+| `disabled` | `disabled` | Boolean |  | ✓ |
+| `open` | `open` | Boolean |  | ✓ |
+| `has-icon` | `hasIcon` | Boolean |  | ✓ |
+| `size` | `size` | String |  | ✓ |
+| `arrow-label` | `arrowLabel` | String |  |  |
+
+**Other properties:** `menu`
+
+**Events:** `arrow-click`
+
+**Slots:** `icon`, `menu`, `(default)`
+
+**CSS parts:** `container`, `main`, `arrow`
+
+## CSS custom properties
+
+<details><summary>1 tokens</summary>
+
+- `--md-icon-size`
+
+</details>
+
+## Notes
+
+`size` works on split buttons too (3.7.0).
+
+## Examples
+
+Live demos: `index.html#/split-button`
+
+### Split button
+
+```html
+<md-split-button><md-menu slot="menu"><md-menu-item><div slot="headline">Save as draft</div></md-menu-item><md-menu-item><div slot="headline">Schedule</div></md-menu-item></md-menu>Publish</md-split-button>
+```
+
+### Sizes (3.7.0)
+
+```html
+<md-split-button size="xs">XS</md-split-button><md-split-button size="s">S</md-split-button><md-split-button size="m">M</md-split-button>
+```
+
+
+---
+
+# Swipe
+
+`<md-swipe-action>` · `<md-swipe-item>`
+
+> Filled, elevated, outlined and tonal cards, optionally interactive.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/swipe/md-swipe.js"></script>
+```
+
+```js
+import './src/components/swipe/md-swipe.js';
+```
+
+Also registers: `focus-ring`, `ripple` (used inside the shadow DOM).
+
+## API
+
+### `<md-swipe-action>`
+
+Class `MdSwipeAction`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `variant` | `variant` | String | `'tonal'` | ✓ |
+| `disabled` | `disabled` | Boolean |  | ✓ |
+| `label` | `label` | String |  |  |
+
+**Methods:** `focus()`
+
+**Slots:** `(default)`
+
+**CSS parts:** `button`
+
+### `<md-swipe-item>`
+
+Class `MdSwipeItem`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `open` | `open` | Boolean |  | ✓ |
+| `no-tap-toggle` | `noTapToggle` | Boolean |  | ✓ |
+
+**Other properties:** `actions`
+
+**Slots:** `actions`, `(default)`
+
+**CSS parts:** `row`, `actions`, `main`
+
+## CSS custom properties
+
+<details><summary>5 tokens</summary>
+
+- `--md-icon-size`
+- `--md-swipe-action-container-color`
+- `--md-swipe-action-icon-color`
+- `--md-swipe-item-container-color`
+- `--md-swipe-item-container-shape`
+
+</details>
+
+## Examples
+
+Live demos: `index.html#/cards`
+
+### Swipe actions (3.6.0)
+
+```html
+<md-card tap-toggle style="padding:16px;width:260px">Tap or swipe<md-swipe-action slot="swipe-actions" label="Delete" variant="error"><md-icon>delete</md-icon></md-swipe-action></md-card>
+```
+
+### Swipe item
+
+```html
+<md-swipe-item style="width:100%"><div style="padding:18px">Swipe left</div><md-swipe-action slot="actions" label="Delete"><md-icon>delete</md-icon></md-swipe-action><md-swipe-action slot="actions" label="Archive"><md-icon>archive</md-icon></md-swipe-action></md-swipe-item>
+```
+
+### Action variants (3.6.0)
+
+```html
+<md-swipe-item style="width:100%"><div style="padding:18px">Swipe left</div><md-swipe-action slot="actions" label="Pin"><md-icon>push_pin</md-icon></md-swipe-action><md-swipe-action slot="actions" label="Move" variant="tertiary"><md-icon>drive_file_move</md-icon></md-swipe-action><md-swipe-action slot="actions" label="Delete" variant="error"><md-icon>delete</md-icon></md-swipe-action></md-swipe-item>
+```
+
+
+---
+
+# Switch
+
+`<md-switch>`
+
+> A 52×32 pill with a spring thumb.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/switch/md-switch.js"></script>
+```
+
+```js
+import './src/components/switch/md-switch.js';
+```
+
+Also registers: `focus-ring`, `ripple` (used inside the shadow DOM).
+
+## API
+
+### `<md-switch>`
+
+Class `MdSwitch` — extends `MdFormControl`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `selected` | `selected` | Boolean |  | ✓ |
+| `icons` | `icons` | Boolean |  | ✓ |
+| `no-icons` | `noIcons` | Boolean |  | ✓ |
+| `show-only-selected-icon` | `showOnlySelectedIcon` | Boolean |  | ✓ |
+| `disabled` | `disabled` | Boolean |  | ✓ |
+| `required` | `required` | Boolean |  | ✓ |
+| `value` | `value` | String | `'on'` |  |
+| `name` | `name` | String |  | ✓ |
+
+**Other properties:** `form`, `labels`, `validity`, `validationMessage`, `willValidate`
+
+**Methods:** `checkValidity()`, `reportValidity()`, `setCustomValidity()`, `formDisabledCallback()`, `focus()`, `blur()`, `formResetCallback()`, `formStateRestoreCallback()`
+
+**CSS parts:** `track`, `handle`, `focus-ring`
+
+## CSS custom properties
+
+<details><summary>9 tokens</summary>
+
+- `--md-switch-handle-color`
+- `--md-switch-icon-color`
+- `--md-switch-selected-handle-color`
+- `--md-switch-selected-icon-color`
+- `--md-switch-selected-track-color`
+- `--md-switch-track-color`
+- `--md-switch-track-height`
+- `--md-switch-track-outline-color`
+- `--md-switch-track-width`
+
+</details>
+
+## Notes
+
+The selected handle shows a check by default; `no-icons` hides it, and `icons` adds a ✕ on the unselected handle.
+
+## Examples
+
+Live demos: `index.html#/switch`
+
+### Switches
+
+```html
+<md-switch selected></md-switch><md-switch></md-switch><md-switch icons selected></md-switch><md-switch disabled></md-switch>
+```
+
+### no-icons
+
+```html
+<md-switch selected></md-switch><md-switch selected no-icons></md-switch><md-switch icons></md-switch>
+```
+
+
+---
+
+# Switch Bar
+
+`<md-switch-bar>`
+
+> A full-width main-switch pill; the whole bar toggles. New in 3.5.0.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/switch-bar/md-switch-bar.js"></script>
+```
+
+```js
+import './src/components/switch-bar/md-switch-bar.js';
+```
+
+Also registers: `focus-ring`, `ripple`, `switch` (used inside the shadow DOM).
+
+## API
+
+### `<md-switch-bar>`
+
+Class `MdSwitchBar`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `selected` | `selected` | Boolean |  | ✓ |
+| `disabled` | `disabled` | Boolean |  | ✓ |
+| `label` | `label` | String |  |  |
+| `name` | `name` | String |  | ✓ |
+| `value` | `value` | String | `'on'` |  |
+| `required` | `required` | Boolean |  | ✓ |
+
+**Other properties:** `form`, `validity`, `validationMessage`, `willValidate`
+
+**Methods:** `checkValidity()`, `reportValidity()`, `setCustomValidity()`, `focus()`, `formResetCallback()`, `formStateRestoreCallback()`, `formDisabledCallback()`
+
+**Events:** `input`, `change`
+
+**Slots:** `supporting-text`, `(default)`
+
+**CSS parts:** `bar`, `ripple`, `focus-ring`
+
+## CSS custom properties
+
+<details><summary>7 tokens</summary>
+
+- `--md-switch-bar-container-color`
+- `--md-switch-bar-container-height`
+- `--md-switch-bar-container-shape`
+- `--md-switch-bar-label-text-color`
+- `--md-switch-bar-pressed-container-shape`
+- `--md-switch-bar-selected-container-color`
+- `--md-switch-bar-selected-label-text-color`
+
+</details>
+
+## Notes
+
+Form-associated. Attributes: `selected`, `disabled`, `required`, `label`, `name`, `value` (default “on”). Events: `input`, `change`. Tokens: `--md-switch-bar-container-height`, `-container-shape`, `-selected-container-color` and more.
+
+## Examples
+
+Live demos: `index.html#/switch-bar`
+
+### Switch bar
+
+```html
+<md-switch-bar label="Use Live Caption" selected style="width:100%"><span slot="supporting-text">Captions appear automatically</span></md-switch-bar><md-switch-bar label="Dark mode" style="width:100%"></md-switch-bar>
+```
+
+
+---
+
+# Tabs
+
+`<md-primary-tab>` · `<md-secondary-tab>` · `<md-tabs>`
+
+> Primary and secondary tabs.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/tabs/md-tabs.js"></script>
+```
+
+```js
+import './src/components/tabs/md-tabs.js';
+```
+
+Also registers: `focus-ring`, `ripple` (used inside the shadow DOM).
+
+## API
+
+### `<md-primary-tab>` · `<md-secondary-tab>`
+
+Class `MdPrimaryTab`, `MdSecondaryTab` — extends `MdTabBase`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `active` | `active` | Boolean |  | ✓ |
+| `has-icon` | `hasIcon` | Boolean |  | ✓ |
+| `icon-only` | `iconOnly` | Boolean |  | ✓ |
+| `inline-icon` | `inlineIcon` | Boolean |  | ✓ |
+| `selected` | `selected` | Boolean |  |  |
+
+**Other properties:** `isTab`
+
+**Methods:** `focus()`, `blur()`
+
+**Slots:** `icon`, `(default)`
+
+**CSS parts:** `button`, `ripple`, `focus-ring`, `indicator`
+
+### `<md-tabs>`
+
+Class `MdTabs`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `active-tab-index` | `activeTabIndex` | Number | `-1` | ✓ |
+| `auto-activate` | `autoActivate` | Boolean |  | ✓ |
+
+**Other properties:** `tabs`, `activeTab`
+
+**Methods:** `scrollToTab()`
+
+**Events:** `change`
+
+**Slots:** `(default)`
+
+**CSS parts:** `tablist`
+
+## CSS custom properties
+
+<details><summary>17 tokens</summary>
+
+- `--md-divider-color`
+- `--md-icon-fill`
+- `--md-icon-size`
+- `--md-icon-weight`
+- `--md-primary-tab-active-indicator-color`
+- `--md-primary-tab-active-indicator-height`
+- `--md-primary-tab-active-indicator-width`
+- `--md-primary-tab-active-label-text-color`
+- `--md-primary-tab-container-height`
+- `--md-primary-tab-label-text-color`
+- `--md-primary-tab-with-icon-and-label-text-container-height`
+- `--md-secondary-tab-active-indicator-color`
+- `--md-secondary-tab-active-indicator-height`
+- `--md-secondary-tab-active-label-text-color`
+- `--md-secondary-tab-label-text-color`
+- `--md-tabs-container-color`
+- `--md-tabs-container-shape`
+
+</details>
+
+## Examples
+
+Live demos: `index.html#/tabs`
+
+### Primary
+
+```html
+<md-tabs style="width:100%"><md-primary-tab>Video</md-primary-tab><md-primary-tab>Photos</md-primary-tab><md-primary-tab>Music</md-primary-tab></md-tabs>
+```
+
+### Secondary
+
+```html
+<md-tabs style="width:100%"><md-secondary-tab>Overview</md-secondary-tab><md-secondary-tab>Specs</md-secondary-tab><md-secondary-tab>Reviews</md-secondary-tab></md-tabs>
+```
+
+
+---
+
+# Text Field
+
+`<md-filled-text-field>` · `<md-outlined-text-field>`
+
+> Stacks filled text fields into one connected block. New in 3.7.0.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/text-field/md-text-field.js"></script>
+```
+
+```js
+import './src/components/text-field/md-text-field.js';
+```
+
+Also registers: `field` (used inside the shadow DOM).
+
+## API
+
+### `<md-filled-text-field>` · `<md-outlined-text-field>`
+
+Class `MdFilledTextField`, `MdOutlinedTextField` — extends `MdTextFieldBase`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `disabled` | `disabled` | Boolean |  | ✓ |
+| `error` | `error` | Boolean |  | ✓ |
+| `error-text` | `errorText` | String |  |  |
+| `label` | `label` | String |  |  |
+| `required` | `required` | Boolean |  | ✓ |
+| `value` | `value` | String |  |  |
+| `prefix-text` | `prefixText` | String |  |  |
+| `suffix-text` | `suffixText` | String |  |  |
+| `has-leading-icon` | `hasLeadingIcon` | Boolean |  | ✓ |
+| `has-trailing-icon` | `hasTrailingIcon` | Boolean |  | ✓ |
+| `supporting-text` | `supportingText` | String |  |  |
+| `text-direction` | `textDirection` | String |  |  |
+| `rows` | `rows` | Number | `2` |  |
+| `cols` | `cols` | Number | `20` |  |
+| `inputmode` | `inputMode` | String |  |  |
+| `max` | `max` | String |  |  |
+| `maxlength` | `maxLength` | Number | `-1` |  |
+| `min` | `min` | String |  |  |
+| `minlength` | `minLength` | Number | `-1` |  |
+| `no-spinner` | `noSpinner` | Boolean |  | ✓ |
+| `pattern` | `pattern` | String |  |  |
+| `placeholder` | `placeholder` | String |  |  |
+| `readonly` | `readOnly` | Boolean |  | ✓ |
+| `multiple` | `multiple` | Boolean |  | ✓ |
+| `step` | `step` | String |  |  |
+| `type` | `type` | String | `'text'` | ✓ |
+| `autocomplete` | `autocomplete` | String |  |  |
+| `name` | `name` | String |  | ✓ |
+
+**Other properties:** `form`, `labels`, `validity`, `validationMessage`, `willValidate`, `selectionStart`, `selectionEnd`, `selectionDirection`, `valueAsNumber`, `valueAsDate`
+
+**Methods:** `checkValidity()`, `reportValidity()`, `setCustomValidity()`, `select()`, `setRangeText()`, `setSelectionRange()`, `showPicker()`, `stepDown()`, `stepUp()`, `focus()`, `blur()`, `formResetCallback()`, `formStateRestoreCallback()`, `formDisabledCallback()`
+
+**Slots:** `leading-icon`, `trailing-icon`
+
+**CSS parts:** `field`, `input`
+
+## CSS custom properties
+
+<details><summary>3 tokens</summary>
+
+- `--md-field-container-height`
+- `--md-field-placeholder-color`
+- `--md-filled-field-container-shape`
+
+</details>
+
+## Notes
+
+Outer corners are 16 px and inner corners 4 px, with a 2 px gap. Fields get a `data-pos` of single, top, mid or bot.
+
+## Examples
+
+Live demos: `index.html#/text-field-group`
+
+### Connected fields
+
+```html
+<md-text-field-group style="width:100%"><md-filled-text-field label="First name"></md-filled-text-field><md-filled-text-field label="Last name"></md-filled-text-field><md-filled-text-field label="Email" type="email"></md-filled-text-field></md-text-field-group>
+```
+
+### Filled
+
+```html
+<md-filled-text-field label="Name" value="Matecha"></md-filled-text-field><md-filled-text-field label="Email" type="email" error error-text="Invalid" value="x"></md-filled-text-field><md-filled-text-field label="Bio" type="textarea" rows="3"></md-filled-text-field>
+```
+
+### Outlined
+
+```html
+<md-outlined-text-field label="Name" value="Matecha"><md-icon slot="leading-icon">person</md-icon></md-outlined-text-field><md-outlined-text-field label="Limit" supporting-text="Max 10" maxlength="10"></md-outlined-text-field><md-outlined-text-field label="Disabled" disabled></md-outlined-text-field>
+```
+
+
+---
+
+# Text Field Group
+
+`<md-text-field-group>`
+
+> Stacks filled text fields into one connected block. New in 3.7.0.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/text-field-group/md-text-field-group.js"></script>
+```
+
+```js
+import './src/components/text-field-group/md-text-field-group.js';
+```
+
+## API
+
+### `<md-text-field-group>`
+
+Class `MdTextFieldGroup`
+
+**Other properties:** `fields`
+
+**Slots:** `(default)`
+
+## Notes
+
+Outer corners are 16 px and inner corners 4 px, with a 2 px gap. Fields get a `data-pos` of single, top, mid or bot.
+
+## Examples
+
+Live demos: `index.html#/text-field-group`
+
+### Connected fields
+
+```html
+<md-text-field-group style="width:100%"><md-filled-text-field label="First name"></md-filled-text-field><md-filled-text-field label="Last name"></md-filled-text-field><md-filled-text-field label="Email" type="email"></md-filled-text-field></md-text-field-group>
+```
+
+
+---
+
+# Time Picker
+
+`<md-time-picker>`
+
+> Pick a time on a dial, with the keyboard or with a scroll wheel. Modal or inline, 12 or 24 hour. New in 3.8.0.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/time-picker/md-time-picker.js"></script>
+```
+
+```js
+import './src/components/time-picker/md-time-picker.js';
+```
+
+## API
+
+### `<md-time-picker>`
+
+Class `MdTimePicker` — extends `MdPickerBase`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `open` | `open` | Boolean |  | ✓ |
+| `inline` | `inline` | Boolean |  | ✓ |
+| `quick` | `quick` | Boolean |  | ✓ |
+| `locale` | `locale` | String |  |  |
+| `ok-label` | `okLabel` | String | `'OK'` |  |
+| `cancel-label` | `cancelLabel` | String | `'Cancel'` |  |
+| `value` | `value` | String | `'00:00'` |  |
+| `format` | `format` | String |  | ✓ |
+| `mode` | `mode` | String | `'dial'` | ✓ |
+
+**Other properties:** `hours`, `minutes`
+
+**Methods:** `init()`, `show()`, `close()`, `valid()`, `detail()`, `refresh()`, `sync()`, `opened()`
+
+**Events:** `cancel`, `change`, `open`, `opened`, `close`, `closed`, `input`
+
+**CSS parts:** `dialog`, `scrim`, `container`, `body`, `actions`
+
+## CSS custom properties
+
+<details><summary>5 tokens</summary>
+
+- `--md-time-picker-box-color`
+- `--md-time-picker-box-radius-px`
+- `--md-time-picker-box-shape`
+- `--md-time-picker-dial-color`
+- `--md-time-picker-period-selected-color`
+
+</details>
+
+## Notes
+
+`value` is `HH:mm` in 24 hour form. `format`: 24 · 12 (default follows the locale). `mode`: dial (default) · input · wheel. The built-in button switches between the dial and keyboard input. `inline` shows the picker in the page instead of as a modal; `open`, `show()` and `close()` control the modal and `quick` skips the animation. `ok-label` and `cancel-label` rename the actions and `locale` overrides the page language. Properties: `hours` and `minutes`. Events: `input` while choosing, `change` on OK and cancelable `cancel`, each with `detail.value` (plus `hours` and `minutes`). The modal also emits `open`, `opened`, `close` and `closed`. Tokens: `--md-time-picker-box-color`, `--md-time-picker-box-shape`, `--md-time-picker-dial-color`, `--md-time-picker-period-selected-color`, plus the shared `--md-picker-container-color`, `--md-picker-container-shape`, `--md-picker-container-shadow`, `--md-picker-scrim-color`, `--md-picker-width` and `--md-picker-action-color`.
+
+## Examples
+
+Live demos: `index.html#/time-picker`
+
+### Modal
+
+```html
+<md-filled-button onclick="tp1.show()"><md-icon slot="icon">schedule</md-icon>Pick a time</md-filled-button><md-time-picker id="tp1" value="09:30" onchange="tpo.textContent=event.detail.value"></md-time-picker><code id="tpo">09:30</code>
+```
+
+### Inline dial, 24 hour
+
+```html
+<md-time-picker inline format="24" value="14:45"></md-time-picker>
+```
+
+### Keyboard input, 12 hour
+
+```html
+<md-time-picker inline mode="input" format="12" value="07:05"></md-time-picker>
+```
+
+### Wheel
+
+```html
+<md-time-picker inline mode="wheel" format="24" value="18:20"></md-time-picker>
+```
+
+
+---
+
+# Toggle Button
+
+`<md-toggle-button>`
+
+> Off is a pill, on is a rounded square. Pressing morphs the shape. New in 3.7.0.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/toggle-button/md-toggle-button.js"></script>
+```
+
+```js
+import './src/components/toggle-button/md-toggle-button.js';
+```
+
+## API
+
+### `<md-toggle-button>`
+
+Class `MdToggleButton` — extends `MdButtonBase`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `disabled` | `disabled` | Boolean |  | ✓ |
+| `soft-disabled` | `softDisabled` | Boolean |  | ✓ |
+| `href` | `href` | String |  | ✓ |
+| `download` | `download` | String |  | ✓ |
+| `target` | `target` | String |  | ✓ |
+| `trailing-icon` | `trailingIcon` | Boolean |  | ✓ |
+| `has-icon` | `hasIcon` | Boolean |  | ✓ |
+| `type` | `type` | String | `'button'` | ✓ |
+| `value` | `value` | String |  | ✓ |
+| `name` | `name` | String |  | ✓ |
+| `toggle` | `toggle` | Boolean |  | ✓ |
+| `selected` | `selected` | Boolean |  | ✓ |
+| `shape` | `shape` | String |  | ✓ |
+| `size` | `size` | String |  | ✓ |
+| `variant` | `variant` | String | `'filled'` | ✓ |
+
+**Other properties:** `form`, `labels`
+
+**Methods:** `contentHTML()`, `focus()`, `blur()`, `click()`
+
+**Events:** `input`, `change`
+
+**Slots:** `icon`, `(default)`
+
+**CSS parts:** `button`, `focus-ring`, `elevation`, `ripple`
+
+## CSS custom properties
+
+<details><summary>16 tokens</summary>
+
+- `--md-toggle-button-container-color`
+- `--md-toggle-button-container-height`
+- `--md-toggle-button-container-shape`
+- `--md-toggle-button-hover-state-layer-color`
+- `--md-toggle-button-icon-color`
+- `--md-toggle-button-label-text-color`
+- `--md-toggle-button-outline-color`
+- `--md-toggle-button-pressed-container-shape`
+- `--md-toggle-button-pressed-state-layer-color`
+- `--md-toggle-button-pressed-state-layer-opacity`
+- `--md-toggle-button-selected-container-color`
+- `--md-toggle-button-selected-container-shape`
+- `--md-toggle-button-selected-label-text-color`
+- `--md-toggle-button-selected-pressed-container-shape`
+- `--md-toggle-button-unselected-container-color`
+- `--md-toggle-button-unselected-label-text-color`
+
+</details>
+
+## Notes
+
+`variant`: filled · tonal · outlined · elevated. `size`: xs · s · m · l · xl. Use `selected` for the on state.
+
+## Examples
+
+Live demos: `index.html#/toggle-button`
+
+### Variants
+
+```html
+<md-toggle-button variant="filled">Off</md-toggle-button><md-toggle-button variant="filled" selected>On</md-toggle-button><md-toggle-button variant="tonal">Off</md-toggle-button><md-toggle-button variant="tonal" selected>On</md-toggle-button><md-toggle-button variant="outlined">Off</md-toggle-button><md-toggle-button variant="outlined" selected>On</md-toggle-button><md-toggle-button variant="elevated">Off</md-toggle-button><md-toggle-button variant="elevated" selected>On</md-toggle-button>
+```
+
+### Sizes xs to xl
+
+```html
+<md-toggle-button size="xs">XS</md-toggle-button><md-toggle-button size="s">S</md-toggle-button><md-toggle-button size="m">M</md-toggle-button><md-toggle-button size="l">L</md-toggle-button><md-toggle-button size="xl">XL</md-toggle-button>
+```
+
+
+---
+
+# Toolbar
+
+`<md-toolbar>`
+
+> Floating or standard pill toolbar with an optional fab slot.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/toolbar/md-toolbar.js"></script>
+```
+
+```js
+import './src/components/toolbar/md-toolbar.js';
+```
+
+## API
+
+### `<md-toolbar>`
+
+Class `MdToolbar`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `variant` | `variant` | String | `'vibrant'` | ✓ |
+| `vertical` | `vertical` | Boolean |  | ✓ |
+| `distribute` | `distribute` | Boolean |  | ✓ |
+
+**Slots:** `fab`, `(default)`
+
+**CSS parts:** `bar`
+
+## CSS custom properties
+
+<details><summary>9 tokens</summary>
+
+- `--md-icon-button-hover-icon-color`
+- `--md-icon-button-icon-color`
+- `--md-icon-button-pressed-container-color`
+- `--md-icon-button-pressed-container-shape`
+- `--md-icon-button-pressed-icon-color`
+- `--md-icon-button-pressed-rotation`
+- `--md-icon-button-pressed-toggle-rotation`
+- `--md-toolbar-container-color`
+- `--md-toolbar-icon-color`
+
+</details>
+
+## Notes
+
+`variant`: vibrant · standard · primary · tertiary · surface · error. `vertical` lays it out as a column. Slots: default (actions) and `fab`. New in 3.8.0: `distribute` stretches the toolbar to its container and spaces the actions evenly, and `md-toolbar-fab` is the highlighted pill FAB that sits between the icons (it turns upright when the toolbar is `vertical`). Tokens: `--md-toolbar-fab-container-color`, `--md-toolbar-fab-icon-color`. To expand a FAB into a toolbar, see FAB toolbar.
+
+## Examples
+
+Live demos: `index.html#/toolbars`
+
+### Vibrant (default)
+
+```html
+<md-toolbar variant="vibrant"><md-icon-button><md-icon>format_bold</md-icon></md-icon-button><md-icon-button><md-icon>format_italic</md-icon></md-icon-button><md-icon-button><md-icon>format_underlined</md-icon></md-icon-button></md-toolbar>
+```
+
+### Other variants
+
+```html
+<md-toolbar variant="standard"><md-icon-button><md-icon>format_bold</md-icon></md-icon-button><md-icon-button><md-icon>format_italic</md-icon></md-icon-button><md-icon-button><md-icon>format_underlined</md-icon></md-icon-button></md-toolbar><md-toolbar variant="primary"><md-icon-button><md-icon>format_bold</md-icon></md-icon-button><md-icon-button><md-icon>format_italic</md-icon></md-icon-button><md-icon-button><md-icon>format_underlined</md-icon></md-icon-button></md-toolbar><md-toolbar variant="tertiary"><md-icon-button><md-icon>format_bold</md-icon></md-icon-button><md-icon-button><md-icon>format_italic</md-icon></md-icon-button><md-icon-button><md-icon>format_underlined</md-icon></md-icon-button></md-toolbar><md-toolbar variant="surface"><md-icon-button><md-icon>format_bold</md-icon></md-icon-button><md-icon-button><md-icon>format_italic</md-icon></md-icon-button><md-icon-button><md-icon>format_underlined</md-icon></md-icon-button></md-toolbar><md-toolbar variant="error"><md-icon-button><md-icon>format_bold</md-icon></md-icon-button><md-icon-button><md-icon>format_italic</md-icon></md-icon-button><md-icon-button><md-icon>format_underlined</md-icon></md-icon-button></md-toolbar>
+```
+
+### Vertical
+
+```html
+<md-toolbar vertical><md-icon-button><md-icon>format_bold</md-icon></md-icon-button><md-icon-button><md-icon>format_italic</md-icon></md-icon-button></md-toolbar>
+```
+
+### With a FAB
+
+```html
+<md-toolbar><md-icon-button><md-icon>search</md-icon></md-icon-button><md-icon-button><md-icon>delete</md-icon></md-icon-button><md-icon-button><md-icon>archive</md-icon></md-icon-button><md-fab slot="fab" size="small" aria-label="Add"><md-icon slot="icon">add</md-icon></md-fab></md-toolbar>
+```
+
+### Toolbar FAB (3.8.0)
+
+```html
+<md-toolbar><md-icon-button aria-label="Search"><md-icon>search</md-icon></md-icon-button><md-icon-button aria-label="Delete"><md-icon>delete</md-icon></md-icon-button><md-toolbar-fab label="Add"><md-icon>add</md-icon></md-toolbar-fab><md-icon-button aria-label="Archive"><md-icon>archive</md-icon></md-icon-button><md-icon-button aria-label="More"><md-icon>more_vert</md-icon></md-icon-button></md-toolbar><md-toolbar vertical><md-icon-button aria-label="Search"><md-icon>search</md-icon></md-icon-button><md-toolbar-fab label="Add"><md-icon>add</md-icon></md-toolbar-fab><md-icon-button aria-label="Delete"><md-icon>delete</md-icon></md-icon-button></md-toolbar>
+```
+
+### distribute (3.8.0)
+
+```html
+<md-toolbar distribute style="width:100%"><md-icon-button aria-label="Home"><md-icon>home</md-icon></md-icon-button><md-icon-button aria-label="Search"><md-icon>search</md-icon></md-icon-button><md-toolbar-fab label="Add"><md-icon>add</md-icon></md-toolbar-fab><md-icon-button aria-label="Favorites"><md-icon>favorite</md-icon></md-icon-button><md-icon-button aria-label="Settings"><md-icon>settings</md-icon></md-icon-button></md-toolbar>
+```
+
+
+---
+
+# Tooltip
+
+`<md-tooltip>`
+
+> Plain and rich tooltips attached with the for attribute.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/tooltip/md-tooltip.js"></script>
+```
+
+```js
+import './src/components/tooltip/md-tooltip.js';
+```
+
+## API
+
+### `<md-tooltip>`
+
+Class `MdTooltip`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `for` | `for` | String |  | ✓ |
+| `variant` | `variant` | String | `'plain'` | ✓ |
+| `trigger` | `trigger` | String |  | ✓ |
+| `placement` | `placement` | String |  | ✓ |
+| `open` | `open` | Boolean |  | ✓ |
+| `delay` | `delay` | Number | `500` |  |
+| `heading` | `heading` | String |  |  |
+
+**Other properties:** `anchorElement`
+
+**Methods:** `show()`, `close()`
+
+**Slots:** `heading`, `action`, `(default)`
+
+**CSS parts:** `container`
+
+## CSS custom properties
+
+<details><summary>4 tokens</summary>
+
+- `--md-rich-tooltip-container-color`
+- `--md-tooltip-container-color`
+- `--md-tooltip-supporting-text-color`
+- `--md-tooltip-z-index`
+
+</details>
+
+## Notes
+
+`for` is the id of the anchor. Also: `variant` (plain | rich), `trigger`, `placement`, `delay` (500 ms), `open`, `heading`.
+
+## Examples
+
+Live demos: `index.html#/tooltips`
+
+### Plain
+
+```html
+<md-icon-button id="tt"><md-icon>info</md-icon></md-icon-button><md-tooltip for="tt">Plain tooltip</md-tooltip>
+```
+
+### Rich
+
+```html
+<md-icon-button id="tt2"><md-icon>help</md-icon></md-icon-button><md-tooltip for="tt2" variant="rich" heading="Rich tooltip">Supporting text goes here.</md-tooltip>
+```
+
+
+---
+
+# Top App Bar
+
+`<md-top-app-bar>`
+
+> Top app bars in small, center-aligned, medium and large sizes, with a built-in circled back button.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/top-app-bar/md-top-app-bar.js"></script>
+```
+
+```js
+import './src/components/top-app-bar/md-top-app-bar.js';
+```
+
+Also registers: `icon-button`, `search-bar` (used inside the shadow DOM).
+
+## API
+
+### `<md-top-app-bar>`
+
+Class `MdTopAppBar`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `type` | `type` | String | `'small'` | ✓ |
+| `headline` | `headline` | String |  |  |
+| `subtitle` | `subtitle` | String |  |  |
+| `scrolled` | `scrolled` | Boolean |  | ✓ |
+| `sticky` | `sticky` | Boolean |  | ✓ |
+| `scroll-target` | `scrollTarget` | String |  |  |
+| `circle-leading` | `circleLeading` | Boolean |  | ✓ |
+| `back` | `back` | Boolean |  | ✓ |
+| `back-label` | `backLabel` | String | `'Back'` |  |
+| `centered` | `centered` | Boolean |  | ✓ |
+| `search-placeholder` | `searchPlaceholder` | String | `'Search'` |  |
+
+**Events:** `back`
+
+**Slots:** `leading`, `headline`, `subtitle`, `search`, `search-trailing`, `trailing`, `headline-large`
+
+**CSS parts:** `bar`, `back-button`, `headline`, `search`
+
+## CSS custom properties
+
+<details><summary>7 tokens</summary>
+
+- `--md-icon-button-pressed-rotation`
+- `--md-top-app-bar-container-color`
+- `--md-top-app-bar-leading-container-color`
+- `--md-top-app-bar-leading-icon-color`
+- `--md-top-app-bar-leading-size`
+- `--md-top-app-bar-scrolled-container-color`
+- `--md-top-app-bar-subtitle-color`
+
+</details>
+
+## Notes
+
+`type`: small · center-aligned · medium · large · search. `subtitle`, `centered` and `search-placeholder` are new in 3.7.0. `back`, `back-label` (default “Back”) and `circle-leading` were added in 3.5.0. The `back` event bubbles, is composed and is cancelable. Tokens: `--md-top-app-bar-leading-size`, `-leading-container-color`, `-leading-icon-color`.
+
+## Examples
+
+Live demos: `index.html#/app-bars`
+
+### Small and center-aligned
+
+```html
+<md-top-app-bar style="width:100%" headline="Small"><md-icon-button slot="leading"><md-icon>menu</md-icon></md-icon-button></md-top-app-bar><md-top-app-bar style="width:100%" type="center-aligned" headline="Center"></md-top-app-bar>
+```
+
+### Medium
+
+```html
+<md-top-app-bar style="width:100%" type="medium" headline="Medium"></md-top-app-bar><md-top-app-bar style="width:100%" type="large" headline="Large"></md-top-app-bar>
+```
+
+### Back button and circle leading (3.5.0)
+
+```html
+<md-top-app-bar style="width:100%" headline="Settings" back></md-top-app-bar><md-top-app-bar style="width:100%" headline="Profile" circle-leading><md-icon-button slot="leading"><md-icon>menu</md-icon></md-icon-button></md-top-app-bar>
+```
+
+### Search, subtitle, centered (3.7.0)
+
+```html
+<md-top-app-bar style="width:100%" type="search" search-placeholder="Search mail"><md-icon-button slot="leading"><md-icon>menu</md-icon></md-icon-button></md-top-app-bar><md-top-app-bar style="width:100%" headline="Inbox" subtitle="12 unread"></md-top-app-bar><md-top-app-bar style="width:100%" type="large" centered headline="Large centered"></md-top-app-bar>
+```
+
+
+---
+
+# Top Popup
+
+`<md-top-popup>`
+
+> A card that slides down from the top edge. Swipe up to dismiss. New in 3.5.0.
+
+## Usage
+
+Load just this component (its dependencies are imported automatically):
+
+```html
+<script type="module" src="./src/components/top-popup/md-top-popup.js"></script>
+```
+
+```js
+import './src/components/top-popup/md-top-popup.js';
+```
+
+## API
+
+### `<md-top-popup>`
+
+Class `MdTopPopup`
+
+| Attribute | Property | Type | Default | Reflects |
+|---|---|---|---|---|
+| `open` | `open` | Boolean |  | ✓ |
+| `modal` | `modal` | Boolean |  | ✓ |
+| `duration` | `duration` | Number | `0` |  |
+| `no-swipe-dismiss` | `noSwipeDismiss` | Boolean |  | ✓ |
+| `quick` | `quick` | Boolean |  | ✓ |
+| `return-value` | `returnValue` | String |  |  |
+
+**Methods:** `show()`, `close()`, `toggle()`
+
+**Events:** `cancel`, `open`, `opened`, `close`, `closed`
+
+**Slots:** `icon`, `headline`, `content`, `actions`, `(default)`
+
+**CSS parts:** `root`, `scrim`, `container`, `headline`, `content`, `actions`
+
+## CSS custom properties
+
+<details><summary>33 tokens</summary>
+
+- `--md-elevated-button-container-color`
+- `--md-elevated-button-hover-state-layer-color`
+- `--md-elevated-button-icon-color`
+- `--md-elevated-button-label-text-color`
+- `--md-elevated-button-pressed-state-layer-color`
+- `--md-filled-tonal-button-container-color`
+- `--md-filled-tonal-button-hover-state-layer-color`
+- `--md-filled-tonal-button-icon-color`
+- `--md-filled-tonal-button-label-text-color`
+- `--md-filled-tonal-button-pressed-state-layer-color`
+- `--md-icon-size`
+- `--md-outlined-button-container-color`
+- `--md-outlined-button-hover-state-layer-color`
+- `--md-outlined-button-icon-color`
+- `--md-outlined-button-label-text-color`
+- `--md-outlined-button-outline-color`
+- `--md-outlined-button-pressed-state-layer-color`
+- `--md-text-button-container-color`
+- `--md-text-button-hover-state-layer-color`
+- `--md-text-button-icon-color`
+- `--md-text-button-label-text-color`
+- `--md-text-button-pressed-state-layer-color`
+- `--md-top-popup-action-container-color`
+- `--md-top-popup-action-label-text-color`
+- `--md-top-popup-container-color`
+- `--md-top-popup-container-shadow`
+- `--md-top-popup-container-shape`
+- `--md-top-popup-headline-color`
+- `--md-top-popup-icon-color`
+- `--md-top-popup-max-width`
+- `--md-top-popup-scrim-color`
+- `--md-top-popup-supporting-text-color`
+- `--md-top-popup-z-index`
+
+</details>
+
+## Notes
+
+Attributes: `open`, `modal`, `quick`, `no-swipe-dismiss`, `duration` (0 = no auto-dismiss), `return-value`. Methods: `show()`, `close()`, `toggle()`. Events: `open`, `opened`, `close`, `closed`, cancelable `cancel`. Buttons in the `actions` slot default to the primary colour (3.6.0).
+
+## Examples
+
+Live demos: `index.html#/top-popup`
+
+### Top popup
+
+```html
+<md-filled-tonal-button onclick="tp.show()">Show top popup</md-filled-tonal-button><md-top-popup id="tp" duration="5000"><md-icon slot="icon">fullscreen</md-icon><div slot="headline">Viewing full screen</div>Swipe up to exit.<div slot="actions"><md-text-button dialog-action="ok">Got it</md-text-button></div></md-top-popup>
+```
+
+
+---
+

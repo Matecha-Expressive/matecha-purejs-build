@@ -1,0 +1,95 @@
+# matecha
+
+> Material 3 Expressive web components, API-compatible with @material/web 2.5.0 (same tag names, attributes, properties, events, slots, parts and --md-* tokens). Dependency-free; 86 custom elements; version 3.9.0.
+
+Load everything with one module script (`matecha-3.9.0-all.js`), or load a single component file such as `src/components/button/md-button.js`; each component imports its own dependencies. Theme with the global `MateCha` (setSeed, setDark, setVariant, toast) or plain --md-sys-color-* tokens. Machine-readable API: custom-elements.json.
+
+## Docs
+
+- [README](README.md): usage, layout, build commands
+- [Component index](src/components/README.md): every component with its elements
+- [custom-elements.json](custom-elements.json): Custom Elements Manifest (attributes, events, slots, parts, CSS properties)
+- [Demo catalogue](index.html): live examples for every component (#/<page-id>)
+
+## Actions
+
+- [button](src/components/button/README.md): <md-elevated-button> <md-filled-button> <md-filled-tonal-button> <md-outlined-button> <md-text-button> — Five button types, with icons, square shape and full-width block. Shapes morph on press.
+- [connected-button-group](src/components/connected-button-group/README.md): <md-connected-button> <md-connected-button-group> — Connected buttons: the selected item widens and reveals its label.
+- [fab](src/components/fab/README.md): <md-fab> <md-branded-fab> — FAB, small FAB, extended FAB and branded FAB.
+- [fab-menu](src/components/fab-menu/README.md): <md-fab-menu-item> <md-fab-menu> — A FAB that expands into staggered action pills.
+- [icon-button](src/components/icon-button/README.md): <md-icon-button> <md-filled-icon-button> <md-filled-tonal-icon-button> <md-outlined-icon-button> — Standard, filled, tonal and outlined icon buttons, plus toggle.
+- [split-button](src/components/split-button/README.md): <md-split-button> — A main action plus a chevron that toggles a slotted menu.
+- [toggle-button](src/components/toggle-button/README.md): <md-toggle-button> — Off is a pill, on is a rounded square. Pressing morphs the shape. New in 3.7.0.
+
+## Communication
+
+- [badge](src/components/badge/README.md): <md-badge> — Small status badges, with or without a value.
+- [dialog](src/components/dialog/README.md): <md-dialog> — Basic, fullscreen and stacked dialogs built on the native dialog element.
+- [loading-indicator](src/components/loading-indicator/README.md): <md-loading-indicator> — A morphing-shape loader. The motion follows the Material reference animation since 3.8.0.
+- [progress](src/components/progress/README.md): <md-linear-progress> <md-circular-progress> — Linear and circular, determinate or indeterminate, with wavy and thick options.
+- [pull-to-refresh](src/components/pull-to-refresh/README.md): <md-pull-to-refresh> — Wrap scrollable content; drag down at the top to refresh. New in 3.5.0.
+- [snackbar](src/components/snackbar/README.md): <md-snackbar> — Transient messages with a queue and a promise result.
+- [tooltip](src/components/tooltip/README.md): <md-tooltip> — Plain and rich tooltips attached with the for attribute.
+- [top-popup](src/components/top-popup/README.md): <md-top-popup> — A card that slides down from the top edge. Swipe up to dismiss. New in 3.5.0.
+
+## Containment
+
+- [avatar](src/components/avatar/README.md): <md-avatar> — Avatars with initials or icons and four tones.
+- [bottom-app-bar](src/components/bottom-app-bar/README.md): <md-bottom-app-bar> — Action buttons with a FAB slot. New in 3.7.0.
+- [bottom-sheet](src/components/bottom-sheet/README.md): <md-bottom-sheet> — Modal or standard sheets with a drag handle and partial or expanded heights. New in 3.7.0.
+- [card](src/components/card/README.md): <md-card> — Filled, elevated, outlined and tonal cards, optionally interactive.
+- [carousel](src/components/carousel/README.md): <md-carousel-item> <md-carousel> — Drag or swipe through items. Four layouts. New in 3.7.0.
+- [divider](src/components/divider/README.md): <md-divider> — A thin line that separates content.
+- [fab-toolbar](src/components/fab-toolbar/README.md): <md-toolbar-fab> <md-fab-toolbar> — Floating or standard pill toolbar with an optional fab slot.
+- [list](src/components/list/README.md): <md-item> <md-list-item> <md-list> — The layout primitive behind list items: leading, headline, supporting text and trailing content.
+- [menu](src/components/menu/README.md): <md-menu> <md-menu-item> <md-sub-menu> — Menus with sub-menus and a tertiary “pink” variant.
+- [swipe](src/components/swipe/README.md): <md-swipe-action> <md-swipe-item> — Filled, elevated, outlined and tonal cards, optionally interactive.
+- [toolbar](src/components/toolbar/README.md): <md-toolbar> — Floating or standard pill toolbar with an optional fab slot.
+- [top-app-bar](src/components/top-app-bar/README.md): <md-top-app-bar> — Top app bars in small, center-aligned, medium and large sizes, with a built-in circled back button.
+
+## Navigation
+
+- [navigation-bar](src/components/navigation-bar/README.md): <md-navigation-tab> <md-navigation-bar> — Bottom or side navigation with a pill indicator and badges.
+- [navigation-drawer](src/components/navigation-drawer/README.md): <md-navigation-drawer-item> <md-navigation-drawer-header> <md-navigation-drawer-divider> <md-navigation-drawer> — Modal or standard drawer with header, items and dividers.
+- [navigation-rail](src/components/navigation-rail/README.md): <md-navigation-rail-item> <md-navigation-rail> — A vertical navigation bar. Press the menu button to expand it from 96 px to full width; labels move inside the pill. New in 3.6.0.
+- [tabs](src/components/tabs/README.md): <md-primary-tab> <md-secondary-tab> <md-tabs> — Primary and secondary tabs.
+
+## Selection
+
+- [checkbox](src/components/checkbox/README.md): <md-checkbox> — Checked, unchecked, indeterminate and disabled.
+- [chip](src/components/chip/README.md): <md-assist-chip> <md-suggestion-chip> <md-filter-chip> <md-input-chip> <md-chip-set> — Assist, filter, input and suggestion chips in a chip set.
+- [date-picker](src/components/date-picker/README.md): <md-date-picker> — Pick a date from a calendar or type it in. Localised through Intl, with min and max. New in 3.8.0.
+- [radio](src/components/radio/README.md): <md-radio> — Radio buttons grouped by name.
+- [segmented-button](src/components/segmented-button/README.md): <md-segmented-button> <md-segmented-button-set> <md-outlined-segmented-button> <md-outlined-segmented-button-set> — Single or multi choice in a segmented set. md-outlined-* aliases exist.
+- [slider](src/components/slider/README.md): <md-slider> — Thick track, detached handle. Sizes, vertical and icon were added in 3.5.0.
+- [switch](src/components/switch/README.md): <md-switch> — A 52×32 pill with a spring thumb.
+- [switch-bar](src/components/switch-bar/README.md): <md-switch-bar> — A full-width main-switch pill; the whole bar toggles. New in 3.5.0.
+- [time-picker](src/components/time-picker/README.md): <md-time-picker> — Pick a time on a dial, with the keyboard or with a scroll wheel. Modal or inline, 12 or 24 hour. New in 3.8.0.
+
+## Text inputs
+
+- [field](src/components/field/README.md): <md-filled-field> <md-outlined-field> — Filled and outlined text fields, plus the low-level field elements.
+- [search-bar](src/components/search-bar/README.md): <md-search-bar> — A pill search bar and the expanded search view (3.5.0), docked or fullscreen.
+- [search-view](src/components/search-view/README.md): <md-search-view> — A pill search bar and the expanded search view (3.5.0), docked or fullscreen.
+- [select](src/components/select/README.md): <md-select-option> <md-filled-select> <md-outlined-select> — Filled and outlined select with options.
+- [text-field](src/components/text-field/README.md): <md-filled-text-field> <md-outlined-text-field> — Stacks filled text fields into one connected block. New in 3.7.0.
+- [text-field-group](src/components/text-field-group/README.md): <md-text-field-group> — Stacks filled text fields into one connected block. New in 3.7.0.
+
+## Foundations
+
+- [elevation](src/components/elevation/README.md): <md-elevation> — The primitives every component is built from.
+- [focus-ring](src/components/focus-ring/README.md): <md-focus-ring> — The primitives every component is built from.
+- [icon](src/components/icon/README.md): <md-icon> — Material Symbols Rounded via md-icon. Set window.MATECHA_NO_FONTS to skip the font.
+- [ripple](src/components/ripple/README.md): <md-ripple> — The primitives every component is built from.
+
+## Core
+
+- [src/core/mate-element.js](src/core/mate-element.js): MateElement reactive base class, defineElement, css``, BASE_CSS, MOTION
+- [src/core/tokens.js](src/core/tokens.js): design tokens, injectTokens(), MateCha (HCT dynamic colour engine)
+- [src/core/utils.js](src/core/utils.js): shared helpers (ticker, swipe controller, popup placement, SVG constants)
+- [src/all.js](src/all.js): imports every component and fills window.MateChaComponents
+
+## Optional
+
+- [llms-full.txt](llms-full.txt): this index plus every component README inlined
+- [Bundle](matecha-3.9.0-all.js): single-file build
