@@ -10,6 +10,7 @@
 | [Bottom Sheet](./bottom-sheet/README.md) | `md-bottom-sheet` | Modal or standard sheets with a drag handle and partial or expanded heights. New in 3.7.0. |
 | [Button](./button/README.md) | `md-elevated-button` `md-filled-button` `md-filled-tonal-button` `md-outlined-button` `md-text-button` | Five button types, with icons, square shape and full-width block. Shapes morph on press. |
 | [Button Group](./button-group/README.md) | `md-button-group` `md-vertical-button-group` | Button group: a spaced row of buttons where the pressed button widens and its neighbours shrink; items that do not fit collapse into an overflow (⋮) menu. |
+| [Side Sheet](./side-sheet/README.md) | `md-side-sheet` | Side sheet: a panel that slides in from the side. Modal (with scrim) or `standard` (docked, pushes content), with an optional back button, headline, close button and an actions row. |
 | [Card](./card/README.md) | `md-card` | Filled, elevated, outlined and tonal cards, optionally interactive. |
 | [Carousel](./carousel/README.md) | `md-carousel-item` `md-carousel` | Drag or swipe through items. Four layouts. New in 3.7.0. |
 | [Checkbox](./checkbox/README.md) | `md-checkbox` | Checked, unchecked, indeterminate and disabled. |

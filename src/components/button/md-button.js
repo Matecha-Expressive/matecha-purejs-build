@@ -13,26 +13,26 @@ import { btnVars } from '../../core/utils.js';
 
 const BTN_CSS = css`
 :host{display:inline-flex;vertical-align:top;outline:none;-webkit-tap-highlight-color:transparent;min-width:0}
-:host([size=xs]){--_h:32px;--_px:12px;--_pxi:12px;--_gap:4px;--_r:16px;--_rp:8px;--_rs:8px;--_rsp:13px;--md-button-icon-size:20px;--_fs:14px;--_lh:20px}
-:host([size=s]){--_h:40px;--_px:16px;--_pxi:16px;--_gap:8px;--_r:20px;--_rp:10px;--_rs:12px;--_rsp:16px;--md-button-icon-size:20px;--_fs:14px;--_lh:20px}
-:host([size=m]){--_h:56px;--_px:24px;--_pxi:24px;--_gap:8px;--_r:28px;--_rp:14px;--_rs:16px;--_rsp:22px;--md-button-icon-size:24px;--_fs:16px;--_lh:24px}
-:host([size=l]){--_h:96px;--_px:48px;--_pxi:48px;--_gap:12px;--_r:48px;--_rp:24px;--_rs:28px;--_rsp:38px;--md-button-icon-size:32px;--_fs:24px;--_lh:32px}
-:host([size=xl]){--_h:136px;--_px:64px;--_pxi:64px;--_gap:16px;--_r:68px;--_rp:34px;--_rs:28px;--_rsp:54px;--md-button-icon-size:40px;--_fs:32px;--_lh:40px}
+:host([size=xs]){--_h:32px;--_px:12px;--_pxi:12px;--_gap:4px;--_r:16px;--_rp:8px;--_rs:12px;--_rsp:8px;--md-button-icon-size:20px;--_fs:14px;--_lh:20px}
+:host([size=s]){--_h:40px;--_px:16px;--_pxi:16px;--_gap:8px;--_r:20px;--_rp:8px;--_rs:12px;--_rsp:8px;--md-button-icon-size:20px;--_fs:14px;--_lh:20px}
+:host([size=m]){--_h:56px;--_px:24px;--_pxi:24px;--_gap:8px;--_r:28px;--_rp:12px;--_rs:16px;--_rsp:12px;--md-button-icon-size:24px;--_fs:16px;--_lh:24px}
+:host([size=l]){--_h:96px;--_px:48px;--_pxi:48px;--_gap:12px;--_r:48px;--_rp:16px;--_rs:28px;--_rsp:16px;--md-button-icon-size:32px;--_fs:24px;--_lh:32px}
+:host([size=xl]){--_h:136px;--_px:64px;--_pxi:64px;--_gap:16px;--_r:68px;--_rp:16px;--_rs:28px;--_rsp:16px;--md-button-icon-size:40px;--_fs:32px;--_lh:40px}
 :host([block]){display:flex;width:100%;--_h:var(--md-block-button-height,48px);--_r:var(--md-block-button-shape,calc(var(--_h)/2))}
 :host([disabled]),:host([soft-disabled]){pointer-events:none;cursor:default}
 .btn{-webkit-touch-callout:none;touch-action:manipulation;position:relative;display:inline-flex;align-items:center;justify-content:center;gap:var(--_gap,8px);width:100%;min-width:0;height:var(--_h,40px);padding:0 var(--_px,20px);margin:0;border:0;
 background:var(--_bg,transparent);color:var(--_fg);border-radius:var(--_r,20px);font:500 var(--_fs,14px)/var(--_lh,20px) var(--md-ref-typeface-plain,Inter,sans-serif);letter-spacing:.01em;text-decoration:none;text-transform:none;cursor:pointer;user-select:none;-webkit-user-select:none;outline:none;
 white-space:nowrap;vertical-align:top;-webkit-appearance:none;appearance:none;overflow:visible;
 transition:border-radius .32s cubic-bezier(.2,0,0,1),background-color .25s,color .25s,width .38s var(--mate-spring-fast),padding .38s var(--mate-spring-fast),transform .3s var(--mate-ease-decel),box-shadow .25s}
-.btn.hold{border-radius:var(--_rs,12px)}
+.btn.hold{border-radius:var(--_rp,8px)}
 :host([has-icon]:not([trailing-icon])) .btn{padding-inline-start:var(--_pxi,16px)}
 :host([has-icon][trailing-icon]) .btn{padding-inline-end:var(--_pxi,16px)}
 :host([toggle]) .btn{background:var(--_ubg,var(--_bg,transparent));color:var(--_ufg,var(--_fg))}
 :host([toggle][selected]) .btn{background:var(--_sbg,var(--_bg,transparent));color:var(--_sfg,var(--_fg));border-radius:var(--_rs,12px)}
-:host([toggle][selected]) .btn.hold{border-radius:var(--_rsp,16px)}
-:host([toggle]:not([selected])) .btn.hold{border-radius:var(--_rs,12px)}
-:host([shape=round]) .btn{border-radius:var(--_r,20px)}:host([shape=round]) .btn.hold{border-radius:var(--_rs,12px)}
-:host([shape=square]) .btn{border-radius:calc(var(--_rs,12px)*1.25)}:host([shape=square]) .btn.hold,:host([shape=square][toggle][selected]) .btn.hold{border-radius:var(--_rs,12px)}
+:host([toggle][selected]) .btn.hold{border-radius:var(--_rp,8px)}
+:host([toggle]:not([selected])) .btn.hold{border-radius:var(--_rp,8px)}
+:host([shape=round]) .btn{border-radius:var(--_r,20px)}:host([shape=round]) .btn.hold{border-radius:var(--_rp,8px)}
+:host([shape=square]) .btn{border-radius:var(--_rs,12px)}:host([shape=square]) .btn.hold,:host([shape=square][toggle][selected]) .btn.hold{border-radius:var(--_rp,8px)}
 .label{position:relative;display:inline-flex;align-items:center;overflow:hidden;text-overflow:ellipsis}
 .icon{position:relative;display:none;align-items:center;justify-content:center;color:var(--_ic,inherit)}
 :host([has-icon]) .icon{display:inline-flex}
@@ -116,7 +116,6 @@ class MdOutlinedButton extends MdButtonBase { static styles = btnVars('outlined-
 class MdTextButton extends MdButtonBase { static styles = btnVars('text-button', { bg: 'transparent', fg: 'var(--md-sys-color-primary)', ic: 'var(--md-sys-color-primary)', sbg: 'var(--md-sys-color-primary-container)', sfg: 'var(--md-sys-color-on-primary-container)', px: '12px' }) + css`:host([has-icon]:not([trailing-icon])) .btn{padding-inline-start:12px}:host([has-icon][trailing-icon]) .btn{padding-inline-end:12px}`; }
 
 MdTextButton.styles = MdTextButton.styles + css`
-:host{--_rp:var(--md-text-button-pressed-container-shape,20px)}
 :host(:not([toggle])) .btn.hold{background:var(--md-text-button-pressed-container-color,var(--md-sys-color-primary-container))}`;
 
 defineElement('md-elevated-button', MdElevatedButton);

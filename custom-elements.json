@@ -797,7 +797,7 @@
               "type": {
                 "text": "string"
               },
-              "default": "'submit'",
+              "default": "\"submit\"",
               "attribute": "type"
             },
             {
@@ -929,7 +929,7 @@
               "type": {
                 "text": "string"
               },
-              "default": "'submit'"
+              "default": "\"submit\""
             },
             {
               "name": "value",
@@ -1022,57 +1022,7 @@
           "members": [],
           "attributes": [],
           "tagName": "md-elevated-button",
-          "customElement": true,
-          "cssProperties": [
-            {
-              "name": "--md-elevated-button-container-color"
-            },
-            {
-              "name": "--md-elevated-button-container-height"
-            },
-            {
-              "name": "--md-elevated-button-container-shape"
-            },
-            {
-              "name": "--md-elevated-button-hover-state-layer-color"
-            },
-            {
-              "name": "--md-elevated-button-icon-color"
-            },
-            {
-              "name": "--md-elevated-button-label-text-color"
-            },
-            {
-              "name": "--md-elevated-button-outline-color"
-            },
-            {
-              "name": "--md-elevated-button-pressed-container-shape"
-            },
-            {
-              "name": "--md-elevated-button-pressed-state-layer-color"
-            },
-            {
-              "name": "--md-elevated-button-pressed-state-layer-opacity"
-            },
-            {
-              "name": "--md-elevated-button-selected-container-color"
-            },
-            {
-              "name": "--md-elevated-button-selected-container-shape"
-            },
-            {
-              "name": "--md-elevated-button-selected-label-text-color"
-            },
-            {
-              "name": "--md-elevated-button-selected-pressed-container-shape"
-            },
-            {
-              "name": "--md-elevated-button-unselected-container-color"
-            },
-            {
-              "name": "--md-elevated-button-unselected-label-text-color"
-            }
-          ]
+          "customElement": true
         },
         {
           "kind": "class",
@@ -1085,57 +1035,7 @@
           "members": [],
           "attributes": [],
           "tagName": "md-filled-button",
-          "customElement": true,
-          "cssProperties": [
-            {
-              "name": "--md-filled-button-container-color"
-            },
-            {
-              "name": "--md-filled-button-container-height"
-            },
-            {
-              "name": "--md-filled-button-container-shape"
-            },
-            {
-              "name": "--md-filled-button-hover-state-layer-color"
-            },
-            {
-              "name": "--md-filled-button-icon-color"
-            },
-            {
-              "name": "--md-filled-button-label-text-color"
-            },
-            {
-              "name": "--md-filled-button-outline-color"
-            },
-            {
-              "name": "--md-filled-button-pressed-container-shape"
-            },
-            {
-              "name": "--md-filled-button-pressed-state-layer-color"
-            },
-            {
-              "name": "--md-filled-button-pressed-state-layer-opacity"
-            },
-            {
-              "name": "--md-filled-button-selected-container-color"
-            },
-            {
-              "name": "--md-filled-button-selected-container-shape"
-            },
-            {
-              "name": "--md-filled-button-selected-label-text-color"
-            },
-            {
-              "name": "--md-filled-button-selected-pressed-container-shape"
-            },
-            {
-              "name": "--md-filled-button-unselected-container-color"
-            },
-            {
-              "name": "--md-filled-button-unselected-label-text-color"
-            }
-          ]
+          "customElement": true
         },
         {
           "kind": "class",
@@ -1148,57 +1048,7 @@
           "members": [],
           "attributes": [],
           "tagName": "md-filled-tonal-button",
-          "customElement": true,
-          "cssProperties": [
-            {
-              "name": "--md-filled-tonal-button-container-color"
-            },
-            {
-              "name": "--md-filled-tonal-button-container-height"
-            },
-            {
-              "name": "--md-filled-tonal-button-container-shape"
-            },
-            {
-              "name": "--md-filled-tonal-button-hover-state-layer-color"
-            },
-            {
-              "name": "--md-filled-tonal-button-icon-color"
-            },
-            {
-              "name": "--md-filled-tonal-button-label-text-color"
-            },
-            {
-              "name": "--md-filled-tonal-button-outline-color"
-            },
-            {
-              "name": "--md-filled-tonal-button-pressed-container-shape"
-            },
-            {
-              "name": "--md-filled-tonal-button-pressed-state-layer-color"
-            },
-            {
-              "name": "--md-filled-tonal-button-pressed-state-layer-opacity"
-            },
-            {
-              "name": "--md-filled-tonal-button-selected-container-color"
-            },
-            {
-              "name": "--md-filled-tonal-button-selected-container-shape"
-            },
-            {
-              "name": "--md-filled-tonal-button-selected-label-text-color"
-            },
-            {
-              "name": "--md-filled-tonal-button-selected-pressed-container-shape"
-            },
-            {
-              "name": "--md-filled-tonal-button-unselected-container-color"
-            },
-            {
-              "name": "--md-filled-tonal-button-unselected-label-text-color"
-            }
-          ]
+          "customElement": true
         },
         {
           "kind": "class",
@@ -1211,57 +1061,7 @@
           "members": [],
           "attributes": [],
           "tagName": "md-outlined-button",
-          "customElement": true,
-          "cssProperties": [
-            {
-              "name": "--md-outlined-button-container-color"
-            },
-            {
-              "name": "--md-outlined-button-container-height"
-            },
-            {
-              "name": "--md-outlined-button-container-shape"
-            },
-            {
-              "name": "--md-outlined-button-hover-state-layer-color"
-            },
-            {
-              "name": "--md-outlined-button-icon-color"
-            },
-            {
-              "name": "--md-outlined-button-label-text-color"
-            },
-            {
-              "name": "--md-outlined-button-outline-color"
-            },
-            {
-              "name": "--md-outlined-button-pressed-container-shape"
-            },
-            {
-              "name": "--md-outlined-button-pressed-state-layer-color"
-            },
-            {
-              "name": "--md-outlined-button-pressed-state-layer-opacity"
-            },
-            {
-              "name": "--md-outlined-button-selected-container-color"
-            },
-            {
-              "name": "--md-outlined-button-selected-container-shape"
-            },
-            {
-              "name": "--md-outlined-button-selected-label-text-color"
-            },
-            {
-              "name": "--md-outlined-button-selected-pressed-container-shape"
-            },
-            {
-              "name": "--md-outlined-button-unselected-container-color"
-            },
-            {
-              "name": "--md-outlined-button-unselected-label-text-color"
-            }
-          ]
+          "customElement": true
         },
         {
           "kind": "class",
@@ -1277,55 +1077,7 @@
           "customElement": true,
           "cssProperties": [
             {
-              "name": "--md-text-button-container-color"
-            },
-            {
-              "name": "--md-text-button-container-height"
-            },
-            {
-              "name": "--md-text-button-container-shape"
-            },
-            {
-              "name": "--md-text-button-hover-state-layer-color"
-            },
-            {
-              "name": "--md-text-button-icon-color"
-            },
-            {
-              "name": "--md-text-button-label-text-color"
-            },
-            {
-              "name": "--md-text-button-outline-color"
-            },
-            {
               "name": "--md-text-button-pressed-container-color"
-            },
-            {
-              "name": "--md-text-button-pressed-container-shape"
-            },
-            {
-              "name": "--md-text-button-pressed-state-layer-color"
-            },
-            {
-              "name": "--md-text-button-pressed-state-layer-opacity"
-            },
-            {
-              "name": "--md-text-button-selected-container-color"
-            },
-            {
-              "name": "--md-text-button-selected-container-shape"
-            },
-            {
-              "name": "--md-text-button-selected-label-text-color"
-            },
-            {
-              "name": "--md-text-button-selected-pressed-container-shape"
-            },
-            {
-              "name": "--md-text-button-unselected-container-color"
-            },
-            {
-              "name": "--md-text-button-unselected-label-text-color"
             }
           ]
         }
@@ -4548,46 +4300,16 @@
           "customElement": true,
           "cssProperties": [
             {
-              "name": "--md-icon-button-container-shape"
-            },
-            {
-              "name": "--md-icon-button-container-width"
-            },
-            {
-              "name": "--md-icon-button-icon-color"
-            },
-            {
               "name": "--md-icon-button-icon-size"
             },
             {
               "name": "--md-icon-button-pressed-container-color"
             },
             {
-              "name": "--md-icon-button-pressed-container-shape"
-            },
-            {
               "name": "--md-icon-button-pressed-rotation"
             },
             {
-              "name": "--md-icon-button-pressed-state-layer-opacity"
-            },
-            {
               "name": "--md-icon-button-pressed-toggle-rotation"
-            },
-            {
-              "name": "--md-icon-button-selected-container-color"
-            },
-            {
-              "name": "--md-icon-button-selected-container-shape"
-            },
-            {
-              "name": "--md-icon-button-selected-icon-color"
-            },
-            {
-              "name": "--md-icon-button-selected-pressed-container-shape"
-            },
-            {
-              "name": "--md-icon-button-unselected-icon-color"
             }
           ]
         },
@@ -4602,39 +4324,7 @@
           "members": [],
           "attributes": [],
           "tagName": "md-filled-icon-button",
-          "customElement": true,
-          "cssProperties": [
-            {
-              "name": "--md-filled-icon-button-container-shape"
-            },
-            {
-              "name": "--md-filled-icon-button-container-width"
-            },
-            {
-              "name": "--md-filled-icon-button-icon-color"
-            },
-            {
-              "name": "--md-filled-icon-button-pressed-container-shape"
-            },
-            {
-              "name": "--md-filled-icon-button-pressed-state-layer-opacity"
-            },
-            {
-              "name": "--md-filled-icon-button-selected-container-color"
-            },
-            {
-              "name": "--md-filled-icon-button-selected-container-shape"
-            },
-            {
-              "name": "--md-filled-icon-button-selected-icon-color"
-            },
-            {
-              "name": "--md-filled-icon-button-selected-pressed-container-shape"
-            },
-            {
-              "name": "--md-filled-icon-button-unselected-icon-color"
-            }
-          ]
+          "customElement": true
         },
         {
           "kind": "class",
@@ -4647,39 +4337,7 @@
           "members": [],
           "attributes": [],
           "tagName": "md-filled-tonal-icon-button",
-          "customElement": true,
-          "cssProperties": [
-            {
-              "name": "--md-filled-tonal-icon-button-container-shape"
-            },
-            {
-              "name": "--md-filled-tonal-icon-button-container-width"
-            },
-            {
-              "name": "--md-filled-tonal-icon-button-icon-color"
-            },
-            {
-              "name": "--md-filled-tonal-icon-button-pressed-container-shape"
-            },
-            {
-              "name": "--md-filled-tonal-icon-button-pressed-state-layer-opacity"
-            },
-            {
-              "name": "--md-filled-tonal-icon-button-selected-container-color"
-            },
-            {
-              "name": "--md-filled-tonal-icon-button-selected-container-shape"
-            },
-            {
-              "name": "--md-filled-tonal-icon-button-selected-icon-color"
-            },
-            {
-              "name": "--md-filled-tonal-icon-button-selected-pressed-container-shape"
-            },
-            {
-              "name": "--md-filled-tonal-icon-button-unselected-icon-color"
-            }
-          ]
+          "customElement": true
         },
         {
           "kind": "class",
@@ -4692,39 +4350,7 @@
           "members": [],
           "attributes": [],
           "tagName": "md-outlined-icon-button",
-          "customElement": true,
-          "cssProperties": [
-            {
-              "name": "--md-outlined-icon-button-container-shape"
-            },
-            {
-              "name": "--md-outlined-icon-button-container-width"
-            },
-            {
-              "name": "--md-outlined-icon-button-icon-color"
-            },
-            {
-              "name": "--md-outlined-icon-button-pressed-container-shape"
-            },
-            {
-              "name": "--md-outlined-icon-button-pressed-state-layer-opacity"
-            },
-            {
-              "name": "--md-outlined-icon-button-selected-container-color"
-            },
-            {
-              "name": "--md-outlined-icon-button-selected-container-shape"
-            },
-            {
-              "name": "--md-outlined-icon-button-selected-icon-color"
-            },
-            {
-              "name": "--md-outlined-icon-button-selected-pressed-container-shape"
-            },
-            {
-              "name": "--md-outlined-icon-button-unselected-icon-color"
-            }
-          ]
+          "customElement": true
         }
       ],
       "exports": [
@@ -4918,7 +4544,7 @@
               "type": {
                 "text": "string"
               },
-              "default": "'text'",
+              "default": "\"text\"",
               "attribute": "type"
             },
             {
@@ -4963,6 +4589,22 @@
             },
             {
               "kind": "field",
+              "name": "itemHeight",
+              "type": {
+                "text": "string"
+              },
+              "attribute": "height"
+            },
+            {
+              "kind": "field",
+              "name": "paddingBlock",
+              "type": {
+                "text": "string"
+              },
+              "attribute": "padding-block"
+            },
+            {
+              "kind": "field",
               "name": "isListItem"
             },
             {
@@ -4977,7 +4619,7 @@
               "type": {
                 "text": "string"
               },
-              "default": "'text'"
+              "default": "\"text\""
             },
             {
               "name": "href",
@@ -5012,6 +4654,20 @@
               "fieldName": "tapToggle",
               "type": {
                 "text": "boolean"
+              }
+            },
+            {
+              "name": "height",
+              "fieldName": "itemHeight",
+              "type": {
+                "text": "string"
+              }
+            },
+            {
+              "name": "padding-block",
+              "fieldName": "paddingBlock",
+              "type": {
+                "text": "string"
               }
             }
           ],
@@ -5068,10 +4724,19 @@
               "name": "--md-list-item-container-shape"
             },
             {
+              "name": "--md-list-item-min-height"
+            },
+            {
               "name": "--md-list-item-padding"
             },
             {
+              "name": "--md-list-item-padding-block"
+            },
+            {
               "name": "--md-list-item-pressed-container-color"
+            },
+            {
+              "name": "--md-list-item-row-min"
             }
           ]
         },
@@ -5094,6 +4759,30 @@
             },
             {
               "kind": "field",
+              "name": "itemHeight",
+              "type": {
+                "text": "string"
+              },
+              "attribute": "item-height"
+            },
+            {
+              "kind": "field",
+              "name": "itemPaddingBlock",
+              "type": {
+                "text": "string"
+              },
+              "attribute": "item-padding-block"
+            },
+            {
+              "kind": "field",
+              "name": "itemGap",
+              "type": {
+                "text": "string"
+              },
+              "attribute": "item-gap"
+            },
+            {
+              "kind": "field",
               "name": "items"
             },
             {
@@ -5112,6 +4801,27 @@
               "type": {
                 "text": "boolean"
               }
+            },
+            {
+              "name": "item-height",
+              "fieldName": "itemHeight",
+              "type": {
+                "text": "string"
+              }
+            },
+            {
+              "name": "item-padding-block",
+              "fieldName": "itemPaddingBlock",
+              "type": {
+                "text": "string"
+              }
+            },
+            {
+              "name": "item-gap",
+              "fieldName": "itemGap",
+              "type": {
+                "text": "string"
+              }
             }
           ],
           "slots": [
@@ -5126,16 +4836,28 @@
               "name": "--md-list-container-color"
             },
             {
+              "name": "--md-list-gap"
+            },
+            {
               "name": "--md-list-item-container-color"
             },
             {
               "name": "--md-list-item-container-shape"
             },
             {
+              "name": "--md-list-item-min-height"
+            },
+            {
               "name": "--md-list-item-padding"
             },
             {
+              "name": "--md-list-item-padding-block"
+            },
+            {
               "name": "--md-list-item-pressed-container-color"
+            },
+            {
+              "name": "--md-list-item-row-min"
             },
             {
               "name": "--md-list-padding"
@@ -7954,6 +7676,14 @@
             },
             {
               "kind": "field",
+              "name": "heading",
+              "type": {
+                "text": "string"
+              },
+              "attribute": "heading"
+            },
+            {
+              "kind": "field",
               "name": "anchorElement"
             },
             {
@@ -8040,6 +7770,13 @@
               "fieldName": "noClear",
               "type": {
                 "text": "boolean"
+              }
+            },
+            {
+              "name": "heading",
+              "fieldName": "heading",
+              "type": {
+                "text": "string"
               }
             }
           ],
@@ -8133,6 +7870,9 @@
               "name": "body"
             },
             {
+              "name": "heading"
+            },
+            {
               "name": "empty"
             }
           ],
@@ -8159,6 +7899,9 @@
             },
             {
               "name": "--md-search-view-header-height"
+            },
+            {
+              "name": "--md-search-view-heading-color"
             },
             {
               "name": "--md-search-view-icon-color"
@@ -9076,6 +8819,310 @@
           "declaration": {
             "name": "MdOutlinedSelect",
             "module": "src/components/select/md-select.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "src/components/side-sheet/md-side-sheet.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "MdSideSheet",
+          "description": "Side sheet: a panel that slides in from the side. Modal (with scrim) or `standard` (docked, pushes content), with an optional back button, headline, close button and an actions row.",
+          "superclass": {
+            "name": "MateElement",
+            "module": "src/core/mate-element.js"
+          },
+          "members": [
+            {
+              "kind": "field",
+              "name": "open",
+              "type": {
+                "text": "boolean"
+              },
+              "attribute": "open"
+            },
+            {
+              "kind": "field",
+              "name": "standard",
+              "type": {
+                "text": "boolean"
+              },
+              "attribute": "standard"
+            },
+            {
+              "kind": "field",
+              "name": "position",
+              "type": {
+                "text": "string"
+              },
+              "default": "\"end\"",
+              "attribute": "position"
+            },
+            {
+              "kind": "field",
+              "name": "headline",
+              "type": {
+                "text": "string"
+              },
+              "attribute": "headline"
+            },
+            {
+              "kind": "field",
+              "name": "back",
+              "type": {
+                "text": "boolean"
+              },
+              "attribute": "back"
+            },
+            {
+              "kind": "field",
+              "name": "noClose",
+              "type": {
+                "text": "boolean"
+              },
+              "attribute": "no-close"
+            },
+            {
+              "kind": "field",
+              "name": "hasActions",
+              "type": {
+                "text": "boolean"
+              },
+              "attribute": "has-actions"
+            },
+            {
+              "kind": "field",
+              "name": "quick",
+              "type": {
+                "text": "boolean"
+              },
+              "attribute": "quick"
+            },
+            {
+              "kind": "field",
+              "name": "returnValue",
+              "type": {
+                "text": "string"
+              },
+              "attribute": "return-value"
+            },
+            {
+              "kind": "method",
+              "name": "show"
+            },
+            {
+              "kind": "method",
+              "name": "close"
+            },
+            {
+              "kind": "method",
+              "name": "toggle"
+            }
+          ],
+          "attributes": [
+            {
+              "name": "open",
+              "fieldName": "open",
+              "type": {
+                "text": "boolean"
+              }
+            },
+            {
+              "name": "standard",
+              "fieldName": "standard",
+              "type": {
+                "text": "boolean"
+              }
+            },
+            {
+              "name": "position",
+              "fieldName": "position",
+              "type": {
+                "text": "string"
+              },
+              "default": "\"end\""
+            },
+            {
+              "name": "headline",
+              "fieldName": "headline",
+              "type": {
+                "text": "string"
+              }
+            },
+            {
+              "name": "back",
+              "fieldName": "back",
+              "type": {
+                "text": "boolean"
+              }
+            },
+            {
+              "name": "no-close",
+              "fieldName": "noClose",
+              "type": {
+                "text": "boolean"
+              }
+            },
+            {
+              "name": "has-actions",
+              "fieldName": "hasActions",
+              "type": {
+                "text": "boolean"
+              }
+            },
+            {
+              "name": "quick",
+              "fieldName": "quick",
+              "type": {
+                "text": "boolean"
+              }
+            },
+            {
+              "name": "return-value",
+              "fieldName": "returnValue",
+              "type": {
+                "text": "string"
+              }
+            }
+          ],
+          "events": [
+            {
+              "name": "back",
+              "type": {
+                "text": "Event"
+              }
+            },
+            {
+              "name": "cancel",
+              "type": {
+                "text": "Event"
+              }
+            },
+            {
+              "name": "open",
+              "type": {
+                "text": "Event"
+              }
+            },
+            {
+              "name": "opened",
+              "type": {
+                "text": "Event"
+              }
+            },
+            {
+              "name": "close",
+              "type": {
+                "text": "Event"
+              }
+            },
+            {
+              "name": "closed",
+              "type": {
+                "text": "Event"
+              }
+            }
+          ],
+          "slots": [
+            {
+              "name": "back-icon"
+            },
+            {
+              "name": "headline"
+            },
+            {
+              "name": "close-icon"
+            },
+            {
+              "name": "actions"
+            },
+            {
+              "name": ""
+            }
+          ],
+          "cssParts": [
+            {
+              "name": "root"
+            },
+            {
+              "name": "scrim"
+            },
+            {
+              "name": "sheet"
+            },
+            {
+              "name": "header"
+            },
+            {
+              "name": "back"
+            },
+            {
+              "name": "headline"
+            },
+            {
+              "name": "close"
+            },
+            {
+              "name": "content"
+            },
+            {
+              "name": "divider"
+            },
+            {
+              "name": "actions"
+            }
+          ],
+          "tagName": "md-side-sheet",
+          "customElement": true,
+          "cssProperties": [
+            {
+              "name": "--md-side-sheet-container-color"
+            },
+            {
+              "name": "--md-side-sheet-container-shadow"
+            },
+            {
+              "name": "--md-side-sheet-container-shape"
+            },
+            {
+              "name": "--md-side-sheet-divider-color"
+            },
+            {
+              "name": "--md-side-sheet-headline-color"
+            },
+            {
+              "name": "--md-side-sheet-scrim-color"
+            },
+            {
+              "name": "--md-side-sheet-standard-container-shape"
+            },
+            {
+              "name": "--md-side-sheet-width"
+            },
+            {
+              "name": "--md-side-sheet-z-index"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "MdSideSheet",
+          "declaration": {
+            "name": "MdSideSheet",
+            "module": "src/components/side-sheet/md-side-sheet.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "md-side-sheet",
+          "declaration": {
+            "name": "MdSideSheet",
+            "module": "src/components/side-sheet/md-side-sheet.js"
           }
         }
       ]

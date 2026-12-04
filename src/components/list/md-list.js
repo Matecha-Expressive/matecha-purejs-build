@@ -25,16 +25,20 @@ class MdItem extends MateElement {
 
 defineElement('md-item', MdItem);
 
+const _pxVar = (el, name, v) => { v = v == null ? '' : String(v).trim(); v ? el.style.setProperty(name, /^-?\d+(\.\d+)?$/.test(v) ? v + 'px' : v) : el.style.removeProperty(name); };
+
+const _hVar = (el, v) => { _pxVar(el, '--md-list-item-min-height', v); (v == null || String(v).trim() === '') ? el.style.removeProperty('--md-list-item-row-min') : el.style.setProperty('--md-list-item-row-min', '0px'); };
+
 class MdListItem extends MateElement {
   static delegatesFocus = true;
-  static props = { type: { type: String, reflect: true, default: 'text' }, href: { type: String, reflect: true }, target: { type: String, reflect: true }, disabled: { type: Boolean, reflect: true }, swipeOpen: { type: Boolean, attribute: 'swipe-open', reflect: true }, tapToggle: { type: Boolean, attribute: 'tap-toggle' } };
+  static props = { type: { type: String, reflect: true, default: 'text' }, href: { type: String, reflect: true }, target: { type: String, reflect: true }, disabled: { type: Boolean, reflect: true }, swipeOpen: { type: Boolean, attribute: 'swipe-open', reflect: true }, tapToggle: { type: Boolean, attribute: 'tap-toggle' }, itemHeight: { type: String, attribute: 'height' }, paddingBlock: { type: String, attribute: 'padding-block' } };
   static styles = css`
 :host{display:flex;position:relative;outline:none;-webkit-tap-highlight-color:transparent;--_r:var(--md-list-item-container-shape,22px);--_rp:14px;--_pos:var(--_r);
 --_bg:var(--md-list-item-container-color,var(--md-sys-color-surface-container-lowest));--md-ripple-hover-color:var(--md-sys-color-on-surface);--md-ripple-pressed-opacity:0;--md-ripple-pressed-color:var(--md-sys-color-on-surface)}
 :host([data-pos=top]){--_r:22px 22px 4px 4px;--_rp:14px 14px 8px 8px}:host([data-pos=mid]){--_r:4px;--_rp:10px}:host([data-pos=bot]){--_r:4px 4px 22px 22px;--_rp:8px 8px 14px 14px}:host([data-pos=single]){--_r:22px;--_rp:14px}
 :host([data-flat]){--_r:0;--_rp:0;--_bg:var(--md-list-item-container-color,transparent)}
 :host([disabled]){pointer-events:none;opacity:.38}
-.item{position:relative;display:flex;width:100%;box-sizing:border-box;padding:var(--md-list-item-padding,14px 16px);border:0;margin:0;background:var(--_bg);color:inherit;border-radius:var(--_r);text-decoration:none;text-align:start;font:inherit;outline:none;overflow:hidden;-webkit-appearance:none;appearance:none;
+.item{position:relative;display:flex;width:100%;box-sizing:border-box;min-height:var(--md-list-item-min-height,0);padding:var(--md-list-item-padding,var(--md-list-item-padding-block,14px) 16px);border:0;margin:0;background:var(--_bg);color:inherit;border-radius:var(--_r);text-decoration:none;text-align:start;font:inherit;outline:none;overflow:hidden;-webkit-appearance:none;appearance:none;
 transition:border-radius .35s var(--mate-spring-fast),background-color .25s}
 .item.hold{border-radius:var(--_rp)}
 :host([type=text]) .item{cursor:default}:host(:not([type=text])) .item{cursor:pointer}
@@ -63,6 +67,7 @@ md-ripple{border-radius:inherit}
   }
   get isListItem() { return true; }
   update() {
+    _hVar(this, this.itemHeight); _pxVar(this, '--md-list-item-padding-block', this.paddingBlock);
     const want = this.type === 'link' ? 'a' : this.type === 'button' ? 'button' : 'div'; if (want !== this._tag) this._mount();
     const it = this._item;
     if (this._tag === 'a') { this.disabled ? it.removeAttribute('href') : it.setAttribute('href', this.href); this.target ? it.setAttribute('target', this.target) : it.removeAttribute('target'); }
@@ -78,16 +83,16 @@ md-ripple{border-radius:inherit}
 defineElement('md-list-item', MdListItem);
 
 class MdList extends MateElement {
-  static props = { flat: { type: Boolean, reflect: true } };
+  static props = { flat: { type: Boolean, reflect: true }, itemHeight: { type: String, attribute: 'item-height' }, itemPaddingBlock: { type: String, attribute: 'item-padding-block' }, itemGap: { type: String, attribute: 'item-gap' } };
   static styles = css`
-:host{display:flex;flex-direction:column;gap:2px;background:var(--md-list-container-color,transparent);padding:var(--md-list-padding,0);margin:0;position:relative}
+:host{display:flex;flex-direction:column;gap:var(--md-list-gap,2px);background:var(--md-list-container-color,transparent);padding:var(--md-list-padding,0);margin:0;position:relative}
 :host([flat]){gap:0;padding:8px 0;background:var(--md-list-container-color,var(--md-sys-color-surface))}`;
   build() {
     this.shadowRoot.innerHTML = '<slot></slot>'; this.setAttribute('role', 'list');
     this.shadowRoot.querySelector('slot').addEventListener('slotchange', () => this._pos());
     this.addEventListener('keydown', e => this._key(e));
   }
-  update() { this._pos(); }
+  update() { _hVar(this, this.itemHeight); _pxVar(this, '--md-list-item-padding-block', this.itemPaddingBlock); _pxVar(this, '--md-list-gap', this.itemGap); this._pos(); }
   get items() { return Array.from(this.children).filter(c => c.isListItem || c.tagName === 'MD-ITEM' || c.hasAttribute('md-list-item')); }
   _pos() {
     const items = this.items.filter(i => i.isListItem), n = items.length;

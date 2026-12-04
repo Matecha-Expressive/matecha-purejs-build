@@ -54,6 +54,7 @@ import './components/navigation-rail/md-navigation-rail.js';
 import './components/toggle-button/md-toggle-button.js';
 import './components/bottom-app-bar/md-bottom-app-bar.js';
 import './components/bottom-sheet/md-bottom-sheet.js';
+import './components/side-sheet/md-side-sheet.js';
 import './components/carousel/md-carousel.js';
 import './components/text-field-group/md-text-field-group.js';
 import './components/fab-toolbar/md-fab-toolbar.js';
@@ -106,6 +107,7 @@ export { MdNavigationRail, MdNavigationRailItem } from './components/navigation-
 export { MdToggleButton } from './components/toggle-button/md-toggle-button.js';
 export { MdBottomAppBar } from './components/bottom-app-bar/md-bottom-app-bar.js';
 export { MdBottomSheet } from './components/bottom-sheet/md-bottom-sheet.js';
+export { MdSideSheet } from './components/side-sheet/md-side-sheet.js';
 export { MdCarousel, MdCarouselItem } from './components/carousel/md-carousel.js';
 export { MdTextFieldGroup } from './components/text-field-group/md-text-field-group.js';
 export { MdFabToolbar, MdToolbarFab } from './components/fab-toolbar/md-fab-toolbar.js';
@@ -138,5 +140,5 @@ if (typeof window !== 'undefined' && window.MateChaComponents) {
 
 if (typeof window !== 'undefined' && window.MateChaComponents) {
   window.MateChaComponents.version = '4.0.0';
-  window.MateChaComponents.expressive.push('md-button-group', 'md-vertical-button-group');
+  window.MateChaComponents.expressive.push('md-button-group', 'md-vertical-button-group', 'md-side-sheet');
 }

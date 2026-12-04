@@ -322,7 +322,7 @@ if (typeof document !== 'undefined') {
 }
 
 const btnVars = (n, o) => css`
-:host{--md-ripple-pressed-opacity:var(--md-${n}-pressed-state-layer-opacity,0);--_r:var(--md-${n}-container-shape,20px);--_rp:var(--md-${n}-pressed-container-shape,10px);--_rs:var(--md-${n}-selected-container-shape,12px);--_rsp:var(--md-${n}-selected-pressed-container-shape,16px);
+:host{--md-ripple-pressed-opacity:var(--md-${n}-pressed-state-layer-opacity,0);--_r:var(--md-${n}-container-shape,20px);--_rp:var(--md-${n}-pressed-container-shape,8px);--_rs:var(--md-${n}-selected-container-shape,12px);--_rsp:var(--md-${n}-selected-pressed-container-shape,8px);
 --_h:var(--md-${n}-container-height,40px);--_bg:var(--md-${n}-container-color,${o.bg});--_fg:var(--md-${n}-label-text-color,${o.fg});--_ic:var(--md-${n}-icon-color,${o.ic || 'inherit'});
 --_ubg:var(--md-${n}-unselected-container-color,${o.ubg || o.bg});--_ufg:var(--md-${n}-unselected-label-text-color,${o.ufg || o.fg});
 --_sbg:var(--md-${n}-selected-container-color,${o.sbg || o.bg});--_sfg:var(--md-${n}-selected-label-text-color,${o.sfg || o.fg});
@@ -396,7 +396,7 @@ class _SwipeCtl {
 const _swipeActions = (slot, open) => slot.assignedElements({ flatten: true }).forEach((a, i) => { a.toggleAttribute('data-open', open); a.style.setProperty('--_d', open ? `${(.02 + i * .03).toFixed(2)}s` : '0s'); });
 
 const ITEM_LAYOUT = `
-.row{position:relative;display:flex;align-items:center;gap:var(--md-list-item-gap,14px);min-height:var(--md-list-item-one-line-container-height,56px);box-sizing:border-box;width:100%}
+.row{position:relative;display:flex;align-items:center;gap:var(--md-list-item-gap,14px);min-height:var(--md-list-item-row-min,var(--md-list-item-one-line-container-height,56px));box-sizing:border-box;width:100%}
 .body{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:2px;text-align:start}
 .overline{display:none;font:500 11px/16px var(--md-ref-typeface-plain,Inter,sans-serif);letter-spacing:.5px;text-transform:uppercase;color:var(--md-sys-color-on-surface-variant)}
 .headline{font:500 15px/20px var(--md-ref-typeface-plain,Inter,sans-serif);color:var(--md-list-item-label-text-color,var(--md-sys-color-on-surface));overflow:hidden;text-overflow:ellipsis}
@@ -601,26 +601,26 @@ defineElement('md-divider', MdDivider);
 
 const BTN_CSS = css`
 :host{display:inline-flex;vertical-align:top;outline:none;-webkit-tap-highlight-color:transparent;min-width:0}
-:host([size=xs]){--_h:32px;--_px:12px;--_pxi:12px;--_gap:4px;--_r:16px;--_rp:8px;--_rs:8px;--_rsp:13px;--md-button-icon-size:20px;--_fs:14px;--_lh:20px}
-:host([size=s]){--_h:40px;--_px:16px;--_pxi:16px;--_gap:8px;--_r:20px;--_rp:10px;--_rs:12px;--_rsp:16px;--md-button-icon-size:20px;--_fs:14px;--_lh:20px}
-:host([size=m]){--_h:56px;--_px:24px;--_pxi:24px;--_gap:8px;--_r:28px;--_rp:14px;--_rs:16px;--_rsp:22px;--md-button-icon-size:24px;--_fs:16px;--_lh:24px}
-:host([size=l]){--_h:96px;--_px:48px;--_pxi:48px;--_gap:12px;--_r:48px;--_rp:24px;--_rs:28px;--_rsp:38px;--md-button-icon-size:32px;--_fs:24px;--_lh:32px}
-:host([size=xl]){--_h:136px;--_px:64px;--_pxi:64px;--_gap:16px;--_r:68px;--_rp:34px;--_rs:28px;--_rsp:54px;--md-button-icon-size:40px;--_fs:32px;--_lh:40px}
+:host([size=xs]){--_h:32px;--_px:12px;--_pxi:12px;--_gap:4px;--_r:16px;--_rp:8px;--_rs:12px;--_rsp:8px;--md-button-icon-size:20px;--_fs:14px;--_lh:20px}
+:host([size=s]){--_h:40px;--_px:16px;--_pxi:16px;--_gap:8px;--_r:20px;--_rp:8px;--_rs:12px;--_rsp:8px;--md-button-icon-size:20px;--_fs:14px;--_lh:20px}
+:host([size=m]){--_h:56px;--_px:24px;--_pxi:24px;--_gap:8px;--_r:28px;--_rp:12px;--_rs:16px;--_rsp:12px;--md-button-icon-size:24px;--_fs:16px;--_lh:24px}
+:host([size=l]){--_h:96px;--_px:48px;--_pxi:48px;--_gap:12px;--_r:48px;--_rp:16px;--_rs:28px;--_rsp:16px;--md-button-icon-size:32px;--_fs:24px;--_lh:32px}
+:host([size=xl]){--_h:136px;--_px:64px;--_pxi:64px;--_gap:16px;--_r:68px;--_rp:16px;--_rs:28px;--_rsp:16px;--md-button-icon-size:40px;--_fs:32px;--_lh:40px}
 :host([block]){display:flex;width:100%;--_h:var(--md-block-button-height,48px);--_r:var(--md-block-button-shape,calc(var(--_h)/2))}
 :host([disabled]),:host([soft-disabled]){pointer-events:none;cursor:default}
 .btn{-webkit-touch-callout:none;touch-action:manipulation;position:relative;display:inline-flex;align-items:center;justify-content:center;gap:var(--_gap,8px);width:100%;min-width:0;height:var(--_h,40px);padding:0 var(--_px,20px);margin:0;border:0;
 background:var(--_bg,transparent);color:var(--_fg);border-radius:var(--_r,20px);font:500 var(--_fs,14px)/var(--_lh,20px) var(--md-ref-typeface-plain,Inter,sans-serif);letter-spacing:.01em;text-decoration:none;text-transform:none;cursor:pointer;user-select:none;-webkit-user-select:none;outline:none;
 white-space:nowrap;vertical-align:top;-webkit-appearance:none;appearance:none;overflow:visible;
 transition:border-radius .32s cubic-bezier(.2,0,0,1),background-color .25s,color .25s,width .38s var(--mate-spring-fast),padding .38s var(--mate-spring-fast),transform .3s var(--mate-ease-decel),box-shadow .25s}
-.btn.hold{border-radius:var(--_rs,12px)}
+.btn.hold{border-radius:var(--_rp,8px)}
 :host([has-icon]:not([trailing-icon])) .btn{padding-inline-start:var(--_pxi,16px)}
 :host([has-icon][trailing-icon]) .btn{padding-inline-end:var(--_pxi,16px)}
 :host([toggle]) .btn{background:var(--_ubg,var(--_bg,transparent));color:var(--_ufg,var(--_fg))}
 :host([toggle][selected]) .btn{background:var(--_sbg,var(--_bg,transparent));color:var(--_sfg,var(--_fg));border-radius:var(--_rs,12px)}
-:host([toggle][selected]) .btn.hold{border-radius:var(--_rsp,16px)}
-:host([toggle]:not([selected])) .btn.hold{border-radius:var(--_rs,12px)}
-:host([shape=round]) .btn{border-radius:var(--_r,20px)}:host([shape=round]) .btn.hold{border-radius:var(--_rs,12px)}
-:host([shape=square]) .btn{border-radius:calc(var(--_rs,12px)*1.25)}:host([shape=square]) .btn.hold,:host([shape=square][toggle][selected]) .btn.hold{border-radius:var(--_rs,12px)}
+:host([toggle][selected]) .btn.hold{border-radius:var(--_rp,8px)}
+:host([toggle]:not([selected])) .btn.hold{border-radius:var(--_rp,8px)}
+:host([shape=round]) .btn{border-radius:var(--_r,20px)}:host([shape=round]) .btn.hold{border-radius:var(--_rp,8px)}
+:host([shape=square]) .btn{border-radius:var(--_rs,12px)}:host([shape=square]) .btn.hold,:host([shape=square][toggle][selected]) .btn.hold{border-radius:var(--_rp,8px)}
 .label{position:relative;display:inline-flex;align-items:center;overflow:hidden;text-overflow:ellipsis}
 .icon{position:relative;display:none;align-items:center;justify-content:center;color:var(--_ic,inherit)}
 :host([has-icon]) .icon{display:inline-flex}
@@ -704,7 +704,6 @@ class MdOutlinedButton extends MdButtonBase { static styles = btnVars('outlined-
 class MdTextButton extends MdButtonBase { static styles = btnVars('text-button', { bg: 'transparent', fg: 'var(--md-sys-color-primary)', ic: 'var(--md-sys-color-primary)', sbg: 'var(--md-sys-color-primary-container)', sfg: 'var(--md-sys-color-on-primary-container)', px: '12px' }) + css`:host([has-icon]:not([trailing-icon])) .btn{padding-inline-start:12px}:host([has-icon][trailing-icon]) .btn{padding-inline-end:12px}`; }
 
 MdTextButton.styles = MdTextButton.styles + css`
-:host{--_rp:var(--md-text-button-pressed-container-shape,20px)}
 :host(:not([toggle])) .btn.hold{background:var(--md-text-button-pressed-container-color,var(--md-sys-color-primary-container))}`;
 
 defineElement('md-elevated-button', MdElevatedButton);
@@ -725,20 +724,20 @@ defineElement('md-filled-tonal-button', MdFilledTonalButton);
 const IBTN_CSS = css`
 :host{display:inline-flex;vertical-align:top;outline:none;-webkit-tap-highlight-color:transparent;width:var(--_w,40px);height:var(--_w,40px);--_gap:0}
 :host([disabled]),:host([soft-disabled]){pointer-events:none}
-:host([size=xs]){--_w:32px;--_r:16px;--_rp:8px;--_rs:8px;--_rsp:13px;--md-icon-button-icon-size:20px}
-:host([size=s]){--_w:40px;--_r:20px;--_rp:10px;--_rs:12px;--_rsp:16px;--md-icon-button-icon-size:24px}
-:host([size=m]){--_w:56px;--_r:28px;--_rp:14px;--_rs:16px;--_rsp:22px;--md-icon-button-icon-size:24px}
-:host([size=l]){--_w:96px;--_r:48px;--_rp:24px;--_rs:28px;--_rsp:38px;--md-icon-button-icon-size:32px}
-:host([size=xl]){--_w:136px;--_r:68px;--_rp:34px;--_rs:28px;--_rsp:54px;--md-icon-button-icon-size:40px}
+:host([size=xs]){--_w:32px;--_r:16px;--_rp:8px;--_rs:12px;--_rsp:8px;--md-icon-button-icon-size:20px}
+:host([size=s]){--_w:40px;--_r:20px;--_rp:8px;--_rs:12px;--_rsp:8px;--md-icon-button-icon-size:24px}
+:host([size=m]){--_w:56px;--_r:28px;--_rp:12px;--_rs:16px;--_rsp:12px;--md-icon-button-icon-size:24px}
+:host([size=l]){--_w:96px;--_r:48px;--_rp:16px;--_rs:28px;--_rsp:16px;--md-icon-button-icon-size:32px}
+:host([size=xl]){--_w:136px;--_r:68px;--_rp:16px;--_rs:28px;--_rsp:16px;--md-icon-button-icon-size:40px}
 .btn{-webkit-touch-callout:none;touch-action:manipulation;position:relative;display:inline-flex;align-items:center;justify-content:center;width:100%;height:100%;padding:0;margin:0;border:0;background:var(--_bg,transparent);color:var(--_fg);border-radius:var(--_r,20px);cursor:pointer;outline:none;text-decoration:none;
 font-size:var(--md-icon-button-icon-size,24px);transition:border-radius .32s cubic-bezier(.2,0,0,1),background-color .25s,color .25s,transform .3s var(--mate-ease-decel)}
-.btn.hold{border-radius:var(--_rs,12px)}
-:host([shape=round]) .btn{border-radius:var(--_r,20px)}:host([shape=round]) .btn.hold{border-radius:var(--_rs,12px)}
-:host([shape=square]) .btn{border-radius:calc(var(--_rs,12px)*1.25)}:host([shape=square]) .btn.hold,:host([shape=square][toggle][selected]) .btn.hold{border-radius:var(--_rs,12px)}
+.btn.hold{border-radius:var(--_rp,8px)}
+:host([shape=round]) .btn{border-radius:var(--_r,20px)}:host([shape=round]) .btn.hold{border-radius:var(--_rp,8px)}
+:host([shape=square]) .btn{border-radius:var(--_rs,12px)}:host([shape=square]) .btn.hold,:host([shape=square][toggle][selected]) .btn.hold{border-radius:var(--_rp,8px)}
 :host([toggle]) .btn{background:var(--_ubg,var(--_bg,transparent));color:var(--_ufg,var(--_fg))}
 :host([toggle][selected]) .btn{background:var(--_sbg,var(--_bg,transparent));color:var(--_sfg,var(--_fg));border-radius:var(--_rs,12px)}
-:host([toggle][selected]) .btn.hold{border-radius:var(--_rsp,16px)}
-:host([toggle]:not([selected])) .btn.hold{border-radius:var(--_rs,12px)}
+:host([toggle][selected]) .btn.hold{border-radius:var(--_rp,8px)}
+:host([toggle]:not([selected])) .btn.hold{border-radius:var(--_rp,8px)}
 .icon{position:relative;display:inline-flex;align-items:center;justify-content:center;--md-icon-size:var(--md-icon-button-icon-size,24px)}
 .icon.sel{display:none}:host([toggle][selected]) .icon.sel.has{display:inline-flex}:host([toggle][selected]) .icon.def.alt{display:none}
 ::slotted(*){font-size:var(--md-icon-button-icon-size,24px);--md-icon-size:var(--md-icon-button-icon-size,24px)}
@@ -748,7 +747,7 @@ font-size:var(--md-icon-button-icon-size,24px);transition:border-radius .32s cub
 :host([disabled]) .outline{border-color:color-mix(in srgb,var(--md-sys-color-on-surface) 12%,transparent)}`;
 
 const ibVars = (n, o) => css`
-:host{--md-ripple-pressed-opacity:var(--md-${n}-pressed-state-layer-opacity,0);--_r:var(--md-${n}-container-shape,20px);--_rp:var(--md-${n}-pressed-container-shape,10px);--_rs:var(--md-${n}-selected-container-shape,12px);--_rsp:var(--md-${n}-selected-pressed-container-shape,16px);
+:host{--md-ripple-pressed-opacity:var(--md-${n}-pressed-state-layer-opacity,0);--_r:var(--md-${n}-container-shape,20px);--_rp:var(--md-${n}-pressed-container-shape,8px);--_rs:var(--md-${n}-selected-container-shape,12px);--_rsp:var(--md-${n}-selected-pressed-container-shape,8px);
 --_w:var(--md-${n}-container-width,40px);--_bg:${o.bg};--_fg:var(--md-${n}-icon-color,${o.fg});--_ubg:${o.ubg || o.bg};--_ufg:var(--md-${n}-unselected-icon-color,${o.ufg || o.fg});
 --_sbg:var(--md-${n}-selected-container-color,${o.sbg || o.bg});--_sfg:var(--md-${n}-selected-icon-color,${o.sfg || o.fg});--_dbg:${o.dbg || 'transparent'};--_bw:${o.bw || '0'};--_bd:${o.bd || 'transparent'};
 --md-ripple-hover-color:${o.fg};--md-ripple-pressed-color:${o.fg}}
@@ -782,7 +781,6 @@ class MdFilledTonalIconButton extends MdIconButtonBase { static styles = ibVars(
 class MdOutlinedIconButton extends MdIconButtonBase { static styles = ibVars('outlined-icon-button', { bg: 'transparent', fg: 'var(--md-sys-color-on-surface-variant)', sbg: 'var(--md-sys-color-inverse-surface)', sfg: 'var(--md-sys-color-inverse-on-surface)', bw: '1px', bd: 'var(--md-sys-color-outline)' }); }
 
 MdIconButton.styles = MdIconButton.styles + css`
-:host{--_rp:var(--md-icon-button-pressed-container-shape,20px)}
 .btn{transition:border-radius .32s cubic-bezier(.2,0,0,1),background-color .25s,color .25s,transform .3s var(--mate-spring-fast)}
 :host(:not([toggle])) .btn.hold{background:var(--md-icon-button-pressed-container-color,var(--md-sys-color-primary-container));transform:rotate(var(--md-icon-button-pressed-rotation,35deg))}
 :host([toggle]) .btn.hold{transform:rotate(var(--md-icon-button-pressed-toggle-rotation,24deg)) scale(.9)}`;
@@ -1692,16 +1690,20 @@ class MdItem extends MateElement {
 
 defineElement('md-item', MdItem);
 
+const _pxVar = (el, name, v) => { v = v == null ? '' : String(v).trim(); v ? el.style.setProperty(name, /^-?\d+(\.\d+)?$/.test(v) ? v + 'px' : v) : el.style.removeProperty(name); };
+
+const _hVar = (el, v) => { _pxVar(el, '--md-list-item-min-height', v); (v == null || String(v).trim() === '') ? el.style.removeProperty('--md-list-item-row-min') : el.style.setProperty('--md-list-item-row-min', '0px'); };
+
 class MdListItem extends MateElement {
   static delegatesFocus = true;
-  static props = { type: { type: String, reflect: true, default: 'text' }, href: { type: String, reflect: true }, target: { type: String, reflect: true }, disabled: { type: Boolean, reflect: true }, swipeOpen: { type: Boolean, attribute: 'swipe-open', reflect: true }, tapToggle: { type: Boolean, attribute: 'tap-toggle' } };
+  static props = { type: { type: String, reflect: true, default: 'text' }, href: { type: String, reflect: true }, target: { type: String, reflect: true }, disabled: { type: Boolean, reflect: true }, swipeOpen: { type: Boolean, attribute: 'swipe-open', reflect: true }, tapToggle: { type: Boolean, attribute: 'tap-toggle' }, itemHeight: { type: String, attribute: 'height' }, paddingBlock: { type: String, attribute: 'padding-block' } };
   static styles = css`
 :host{display:flex;position:relative;outline:none;-webkit-tap-highlight-color:transparent;--_r:var(--md-list-item-container-shape,22px);--_rp:14px;--_pos:var(--_r);
 --_bg:var(--md-list-item-container-color,var(--md-sys-color-surface-container-lowest));--md-ripple-hover-color:var(--md-sys-color-on-surface);--md-ripple-pressed-opacity:0;--md-ripple-pressed-color:var(--md-sys-color-on-surface)}
 :host([data-pos=top]){--_r:22px 22px 4px 4px;--_rp:14px 14px 8px 8px}:host([data-pos=mid]){--_r:4px;--_rp:10px}:host([data-pos=bot]){--_r:4px 4px 22px 22px;--_rp:8px 8px 14px 14px}:host([data-pos=single]){--_r:22px;--_rp:14px}
 :host([data-flat]){--_r:0;--_rp:0;--_bg:var(--md-list-item-container-color,transparent)}
 :host([disabled]){pointer-events:none;opacity:.38}
-.item{position:relative;display:flex;width:100%;box-sizing:border-box;padding:var(--md-list-item-padding,14px 16px);border:0;margin:0;background:var(--_bg);color:inherit;border-radius:var(--_r);text-decoration:none;text-align:start;font:inherit;outline:none;overflow:hidden;-webkit-appearance:none;appearance:none;
+.item{position:relative;display:flex;width:100%;box-sizing:border-box;min-height:var(--md-list-item-min-height,0);padding:var(--md-list-item-padding,var(--md-list-item-padding-block,14px) 16px);border:0;margin:0;background:var(--_bg);color:inherit;border-radius:var(--_r);text-decoration:none;text-align:start;font:inherit;outline:none;overflow:hidden;-webkit-appearance:none;appearance:none;
 transition:border-radius .35s var(--mate-spring-fast),background-color .25s}
 .item.hold{border-radius:var(--_rp)}
 :host([type=text]) .item{cursor:default}:host(:not([type=text])) .item{cursor:pointer}
@@ -1730,6 +1732,7 @@ md-ripple{border-radius:inherit}
   }
   get isListItem() { return true; }
   update() {
+    _hVar(this, this.itemHeight); _pxVar(this, '--md-list-item-padding-block', this.paddingBlock);
     const want = this.type === 'link' ? 'a' : this.type === 'button' ? 'button' : 'div'; if (want !== this._tag) this._mount();
     const it = this._item;
     if (this._tag === 'a') { this.disabled ? it.removeAttribute('href') : it.setAttribute('href', this.href); this.target ? it.setAttribute('target', this.target) : it.removeAttribute('target'); }
@@ -1745,16 +1748,16 @@ md-ripple{border-radius:inherit}
 defineElement('md-list-item', MdListItem);
 
 class MdList extends MateElement {
-  static props = { flat: { type: Boolean, reflect: true } };
+  static props = { flat: { type: Boolean, reflect: true }, itemHeight: { type: String, attribute: 'item-height' }, itemPaddingBlock: { type: String, attribute: 'item-padding-block' }, itemGap: { type: String, attribute: 'item-gap' } };
   static styles = css`
-:host{display:flex;flex-direction:column;gap:2px;background:var(--md-list-container-color,transparent);padding:var(--md-list-padding,0);margin:0;position:relative}
+:host{display:flex;flex-direction:column;gap:var(--md-list-gap,2px);background:var(--md-list-container-color,transparent);padding:var(--md-list-padding,0);margin:0;position:relative}
 :host([flat]){gap:0;padding:8px 0;background:var(--md-list-container-color,var(--md-sys-color-surface))}`;
   build() {
     this.shadowRoot.innerHTML = '<slot></slot>'; this.setAttribute('role', 'list');
     this.shadowRoot.querySelector('slot').addEventListener('slotchange', () => this._pos());
     this.addEventListener('keydown', e => this._key(e));
   }
-  update() { this._pos(); }
+  update() { _hVar(this, this.itemHeight); _pxVar(this, '--md-list-item-padding-block', this.itemPaddingBlock); _pxVar(this, '--md-list-gap', this.itemGap); this._pos(); }
   get items() { return Array.from(this.children).filter(c => c.isListItem || c.tagName === 'MD-ITEM' || c.hasAttribute('md-list-item')); }
   _pos() {
     const items = this.items.filter(i => i.isListItem), n = items.length;
@@ -2653,19 +2656,19 @@ class MdSegmentedButton extends MateElement {
   static styles = css`
 :host{display:inline-flex;vertical-align:top;outline:none;--md-ripple-hover-color:var(--md-sys-color-on-primary-container);--md-ripple-pressed-opacity:0;--md-ripple-pressed-color:var(--md-sys-color-on-primary-container)}
 :host([disabled]){pointer-events:none;opacity:.38}
-.seg{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:6px;height:var(--md-segmented-button-container-height,40px);padding:0 10px;border:0;margin:0;overflow:hidden;cursor:pointer;outline:none;
+.seg{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:6px;height:var(--md-segmented-button-container-height,40px);padding:0 14px;border:0;margin:0;overflow:hidden;cursor:pointer;outline:none;
 background:var(--md-segmented-button-container-color,var(--md-sys-color-primary-container));color:var(--md-segmented-button-label-text-color,var(--md-sys-color-on-primary-container));font:500 13px/20px var(--md-ref-typeface-plain,Inter,sans-serif);border-radius:6px;-webkit-appearance:none;appearance:none;white-space:nowrap;
 transition:border-radius .32s cubic-bezier(.2,0,0,1),background-color .25s,color .25s,padding .38s var(--mate-spring-fast)}
 :host([data-pos=first]) .seg{border-radius:20px 6px 6px 20px}:host([data-pos=last]) .seg{border-radius:6px 20px 20px 6px}:host([data-pos=single]) .seg{border-radius:20px}
-:host([selected]) .seg{background:var(--md-segmented-button-selected-container-color,var(--mate-seg-active-bg,var(--md-sys-color-secondary)));color:var(--md-segmented-button-selected-label-text-color,var(--mate-seg-active-text,var(--md-sys-color-on-secondary)));border-radius:20px;padding:0 24px;--md-ripple-hover-color:currentColor;--md-ripple-pressed-opacity:0;--md-ripple-pressed-color:currentColor}
+:host([selected]) .seg{background:var(--md-segmented-button-selected-container-color,var(--mate-seg-active-bg,var(--md-sys-color-secondary)));color:var(--md-segmented-button-selected-label-text-color,var(--mate-seg-active-text,var(--md-sys-color-on-secondary)));border-radius:20px;padding:0 18px;--md-ripple-hover-color:currentColor;--md-ripple-pressed-opacity:0;--md-ripple-pressed-color:currentColor}
 .seg.hold{border-radius:10px!important}
 .icon{display:none;--md-icon-size:18px}:host([has-icon]) .icon{display:inline-flex}.icon ::slotted(*){font-size:18px}
 .chk{display:none}
 :host([outlined]){--md-ripple-pressed-opacity:.10;--md-ripple-hover-color:var(--md-sys-color-on-surface);--md-ripple-pressed-color:var(--md-sys-color-on-surface)}
-:host([outlined]) .seg,:host([outlined][data-pos]) .seg,:host([outlined][selected]) .seg,:host([outlined]) .seg.hold{border-radius:0!important;padding:0 20px;background:var(--md-outlined-segmented-button-container-color,transparent);color:var(--md-outlined-segmented-button-label-text-color,var(--md-sys-color-on-surface));gap:8px}
+:host([outlined]) .seg,:host([outlined][data-pos]) .seg,:host([outlined][selected]) .seg,:host([outlined]) .seg.hold{border-radius:0!important;padding:0 16px;background:var(--md-outlined-segmented-button-container-color,transparent);color:var(--md-outlined-segmented-button-label-text-color,var(--md-sys-color-on-surface));gap:0}
 :host([outlined][selected]) .seg{background:var(--md-outlined-segmented-button-selected-container-color,var(--md-sys-color-secondary-container));color:var(--md-outlined-segmented-button-selected-label-text-color,var(--md-sys-color-on-secondary-container))}
 :host([outlined]) .chk{display:inline-flex;align-items:center;justify-content:center;width:0;overflow:hidden;opacity:0;transition:width .3s var(--mate-spring-fast),opacity .2s}.chk svg{width:18px;height:18px;fill:currentColor;flex:none}
-:host([outlined][selected]) .chk{width:18px;opacity:1}:host([outlined][selected]) .icon{display:none}`;
+:host([outlined][selected]) .chk{width:18px;margin-inline-end:8px;opacity:1}:host([outlined][selected]) .icon{display:none}:host([outlined][has-icon]:not([selected])) .icon{margin-inline-end:8px}`;
   build() {
     this.shadowRoot.innerHTML = '<button class="seg" part="button" type="button" role="radio"><md-ripple></md-ripple><md-focus-ring></md-focus-ring><span class="icon"><slot name="icon"></slot></span><span class="label"><slot></slot><span class="t"></span></span></button>';
     const chk = document.createElement('span'); chk.className = 'chk'; chk.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>'; this.$('.seg').insertBefore(chk, this.$('.icon'));
@@ -2677,7 +2680,7 @@ transition:border-radius .32s cubic-bezier(.2,0,0,1),background-color .25s,color
 
 class MdSegmentedButtonSet extends MateElement {
   static props = { multiselect: { type: Boolean, reflect: true }, variant: { type: String, reflect: true } };
-  static styles = css`:host{display:inline-flex;align-items:center;gap:3px;vertical-align:top}
+  static styles = css`:host{display:inline-flex;align-items:center;gap:3px;vertical-align:top;width:max-content;max-width:100%}
 :host([variant=outlined]){gap:0;border:1px solid var(--md-outlined-segmented-button-outline-color,var(--md-sys-color-outline));border-radius:var(--md-outlined-segmented-button-container-shape,20px);overflow:hidden;box-sizing:border-box}
 :host([variant=outlined]) ::slotted(:not(:first-child)){border-inline-start:1px solid var(--md-outlined-segmented-button-outline-color,var(--md-sys-color-outline))}`;
   build() { this.shadowRoot.innerHTML = '<slot></slot>'; this.setAttribute('role', 'group'); this.$('slot').addEventListener('slotchange', () => this._pos()); this.addEventListener('click', e => this._click(e)); }
@@ -3415,7 +3418,7 @@ defineElement('md-pull-to-refresh', MdPullToRefresh);
 
 class MdSearchView extends MateElement {
   static delegatesFocus = true;
-  static props = { open: { type: Boolean, reflect: true }, fullscreen: { type: Boolean, reflect: true }, anchor: { type: String }, trigger: { type: String }, value: { type: String }, placeholder: { type: String, default: 'Search' }, quick: { type: Boolean, reflect: true }, name: { type: String, reflect: true }, noClear: { type: Boolean, attribute: 'no-clear', reflect: true } };
+  static props = { open: { type: Boolean, reflect: true }, fullscreen: { type: Boolean, reflect: true }, anchor: { type: String }, trigger: { type: String }, value: { type: String }, placeholder: { type: String, default: 'Search' }, quick: { type: Boolean, reflect: true }, name: { type: String, reflect: true }, noClear: { type: Boolean, attribute: 'no-clear', reflect: true }, heading: { type: String } };
   static styles = css`
 :host{display:contents}
 .root{position:fixed;inset:0;z-index:var(--md-search-view-z-index,2700);display:none;pointer-events:none}
@@ -3445,12 +3448,13 @@ overflow:hidden;transition:background-color .2s,transform .3s var(--mate-spring-
 .empty{display:none;flex-direction:column;align-items:center;gap:12px;padding:32px 24px;text-align:center;color:var(--md-sys-color-on-surface);font:400 22px/28px var(--md-ref-typeface-brand,Inter,sans-serif)}
 .body.is-empty .empty{display:flex}
 ::slotted(md-list){--md-list-container-color:transparent}
+.rh{display:none;padding:16px 16px 4px;font:500 12px/16px var(--md-ref-typeface-plain,Inter,sans-serif);letter-spacing:.5px;color:var(--md-search-view-heading-color,var(--md-sys-color-on-surface-variant))}.rh.has{display:block}
 .empty ::slotted(md-icon){--md-icon-size:24px;color:var(--md-sys-color-primary)}
 .surface .divider,.surface .body{opacity:0;transition:opacity .18s ease .08s}.root.on .surface .divider,.root.on .surface .body{opacity:1}
 .surface .head>*{opacity:0;transition:opacity .15s ease .05s}.root.on .surface .head>*{opacity:1}
 :host([quick]) .surface *{transition:none!important}`;
   build() {
-    this.shadowRoot.innerHTML = `<div class="root" part="root"><div class="scrim" part="scrim"></div><div class="surface" part="surface" role="dialog" aria-modal="true"><div class="head" part="header"><span class="nav" part="navigation"><slot name="navigation-icon"></slot></span><button class="lead" part="leading" type="button" aria-label="Back"><md-ripple></md-ripple><slot name="leading-icon"><span class="ic-back">${_SV_BACK}</span><span class="ic-search">${_SV_SEARCH}</span></slot></button><input class="in" part="input" type="search" enterkeyhint="search" autocomplete="off" spellcheck="false"><button class="clear" part="clear" type="button" aria-label="Clear"><md-ripple></md-ripple>${CLOSE_SVG}</button><slot name="trailing-icon"></slot></div><div class="divider"></div><div class="body is-empty" part="body"><slot></slot><div class="empty" part="empty"><slot name="empty"></slot></div></div></div></div>`;
+    this.shadowRoot.innerHTML = `<div class="root" part="root"><div class="scrim" part="scrim"></div><div class="surface" part="surface" role="dialog" aria-modal="true"><div class="head" part="header"><span class="nav" part="navigation"><slot name="navigation-icon"></slot></span><button class="lead" part="leading" type="button" aria-label="Back"><md-ripple></md-ripple><slot name="leading-icon"><span class="ic-back">${_SV_BACK}</span><span class="ic-search">${_SV_SEARCH}</span></slot></button><input class="in" part="input" type="search" enterkeyhint="search" autocomplete="off" spellcheck="false"><button class="clear" part="clear" type="button" aria-label="Clear"><md-ripple></md-ripple>${CLOSE_SVG}</button><slot name="trailing-icon"></slot></div><div class="divider"></div><div class="body is-empty" part="body"><div class="rh" part="heading"></div><slot></slot><div class="empty" part="empty"><slot name="empty"></slot></div></div></div></div>`;
     this._root = this.$('.root'); this._s = this.$('.surface'); this._in = this.$('.in'); this._body = this.$('.body'); this._clear = this.$('.clear'); this._lead = this.$('.lead'); this._shown = false; this._a = null;
     const i = this._in;
     i.addEventListener('input', () => { this._p.value = i.value; this._schedule(); });
@@ -3481,7 +3485,7 @@ overflow:hidden;transition:background-color .2s,transform .3s var(--mate-spring-
   update() {
     this._bind(); const i = this._in; if (i.value !== this.value) i.value = this.value; i.placeholder = this.placeholder; this.name ? i.setAttribute('name', this.name) : i.removeAttribute('name');
     i.setAttribute('aria-label', this.getAttribute('aria-label') || this.placeholder || 'Search');
-    this._clear.classList.toggle('hide', this.noClear || (this.fullscreen && !this.value)); this._f();
+    this._clear.classList.toggle('hide', this.noClear || (this.fullscreen && !this.value)); { const rh = this.$('.rh'); rh.textContent = this.heading || ''; rh.classList.toggle('has', !!this.heading); } this._f();
     if (this.open && !this._shown) this._open(); else if (!this.open && this._shown) this._close(); else if (this._shown) this._layout();
   }
   _rect() { const a = this._anchorEl() || this._origin; return a && a.isConnected ? a.getBoundingClientRect() : null; }
@@ -3740,6 +3744,75 @@ transform:translate(-50%,100%);transition:transform .45s var(--mate-spring-spati
 }
 
 defineElement('md-bottom-sheet', MdBottomSheet);
+
+/* ── src/components/side-sheet/md-side-sheet.js ── */
+// <md-side-sheet>
+
+
+/* ---- Side sheet (M3): modal (scrim, slides over content) or standard (docked, pushes content). ---- */
+class MdSideSheet extends MateElement {
+  static props = { open: { type: Boolean, reflect: true }, standard: { type: Boolean, reflect: true }, position: { type: String, reflect: true, default: 'end' }, headline: { type: String }, back: { type: Boolean, reflect: true }, noClose: { type: Boolean, attribute: 'no-close', reflect: true }, hasActions: { type: Boolean, attribute: 'has-actions', reflect: true }, quick: { type: Boolean, reflect: true }, returnValue: { type: String, attribute: 'return-value' } };
+  static styles = css`
+:host{display:contents}
+:host([standard]){display:block;flex:none;width:0;overflow:hidden;transition:width .4s var(--mate-spring-spatial);align-self:stretch}
+:host([standard][open]){width:var(--md-side-sheet-width,360px)}
+:host([standard][quick]){transition:none}
+.root{position:fixed;inset:0;z-index:var(--md-side-sheet-z-index,2500);display:none;pointer-events:none}
+.root.show{display:block;pointer-events:auto}
+:host([standard]) .root{position:relative;inset:auto;z-index:auto;display:block;pointer-events:auto;height:100%;width:var(--md-side-sheet-width,360px)}
+.scrim{position:absolute;inset:0;background:var(--md-side-sheet-scrim-color,color-mix(in srgb,var(--md-sys-color-scrim,#000) 32%,transparent));opacity:0;transition:opacity .3s ease}.root.on .scrim{opacity:1}:host([standard]) .scrim{display:none}
+.sheet{position:absolute;top:0;bottom:0;inset-inline-end:0;display:flex;flex-direction:column;box-sizing:border-box;width:min(var(--md-side-sheet-width,360px),calc(100vw - 56px));max-width:100%;outline:none;overflow:hidden;
+background:var(--md-side-sheet-container-color,var(--md-sys-color-surface-container-low));color:var(--md-sys-color-on-surface);font:400 14px/20px var(--md-ref-typeface-plain,Inter,sans-serif);
+border-radius:var(--md-side-sheet-container-shape,16px 0 0 16px);box-shadow:var(--md-side-sheet-container-shadow,var(--mate-shadow-dialog,0 4px 24px rgba(0,0,0,.2)));
+transform:translateX(105%);transition:transform .45s var(--mate-spring-spatial)}
+:host([position=start]) .sheet{inset-inline-end:auto;inset-inline-start:0;border-radius:var(--md-side-sheet-container-shape,0 16px 16px 0);transform:translateX(-105%)}
+:host(:dir(rtl)) .sheet{transform:translateX(-105%)}:host(:dir(rtl)[position=start]) .sheet{transform:translateX(105%)}
+.root.on .sheet{transform:none}.root.leaving .sheet{transition:transform .3s var(--mate-ease-accel)}
+:host([standard]) .sheet{position:relative;inset:auto;width:100%;height:100%;transform:none;box-shadow:none;border-radius:var(--md-side-sheet-standard-container-shape,16px);transition:none}
+:host([quick]) .sheet,:host([quick]) .scrim{transition:none}
+.head{flex:none;display:flex;align-items:center;gap:4px;min-height:64px;box-sizing:border-box;padding:12px 16px 12px 12px}
+.title{flex:1;min-width:0;padding:0 4px;font:400 22px/28px var(--md-ref-typeface-brand,Inter,sans-serif);color:var(--md-side-sheet-headline-color,var(--md-sys-color-on-surface-variant));overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+:host(:not([back])) .back{display:none}:host(:not([back])) .head{padding-inline-start:24px}:host([no-close]) .close{display:none}
+.ib{position:relative;display:inline-flex;align-items:center;justify-content:center;flex:none;width:40px;height:40px;border:0;margin:0;padding:0;border-radius:50%;background:none;color:var(--md-sys-color-on-surface-variant);cursor:pointer;outline:none;overflow:hidden;transition:background-color .2s,transform .3s var(--mate-spring-fast);--md-ripple-hover-color:currentColor;--md-ripple-pressed-color:currentColor}
+.ib:hover{background:color-mix(in srgb,currentColor 8%,transparent)}.ib:active{transform:scale(.9)}
+.ib svg{width:24px;height:24px;fill:currentColor;display:block}.ib ::slotted(*){--md-icon-size:24px}
+.content{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:0 24px 16px}
+.divider{display:none;flex:none;height:1px;background:var(--md-side-sheet-divider-color,var(--md-sys-color-outline-variant))}
+.actions{display:none;flex:none;align-items:center;gap:8px;padding:16px 24px 24px;flex-wrap:wrap}
+:host([has-actions]) .divider{display:block}:host([has-actions]) .actions{display:flex}
+@media(prefers-reduced-motion:reduce){.sheet,.scrim,:host([standard]){transition:none}}`;
+  build() {
+    this.shadowRoot.innerHTML = `<div class="root" part="root"><div class="scrim" part="scrim"></div><div class="sheet" part="sheet" role="dialog" tabindex="-1"><div class="head" part="header"><button class="ib back" part="back" type="button" aria-label="Back"><md-ripple></md-ripple><slot name="back-icon">${_SV_BACK}</slot></button><div class="title" part="headline" id="t"><slot name="headline"></slot><span class="ht"></span></div><button class="ib close" part="close" type="button" aria-label="Close"><md-ripple></md-ripple><slot name="close-icon">${CLOSE_SVG}</slot></button></div><div class="content" part="content"><slot></slot></div><div class="divider" part="divider"></div><div class="actions" part="actions"><slot name="actions"></slot></div></div></div>`;
+    this._root = this.$('.root'); this._sheet = this.$('.sheet'); this._shown = false;
+    this.$('.scrim').addEventListener('click', () => this._cancel());
+    this.$('.close').addEventListener('click', () => this._cancel('close'));
+    this.$('.back').addEventListener('click', () => { const ev = this.emit('back', { bubbles: true, composed: true, cancelable: true }); if (!ev.defaultPrevented) this._cancel('back'); });
+    this._esc = e => { if (e.key === 'Escape' && this.open && !this.standard) { e.stopPropagation(); this._cancel('escape'); } };
+    this.addEventListener('click', e => { const el = e.composedPath().find(n => n.hasAttribute && n.hasAttribute('dialog-action')); if (el) this.close(el.getAttribute('dialog-action')); });
+    const a = this.$('slot[name=actions]'), f = () => { this.hasActions = a.assignedNodes().length > 0; }; a.addEventListener('slotchange', f); f();
+  }
+  show() { this.open = true; } close(v) { if (v !== undefined) this._p.returnValue = String(v); this.open = false; } toggle() { this.open = !this.open; }
+  _cancel(why) { const ev = this.emit('cancel', { cancelable: true, detail: { reason: why || 'scrim' } }); if (!ev.defaultPrevented) this.close(); }
+  disconnectedCallback() { document.removeEventListener('keydown', this._esc, true); }
+  update() {
+    this.$('.ht').textContent = this.headline || ''; this._sheet.setAttribute('aria-modal', String(!this.standard)); this._sheet.setAttribute('aria-labelledby', 't');
+    if (this.open && !this._shown) this._show(); else if (!this.open && this._shown) this._hide();
+  }
+  _show() {
+    this._shown = true; clearTimeout(this._ct); this._prev = document.activeElement; this.emit('open', { bubbles: true, composed: true });
+    const r = this._root; r.classList.remove('leaving'); r.classList.add('show'); void r.offsetWidth; requestAnimationFrame(() => r.classList.add('on'));
+    if (!this.standard) { document.addEventListener('keydown', this._esc, true); this._sheet.focus({ preventScroll: true }); }
+    clearTimeout(this._ot); this._ot = setTimeout(() => this.emit('opened', { bubbles: true, composed: true }), this.quick ? 0 : 450);
+  }
+  _hide() {
+    this._shown = false; clearTimeout(this._ot); this.emit('close', { bubbles: true, composed: true }); document.removeEventListener('keydown', this._esc, true);
+    const r = this._root; r.classList.add('leaving'); r.classList.remove('on');
+    const fin = () => { r.classList.remove('show', 'leaving'); if (!this.standard && this._prev && this._prev.focus && document.contains(this._prev)) { try { this._prev.focus({ preventScroll: true }); } catch (e) { } } this.emit('closed', { bubbles: true, composed: true }); };
+    if (this.quick || this.standard || _reduceMotion()) fin(); else this._ct = setTimeout(fin, 320);
+  }
+}
+
+defineElement('md-side-sheet', MdSideSheet);
 
 /* ── src/components/carousel/md-carousel.js ── */
 // <md-carousel-item> <md-carousel>
@@ -4181,7 +4254,7 @@ if (typeof window !== 'undefined' && window.MateChaComponents) {
 
 if (typeof window !== 'undefined' && window.MateChaComponents) {
   window.MateChaComponents.version = '4.0.0';
-  window.MateChaComponents.expressive.push('md-button-group', 'md-vertical-button-group');
+  window.MateChaComponents.expressive.push('md-button-group', 'md-vertical-button-group', 'md-side-sheet');
 }
 
-export { MateElement, defineElement, css, BASE_CSS, MOTION, MateCha, injectTokens, MdRipple, MdFocusRing, MdElevation, MdIcon, MdDivider, MdButtonBase, MdElevatedButton, MdFilledButton, MdFilledTonalButton, MdOutlinedButton, MdTextButton, MdFilledIconButton, MdFilledTonalIconButton, MdIconButton, MdIconButtonBase, MdOutlinedIconButton, MdBrandedFab, MdFab, MdFabBase, MdCheckbox, MdRadio, MdSwitch, MdSlider, MdCircularProgress, MdLinearProgress, MdProgressBase, MdAssistChip, MdChip, MdChipSet, MdFilterChip, MdInputChip, MdSuggestionChip, MdPrimaryTab, MdSecondaryTab, MdTabBase, MdTabs, MdItem, MdList, MdListItem, MdFieldBase, MdFilledField, MdOutlinedField, MdFilledTextField, MdOutlinedTextField, MdTextFieldBase, MdMenu, MdMenuItem, MdSubMenu, MdFilledSelect, MdOutlinedSelect, MdSelectBase, MdSelectOption, MdSearchBar, MdDialog, MdConnectedButton, MdConnectedButtonGroup, MdButtonGroup, MdVerticalButtonGroup, MdSplitButton, MdOutlinedSegmentedButton, MdOutlinedSegmentedButtonSet, MdSegmentedButton, MdSegmentedButtonSet, MdFabMenu, MdFabMenuItem, MdNavigationBar, MdNavigationTab, MdNavigationDrawer, MdNavigationDrawerDivider, MdNavigationDrawerHeader, MdNavigationDrawerItem, MdTopAppBar, MdSnackbar, MdTooltip, MdCard, MdBadge, MdAvatar, MdLoadingIndicator, MdToolbar, MdSwipeAction, MdSwipeItem, MdSwitchBar, MdTopPopup, MdPullToRefresh, MdSearchView, MdNavigationRail, MdNavigationRailItem, MdToggleButton, MdBottomAppBar, MdBottomSheet, MdCarousel, MdCarouselItem, MdTextFieldGroup, MdFabToolbar, MdToolbarFab, MdTimePicker, MdDatePicker };
+export { MateElement, defineElement, css, BASE_CSS, MOTION, MateCha, injectTokens, MdRipple, MdFocusRing, MdElevation, MdIcon, MdDivider, MdButtonBase, MdElevatedButton, MdFilledButton, MdFilledTonalButton, MdOutlinedButton, MdTextButton, MdFilledIconButton, MdFilledTonalIconButton, MdIconButton, MdIconButtonBase, MdOutlinedIconButton, MdBrandedFab, MdFab, MdFabBase, MdCheckbox, MdRadio, MdSwitch, MdSlider, MdCircularProgress, MdLinearProgress, MdProgressBase, MdAssistChip, MdChip, MdChipSet, MdFilterChip, MdInputChip, MdSuggestionChip, MdPrimaryTab, MdSecondaryTab, MdTabBase, MdTabs, MdItem, MdList, MdListItem, MdFieldBase, MdFilledField, MdOutlinedField, MdFilledTextField, MdOutlinedTextField, MdTextFieldBase, MdMenu, MdMenuItem, MdSubMenu, MdFilledSelect, MdOutlinedSelect, MdSelectBase, MdSelectOption, MdSearchBar, MdDialog, MdConnectedButton, MdConnectedButtonGroup, MdButtonGroup, MdVerticalButtonGroup, MdSplitButton, MdOutlinedSegmentedButton, MdOutlinedSegmentedButtonSet, MdSegmentedButton, MdSegmentedButtonSet, MdFabMenu, MdFabMenuItem, MdNavigationBar, MdNavigationTab, MdNavigationDrawer, MdNavigationDrawerDivider, MdNavigationDrawerHeader, MdNavigationDrawerItem, MdTopAppBar, MdSnackbar, MdTooltip, MdCard, MdBadge, MdAvatar, MdLoadingIndicator, MdToolbar, MdSwipeAction, MdSwipeItem, MdSwitchBar, MdTopPopup, MdPullToRefresh, MdSearchView, MdNavigationRail, MdNavigationRailItem, MdToggleButton, MdBottomAppBar, MdBottomSheet, MdSideSheet, MdCarousel, MdCarouselItem, MdTextFieldGroup, MdFabToolbar, MdToolbarFab, MdTimePicker, MdDatePicker };

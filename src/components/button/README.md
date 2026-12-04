@@ -35,7 +35,7 @@ Class `MdElevatedButton`, `MdFilledButton`, `MdFilledTonalButton`, `MdOutlinedBu
 | `target` | `target` | String |  | ✓ |
 | `trailing-icon` | `trailingIcon` | Boolean |  | ✓ |
 | `has-icon` | `hasIcon` | Boolean |  | ✓ |
-| `type` | `type` | String | `'submit'` | ✓ |
+| `type` | `type` | String | `"submit"` | ✓ |
 | `value` | `value` | String |  | ✓ |
 | `name` | `name` | String |  | ✓ |
 | `toggle` | `toggle` | Boolean |  | ✓ |

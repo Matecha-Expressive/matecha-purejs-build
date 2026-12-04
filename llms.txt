@@ -15,6 +15,7 @@ Load everything with one module script (`matecha-4.0.0-all.js`), or load a singl
 
 - [button](src/components/button/README.md): <md-elevated-button> <md-filled-button> <md-filled-tonal-button> <md-outlined-button> <md-text-button> — Five button types, with icons, square shape and full-width block. Shapes morph on press.
 - [button-group](src/components/button-group/README.md): <md-button-group> <md-vertical-button-group> — Button group: a spaced row of buttons where the pressed button widens and its neighbours shrink; items that do not fit collapse into an overflow (⋮) menu.
+- [side-sheet](src/components/side-sheet/README.md): <md-side-sheet> — Side sheet: a panel that slides in from the side. Modal (with scrim) or `standard` (docked, pushes content), with an optional back button, headline, close button and an actions row.
 - [connected-button-group](src/components/connected-button-group/README.md): <md-connected-button> <md-connected-button-group> — Connected buttons: the selected item widens and reveals its label.
 - [fab](src/components/fab/README.md): <md-fab> <md-branded-fab> — FAB, small FAB, extended FAB and branded FAB.
 - [fab-menu](src/components/fab-menu/README.md): <md-fab-menu-item> <md-fab-menu> — A FAB that expands into staggered action pills.

@@ -22,7 +22,7 @@ if (typeof document !== 'undefined') {
 }
 
 const btnVars = (n, o) => css`
-:host{--md-ripple-pressed-opacity:var(--md-${n}-pressed-state-layer-opacity,0);--_r:var(--md-${n}-container-shape,20px);--_rp:var(--md-${n}-pressed-container-shape,10px);--_rs:var(--md-${n}-selected-container-shape,12px);--_rsp:var(--md-${n}-selected-pressed-container-shape,16px);
+:host{--md-ripple-pressed-opacity:var(--md-${n}-pressed-state-layer-opacity,0);--_r:var(--md-${n}-container-shape,20px);--_rp:var(--md-${n}-pressed-container-shape,8px);--_rs:var(--md-${n}-selected-container-shape,12px);--_rsp:var(--md-${n}-selected-pressed-container-shape,8px);
 --_h:var(--md-${n}-container-height,40px);--_bg:var(--md-${n}-container-color,${o.bg});--_fg:var(--md-${n}-label-text-color,${o.fg});--_ic:var(--md-${n}-icon-color,${o.ic || 'inherit'});
 --_ubg:var(--md-${n}-unselected-container-color,${o.ubg || o.bg});--_ufg:var(--md-${n}-unselected-label-text-color,${o.ufg || o.fg});
 --_sbg:var(--md-${n}-selected-container-color,${o.sbg || o.bg});--_sfg:var(--md-${n}-selected-label-text-color,${o.sfg || o.fg});
@@ -96,7 +96,7 @@ class _SwipeCtl {
 const _swipeActions = (slot, open) => slot.assignedElements({ flatten: true }).forEach((a, i) => { a.toggleAttribute('data-open', open); a.style.setProperty('--_d', open ? `${(.02 + i * .03).toFixed(2)}s` : '0s'); });
 
 const ITEM_LAYOUT = `
-.row{position:relative;display:flex;align-items:center;gap:var(--md-list-item-gap,14px);min-height:var(--md-list-item-one-line-container-height,56px);box-sizing:border-box;width:100%}
+.row{position:relative;display:flex;align-items:center;gap:var(--md-list-item-gap,14px);min-height:var(--md-list-item-row-min,var(--md-list-item-one-line-container-height,56px));box-sizing:border-box;width:100%}
 .body{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:2px;text-align:start}
 .overline{display:none;font:500 11px/16px var(--md-ref-typeface-plain,Inter,sans-serif);letter-spacing:.5px;text-transform:uppercase;color:var(--md-sys-color-on-surface-variant)}
 .headline{font:500 15px/20px var(--md-ref-typeface-plain,Inter,sans-serif);color:var(--md-list-item-label-text-color,var(--md-sys-color-on-surface));overflow:hidden;text-overflow:ellipsis}

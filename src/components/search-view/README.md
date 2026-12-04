@@ -37,6 +37,7 @@ Class `MdSearchView`
 | `quick` | `quick` | Boolean |  | ✓ |
 | `name` | `name` | String |  | ✓ |
 | `no-clear` | `noClear` | Boolean |  | ✓ |
+| `heading` | `heading` | String |  |  |
 
 **Other properties:** `anchorElement`
 
@@ -46,7 +47,7 @@ Class `MdSearchView`
 
 **Slots:** `navigation-icon`, `leading-icon`, `trailing-icon`, `empty`, `(default)`
 
-**CSS parts:** `root`, `scrim`, `surface`, `header`, `navigation`, `leading`, `input`, `clear`, `body`, `empty`
+**CSS parts:** `root`, `scrim`, `surface`, `header`, `navigation`, `leading`, `input`, `clear`, `body`, `heading`, `empty`
 
 ## CSS custom properties
 

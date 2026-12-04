@@ -16,19 +16,19 @@ class MdSegmentedButton extends MateElement {
   static styles = css`
 :host{display:inline-flex;vertical-align:top;outline:none;--md-ripple-hover-color:var(--md-sys-color-on-primary-container);--md-ripple-pressed-opacity:0;--md-ripple-pressed-color:var(--md-sys-color-on-primary-container)}
 :host([disabled]){pointer-events:none;opacity:.38}
-.seg{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:6px;height:var(--md-segmented-button-container-height,40px);padding:0 10px;border:0;margin:0;overflow:hidden;cursor:pointer;outline:none;
+.seg{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:6px;height:var(--md-segmented-button-container-height,40px);padding:0 14px;border:0;margin:0;overflow:hidden;cursor:pointer;outline:none;
 background:var(--md-segmented-button-container-color,var(--md-sys-color-primary-container));color:var(--md-segmented-button-label-text-color,var(--md-sys-color-on-primary-container));font:500 13px/20px var(--md-ref-typeface-plain,Inter,sans-serif);border-radius:6px;-webkit-appearance:none;appearance:none;white-space:nowrap;
 transition:border-radius .32s cubic-bezier(.2,0,0,1),background-color .25s,color .25s,padding .38s var(--mate-spring-fast)}
 :host([data-pos=first]) .seg{border-radius:20px 6px 6px 20px}:host([data-pos=last]) .seg{border-radius:6px 20px 20px 6px}:host([data-pos=single]) .seg{border-radius:20px}
-:host([selected]) .seg{background:var(--md-segmented-button-selected-container-color,var(--mate-seg-active-bg,var(--md-sys-color-secondary)));color:var(--md-segmented-button-selected-label-text-color,var(--mate-seg-active-text,var(--md-sys-color-on-secondary)));border-radius:20px;padding:0 24px;--md-ripple-hover-color:currentColor;--md-ripple-pressed-opacity:0;--md-ripple-pressed-color:currentColor}
+:host([selected]) .seg{background:var(--md-segmented-button-selected-container-color,var(--mate-seg-active-bg,var(--md-sys-color-secondary)));color:var(--md-segmented-button-selected-label-text-color,var(--mate-seg-active-text,var(--md-sys-color-on-secondary)));border-radius:20px;padding:0 18px;--md-ripple-hover-color:currentColor;--md-ripple-pressed-opacity:0;--md-ripple-pressed-color:currentColor}
 .seg.hold{border-radius:10px!important}
 .icon{display:none;--md-icon-size:18px}:host([has-icon]) .icon{display:inline-flex}.icon ::slotted(*){font-size:18px}
 .chk{display:none}
 :host([outlined]){--md-ripple-pressed-opacity:.10;--md-ripple-hover-color:var(--md-sys-color-on-surface);--md-ripple-pressed-color:var(--md-sys-color-on-surface)}
-:host([outlined]) .seg,:host([outlined][data-pos]) .seg,:host([outlined][selected]) .seg,:host([outlined]) .seg.hold{border-radius:0!important;padding:0 20px;background:var(--md-outlined-segmented-button-container-color,transparent);color:var(--md-outlined-segmented-button-label-text-color,var(--md-sys-color-on-surface));gap:8px}
+:host([outlined]) .seg,:host([outlined][data-pos]) .seg,:host([outlined][selected]) .seg,:host([outlined]) .seg.hold{border-radius:0!important;padding:0 16px;background:var(--md-outlined-segmented-button-container-color,transparent);color:var(--md-outlined-segmented-button-label-text-color,var(--md-sys-color-on-surface));gap:0}
 :host([outlined][selected]) .seg{background:var(--md-outlined-segmented-button-selected-container-color,var(--md-sys-color-secondary-container));color:var(--md-outlined-segmented-button-selected-label-text-color,var(--md-sys-color-on-secondary-container))}
 :host([outlined]) .chk{display:inline-flex;align-items:center;justify-content:center;width:0;overflow:hidden;opacity:0;transition:width .3s var(--mate-spring-fast),opacity .2s}.chk svg{width:18px;height:18px;fill:currentColor;flex:none}
-:host([outlined][selected]) .chk{width:18px;opacity:1}:host([outlined][selected]) .icon{display:none}`;
+:host([outlined][selected]) .chk{width:18px;margin-inline-end:8px;opacity:1}:host([outlined][selected]) .icon{display:none}:host([outlined][has-icon]:not([selected])) .icon{margin-inline-end:8px}`;
   build() {
     this.shadowRoot.innerHTML = '<button class="seg" part="button" type="button" role="radio"><md-ripple></md-ripple><md-focus-ring></md-focus-ring><span class="icon"><slot name="icon"></slot></span><span class="label"><slot></slot><span class="t"></span></span></button>';
     const chk = document.createElement('span'); chk.className = 'chk'; chk.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>'; this.$('.seg').insertBefore(chk, this.$('.icon'));
@@ -40,7 +40,7 @@ transition:border-radius .32s cubic-bezier(.2,0,0,1),background-color .25s,color
 
 class MdSegmentedButtonSet extends MateElement {
   static props = { multiselect: { type: Boolean, reflect: true }, variant: { type: String, reflect: true } };
-  static styles = css`:host{display:inline-flex;align-items:center;gap:3px;vertical-align:top}
+  static styles = css`:host{display:inline-flex;align-items:center;gap:3px;vertical-align:top;width:max-content;max-width:100%}
 :host([variant=outlined]){gap:0;border:1px solid var(--md-outlined-segmented-button-outline-color,var(--md-sys-color-outline));border-radius:var(--md-outlined-segmented-button-container-shape,20px);overflow:hidden;box-sizing:border-box}
 :host([variant=outlined]) ::slotted(:not(:first-child)){border-inline-start:1px solid var(--md-outlined-segmented-button-outline-color,var(--md-sys-color-outline))}`;
   build() { this.shadowRoot.innerHTML = '<slot></slot>'; this.setAttribute('role', 'group'); this.$('slot').addEventListener('slotchange', () => this._pos()); this.addEventListener('click', e => this._click(e)); }
