@@ -7,7 +7,7 @@ properties, events, slots, parts and `--md-*` tokens). Dependency-free.
 
 ```html
 <!-- everything (single file, built from src/) -->
-<script type="module" src="./matecha-3.9.0-all.js"></script>
+<script type="module" src="./matecha-4.0.0-all.js"></script>
 
 <!-- or just the components you need -->
 <script type="module" src="./src/components/button/md-button.js"></script>

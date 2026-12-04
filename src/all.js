@@ -31,6 +31,7 @@ import './components/select/md-select.js';
 import './components/search-bar/md-search-bar.js';
 import './components/dialog/md-dialog.js';
 import './components/connected-button-group/md-connected-button-group.js';
+import './components/button-group/md-button-group.js';
 import './components/split-button/md-split-button.js';
 import './components/segmented-button/md-segmented-button.js';
 import './components/fab-menu/md-fab-menu.js';
@@ -82,6 +83,7 @@ export { MdFilledSelect, MdOutlinedSelect, MdSelectBase, MdSelectOption } from '
 export { MdSearchBar } from './components/search-bar/md-search-bar.js';
 export { MdDialog } from './components/dialog/md-dialog.js';
 export { MdConnectedButton, MdConnectedButtonGroup } from './components/connected-button-group/md-connected-button-group.js';
+export { MdButtonGroup, MdVerticalButtonGroup } from './components/button-group/md-button-group.js';
 export { MdSplitButton } from './components/split-button/md-split-button.js';
 export { MdOutlinedSegmentedButton, MdOutlinedSegmentedButtonSet, MdSegmentedButton, MdSegmentedButtonSet } from './components/segmented-button/md-segmented-button.js';
 export { MdFabMenu, MdFabMenuItem } from './components/fab-menu/md-fab-menu.js';
@@ -132,4 +134,9 @@ if (typeof window !== 'undefined' && window.MateChaComponents) {
 if (typeof window !== 'undefined' && window.MateChaComponents) {
   window.MateChaComponents.version = '3.8.0';
   window.MateChaComponents.expressive.push('md-fab-toolbar', 'md-toolbar-fab', 'md-time-picker', 'md-date-picker');
+}
+
+if (typeof window !== 'undefined' && window.MateChaComponents) {
+  window.MateChaComponents.version = '4.0.0';
+  window.MateChaComponents.expressive.push('md-button-group', 'md-vertical-button-group');
 }

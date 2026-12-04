@@ -33,7 +33,7 @@ Class `MdSearchView`
 | `anchor` | `anchor` | String |  |  |
 | `trigger` | `trigger` | String |  |  |
 | `value` | `value` | String |  |  |
-| `placeholder` | `placeholder` | String | `'Search'` |  |
+| `placeholder` | `placeholder` | String | `"Search"` |  |
 | `quick` | `quick` | Boolean |  | ✓ |
 | `name` | `name` | String |  | ✓ |
 | `no-clear` | `noClear` | Boolean |  | ✓ |
@@ -44,9 +44,9 @@ Class `MdSearchView`
 
 **Events:** `search`, `input`, `clear`, `open`, `opened`, `close`, `closed`
 
-**Slots:** `leading-icon`, `trailing-icon`, `empty`, `(default)`
+**Slots:** `navigation-icon`, `leading-icon`, `trailing-icon`, `empty`, `(default)`
 
-**CSS parts:** `root`, `scrim`, `surface`, `header`, `leading`, `input`, `clear`, `body`, `empty`
+**CSS parts:** `root`, `scrim`, `surface`, `header`, `navigation`, `leading`, `input`, `clear`, `body`, `empty`
 
 ## CSS custom properties
 

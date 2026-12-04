@@ -1,6 +1,6 @@
 {
   "name": "matecha",
-  "version": "3.9.0",
+  "version": "4.0.0",
   "description": "Material 3 Expressive web components (API-compatible with @material/web 2.5.0)",
   "type": "module",
   "license": "Apache-2.0",

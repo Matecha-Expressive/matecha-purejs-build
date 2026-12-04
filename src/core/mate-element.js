@@ -135,8 +135,9 @@ class MateElement extends HTMLElement {
         document.addEventListener('pointerup', up, true); document.addEventListener('pointercancel', up, true);
       }
     };
-    target.addEventListener('pointerdown', on);
-    ['pointerup', 'pointercancel', 'pointerleave', 'dragstart', 'contextmenu', 'lostpointercapture'].forEach(t => target.addEventListener(t, off));
+    target.addEventListener('pointerdown', e => { this._holdTouch = e.pointerType !== 'mouse'; on(e); });
+    ['pointerup', 'pointercancel', 'pointerleave', 'dragstart', 'lostpointercapture'].forEach(t => target.addEventListener(t, off));
+    target.addEventListener('contextmenu', e => { if (this._holdTouch) e.preventDefault(); else off(); });
     target.addEventListener('keydown', e => { if (e.key === ' ' || e.key === 'Enter') on(); });
     target.addEventListener('keyup', off); target.addEventListener('blur', off);
   }

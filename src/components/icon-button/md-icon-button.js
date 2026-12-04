@@ -21,6 +21,8 @@ const IBTN_CSS = css`
 .btn{-webkit-touch-callout:none;touch-action:manipulation;position:relative;display:inline-flex;align-items:center;justify-content:center;width:100%;height:100%;padding:0;margin:0;border:0;background:var(--_bg,transparent);color:var(--_fg);border-radius:var(--_r,20px);cursor:pointer;outline:none;text-decoration:none;
 font-size:var(--md-icon-button-icon-size,24px);transition:border-radius .32s cubic-bezier(.2,0,0,1),background-color .25s,color .25s,transform .3s var(--mate-ease-decel)}
 .btn.hold{border-radius:var(--_rs,12px)}
+:host([shape=round]) .btn{border-radius:var(--_r,20px)}:host([shape=round]) .btn.hold{border-radius:var(--_rs,12px)}
+:host([shape=square]) .btn{border-radius:calc(var(--_rs,12px)*1.25)}:host([shape=square]) .btn.hold,:host([shape=square][toggle][selected]) .btn.hold{border-radius:var(--_rs,12px)}
 :host([toggle]) .btn{background:var(--_ubg,var(--_bg,transparent));color:var(--_ufg,var(--_fg))}
 :host([toggle][selected]) .btn{background:var(--_sbg,var(--_bg,transparent));color:var(--_sfg,var(--_fg));border-radius:var(--_rs,12px)}
 :host([toggle][selected]) .btn.hold{border-radius:var(--_rsp,16px)}

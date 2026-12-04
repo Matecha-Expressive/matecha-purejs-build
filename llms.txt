@@ -1,8 +1,8 @@
 # matecha
 
-> Material 3 Expressive web components, API-compatible with @material/web 2.5.0 (same tag names, attributes, properties, events, slots, parts and --md-* tokens). Dependency-free; 86 custom elements; version 3.9.0.
+> Material 3 Expressive web components, API-compatible with @material/web 2.5.0 (same tag names, attributes, properties, events, slots, parts and --md-* tokens). Dependency-free; 86 custom elements; version 4.0.0.
 
-Load everything with one module script (`matecha-3.9.0-all.js`), or load a single component file such as `src/components/button/md-button.js`; each component imports its own dependencies. Theme with the global `MateCha` (setSeed, setDark, setVariant, toast) or plain --md-sys-color-* tokens. Machine-readable API: custom-elements.json.
+Load everything with one module script (`matecha-4.0.0-all.js`), or load a single component file such as `src/components/button/md-button.js`; each component imports its own dependencies. Theme with the global `MateCha` (setSeed, setDark, setVariant, toast) or plain --md-sys-color-* tokens. Machine-readable API: custom-elements.json.
 
 ## Docs
 
@@ -14,6 +14,7 @@ Load everything with one module script (`matecha-3.9.0-all.js`), or load a singl
 ## Actions
 
 - [button](src/components/button/README.md): <md-elevated-button> <md-filled-button> <md-filled-tonal-button> <md-outlined-button> <md-text-button> — Five button types, with icons, square shape and full-width block. Shapes morph on press.
+- [button-group](src/components/button-group/README.md): <md-button-group> <md-vertical-button-group> — Button group: a spaced row of buttons where the pressed button widens and its neighbours shrink; items that do not fit collapse into an overflow (⋮) menu.
 - [connected-button-group](src/components/connected-button-group/README.md): <md-connected-button> <md-connected-button-group> — Connected buttons: the selected item widens and reveals its label.
 - [fab](src/components/fab/README.md): <md-fab> <md-branded-fab> — FAB, small FAB, extended FAB and branded FAB.
 - [fab-menu](src/components/fab-menu/README.md): <md-fab-menu-item> <md-fab-menu> — A FAB that expands into staggered action pills.
@@ -92,4 +93,4 @@ Load everything with one module script (`matecha-3.9.0-all.js`), or load a singl
 ## Optional
 
 - [llms-full.txt](llms-full.txt): this index plus every component README inlined
-- [Bundle](matecha-3.9.0-all.js): single-file build
+- [Bundle](matecha-4.0.0-all.js): single-file build

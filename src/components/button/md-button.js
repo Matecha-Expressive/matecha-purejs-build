@@ -31,7 +31,8 @@ transition:border-radius .32s cubic-bezier(.2,0,0,1),background-color .25s,color
 :host([toggle][selected]) .btn{background:var(--_sbg,var(--_bg,transparent));color:var(--_sfg,var(--_fg));border-radius:var(--_rs,12px)}
 :host([toggle][selected]) .btn.hold{border-radius:var(--_rsp,16px)}
 :host([toggle]:not([selected])) .btn.hold{border-radius:var(--_rs,12px)}
-:host([shape=square]) .btn{border-radius:calc(var(--_rs,12px)*1.25)}:host([shape=square]) .btn.hold{border-radius:var(--_rs,12px)}
+:host([shape=round]) .btn{border-radius:var(--_r,20px)}:host([shape=round]) .btn.hold{border-radius:var(--_rs,12px)}
+:host([shape=square]) .btn{border-radius:calc(var(--_rs,12px)*1.25)}:host([shape=square]) .btn.hold,:host([shape=square][toggle][selected]) .btn.hold{border-radius:var(--_rs,12px)}
 .label{position:relative;display:inline-flex;align-items:center;overflow:hidden;text-overflow:ellipsis}
 .icon{position:relative;display:none;align-items:center;justify-content:center;color:var(--_ic,inherit)}
 :host([has-icon]) .icon{display:inline-flex}

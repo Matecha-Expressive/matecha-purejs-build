@@ -554,6 +554,176 @@
     },
     {
       "kind": "javascript-module",
+      "path": "src/components/button-group/md-button-group.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "MdButtonGroup",
+          "description": "Button group: a spaced row of buttons where the pressed button widens and its neighbours shrink; items that do not fit collapse into an overflow (⋮) menu.",
+          "superclass": {
+            "name": "MateElement",
+            "module": "src/core/mate-element.js"
+          },
+          "members": [
+            {
+              "kind": "field",
+              "name": "noOverflow",
+              "type": {
+                "text": "boolean"
+              },
+              "attribute": "no-overflow"
+            },
+            {
+              "kind": "field",
+              "name": "noPressExpand",
+              "type": {
+                "text": "boolean"
+              },
+              "attribute": "no-press-expand"
+            },
+            {
+              "kind": "field",
+              "name": "hasOverflow",
+              "type": {
+                "text": "boolean"
+              },
+              "attribute": "has-overflow"
+            },
+            {
+              "kind": "field",
+              "name": "overflowLabel",
+              "type": {
+                "text": "string"
+              },
+              "default": "\"More\"",
+              "attribute": "overflow-label"
+            },
+            {
+              "kind": "field",
+              "name": "items"
+            },
+            {
+              "kind": "field",
+              "name": "visibleItems"
+            },
+            {
+              "kind": "method",
+              "name": "show"
+            },
+            {
+              "kind": "method",
+              "name": "close"
+            }
+          ],
+          "attributes": [
+            {
+              "name": "no-overflow",
+              "fieldName": "noOverflow",
+              "type": {
+                "text": "boolean"
+              }
+            },
+            {
+              "name": "no-press-expand",
+              "fieldName": "noPressExpand",
+              "type": {
+                "text": "boolean"
+              }
+            },
+            {
+              "name": "has-overflow",
+              "fieldName": "hasOverflow",
+              "type": {
+                "text": "boolean"
+              }
+            },
+            {
+              "name": "overflow-label",
+              "fieldName": "overflowLabel",
+              "type": {
+                "text": "string"
+              },
+              "default": "\"More\""
+            }
+          ],
+          "slots": [
+            {
+              "name": "overflow-button"
+            },
+            {
+              "name": ""
+            }
+          ],
+          "cssParts": [
+            {
+              "name": "overflow"
+            },
+            {
+              "name": "overflow-button"
+            },
+            {
+              "name": "menu"
+            }
+          ],
+          "tagName": "md-button-group",
+          "customElement": true,
+          "cssProperties": [
+            {
+              "name": "--md-button-group-spacing"
+            }
+          ]
+        },
+        {
+          "kind": "class",
+          "name": "MdVerticalButtonGroup",
+          "description": "Vertical button group: connected buttons stacked in a column; the selected item becomes a full pill. New in 4.0.0.",
+          "superclass": {
+            "name": "MdConnectedButtonGroup",
+            "module": "src/components/connected-button-group/md-connected-button-group.js"
+          },
+          "members": [],
+          "attributes": [],
+          "tagName": "md-vertical-button-group",
+          "customElement": true
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "MdButtonGroup",
+          "declaration": {
+            "name": "MdButtonGroup",
+            "module": "src/components/button-group/md-button-group.js"
+          }
+        },
+        {
+          "kind": "js",
+          "name": "MdVerticalButtonGroup",
+          "declaration": {
+            "name": "MdVerticalButtonGroup",
+            "module": "src/components/button-group/md-button-group.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "md-button-group",
+          "declaration": {
+            "name": "MdButtonGroup",
+            "module": "src/components/button-group/md-button-group.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "md-vertical-button-group",
+          "declaration": {
+            "name": "MdVerticalButtonGroup",
+            "module": "src/components/button-group/md-button-group.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
       "path": "src/components/button/md-button.js",
       "declarations": [
         {
@@ -1917,6 +2087,14 @@
               "attribute": "has-icon"
             },
             {
+              "kind": "field",
+              "name": "shape",
+              "type": {
+                "text": "string"
+              },
+              "attribute": "shape"
+            },
+            {
               "kind": "method",
               "name": "actionHTML"
             },
@@ -1995,6 +2173,13 @@
               "fieldName": "hasIcon",
               "type": {
                 "text": "boolean"
+              }
+            },
+            {
+              "name": "shape",
+              "fieldName": "shape",
+              "type": {
+                "text": "string"
               }
             }
           ],
@@ -3661,7 +3846,7 @@
               "type": {
                 "text": "string"
               },
-              "default": "'surface'",
+              "default": "\"surface\"",
               "attribute": "variant"
             },
             {
@@ -3670,7 +3855,7 @@
               "type": {
                 "text": "string"
               },
-              "default": "'medium'",
+              "default": "\"medium\"",
               "attribute": "size"
             },
             {
@@ -3705,7 +3890,7 @@
               "type": {
                 "text": "string"
               },
-              "default": "'surface'"
+              "default": "\"surface\""
             },
             {
               "name": "size",
@@ -3713,7 +3898,7 @@
               "type": {
                 "text": "string"
               },
-              "default": "'medium'"
+              "default": "\"medium\""
             },
             {
               "name": "label",
@@ -3787,7 +3972,7 @@
               "type": {
                 "text": "string"
               },
-              "default": "'medium'",
+              "default": "\"medium\"",
               "attribute": "size"
             }
           ],
@@ -3798,7 +3983,7 @@
               "type": {
                 "text": "string"
               },
-              "default": "'medium'"
+              "default": "\"medium\""
             }
           ],
           "tagName": "md-branded-fab",
@@ -7375,7 +7560,7 @@
               "type": {
                 "text": "string"
               },
-              "default": "'Search'",
+              "default": "\"Search\"",
               "attribute": "placeholder"
             },
             {
@@ -7417,7 +7602,7 @@
               "type": {
                 "text": "string"
               },
-              "default": "'center'",
+              "default": "\"center\"",
               "attribute": "alignment"
             },
             {
@@ -7435,6 +7620,22 @@
                 "text": "boolean"
               },
               "attribute": "has-trailing-icon"
+            },
+            {
+              "kind": "field",
+              "name": "hasNavigationIcon",
+              "type": {
+                "text": "boolean"
+              },
+              "attribute": "has-navigation-icon"
+            },
+            {
+              "kind": "field",
+              "name": "hasActions",
+              "type": {
+                "text": "boolean"
+              },
+              "attribute": "has-actions"
             },
             {
               "kind": "field",
@@ -7500,7 +7701,7 @@
               "type": {
                 "text": "string"
               },
-              "default": "'Search'"
+              "default": "\"Search\""
             },
             {
               "name": "disabled",
@@ -7537,7 +7738,7 @@
               "type": {
                 "text": "string"
               },
-              "default": "'center'"
+              "default": "\"center\""
             },
             {
               "name": "has-leading-icon",
@@ -7549,6 +7750,20 @@
             {
               "name": "has-trailing-icon",
               "fieldName": "hasTrailingIcon",
+              "type": {
+                "text": "boolean"
+              }
+            },
+            {
+              "name": "has-navigation-icon",
+              "fieldName": "hasNavigationIcon",
+              "type": {
+                "text": "boolean"
+              }
+            },
+            {
+              "name": "has-actions",
+              "fieldName": "hasActions",
               "type": {
                 "text": "boolean"
               }
@@ -7591,18 +7806,30 @@
           ],
           "slots": [
             {
+              "name": "navigation-icon"
+            },
+            {
               "name": "leading-icon"
             },
             {
               "name": "trailing-icon"
+            },
+            {
+              "name": "actions"
             }
           ],
           "cssParts": [
+            {
+              "name": "navigation"
+            },
             {
               "name": "container"
             },
             {
               "name": "input"
+            },
+            {
+              "name": "actions"
             }
           ],
           "tagName": "md-search-bar",
@@ -7698,7 +7925,7 @@
               "type": {
                 "text": "string"
               },
-              "default": "'Search'",
+              "default": "\"Search\"",
               "attribute": "placeholder"
             },
             {
@@ -7792,7 +8019,7 @@
               "type": {
                 "text": "string"
               },
-              "default": "'Search'"
+              "default": "\"Search\""
             },
             {
               "name": "quick",
@@ -7862,6 +8089,9 @@
           ],
           "slots": [
             {
+              "name": "navigation-icon"
+            },
+            {
               "name": "leading-icon"
             },
             {
@@ -7886,6 +8116,9 @@
             },
             {
               "name": "header"
+            },
+            {
+              "name": "navigation"
             },
             {
               "name": "leading"

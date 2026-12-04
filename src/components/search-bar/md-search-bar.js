@@ -11,7 +11,7 @@ import { CLOSE_SVG } from '../../core/utils.js';
 /* ---- md-search-bar (HTML .x-search: 48px pill, surface-container-high, centered text) ---- */
 class MdSearchBar extends MateElement {
   static formAssociated = true; static delegatesFocus = true;
-  static props = { value: { type: String }, placeholder: { type: String, default: 'Search' }, disabled: { type: Boolean, reflect: true }, name: { type: String, reflect: true }, label: { type: String }, clearable: { type: Boolean, reflect: true, default: true }, alignment: { type: String, reflect: true, default: 'center' }, hasLeadingIcon: { type: Boolean, attribute: 'has-leading-icon', reflect: true }, hasTrailingIcon: { type: Boolean, attribute: 'has-trailing-icon', reflect: true }, size: { type: String, reflect: true }, barHeight: { type: Number, attribute: 'bar-height', default: 0 } };
+  static props = { value: { type: String }, placeholder: { type: String, default: 'Search' }, disabled: { type: Boolean, reflect: true }, name: { type: String, reflect: true }, label: { type: String }, clearable: { type: Boolean, reflect: true, default: true }, alignment: { type: String, reflect: true, default: 'center' }, hasLeadingIcon: { type: Boolean, attribute: 'has-leading-icon', reflect: true }, hasTrailingIcon: { type: Boolean, attribute: 'has-trailing-icon', reflect: true }, hasNavigationIcon: { type: Boolean, attribute: 'has-navigation-icon', reflect: true }, hasActions: { type: Boolean, attribute: 'has-actions', reflect: true }, size: { type: String, reflect: true }, barHeight: { type: Number, attribute: 'bar-height', default: 0 } };
   static styles = css`
 :host{display:flex;width:100%;vertical-align:top;--_h:var(--_hx,var(--md-search-bar-container-height,var(--_hs,48px)))}
 :host([size=xs]){--_hs:40px}:host([size=s]){--_hs:48px}:host([size=m]){--_hs:56px}:host([size=l]){--_hs:64px}:host([size=xl]){--_hs:72px}
@@ -25,17 +25,20 @@ transition:border-radius .32s cubic-bezier(.2,0,0,1),background-color .25s,box-s
 .in::placeholder{color:var(--md-sys-color-on-surface-variant);opacity:1}
 .lead,.trail{display:none;align-items:center;flex:none;color:var(--md-sys-color-on-surface-variant)}
 :host([has-leading-icon]) .lead,:host([has-trailing-icon]) .trail{display:flex}
+.nav,.act{display:none;align-items:center;flex:none;gap:4px;color:var(--md-sys-color-on-surface)}
+:host([has-navigation-icon]) .nav{display:flex;margin-inline-end:8px}:host([has-actions]) .act{display:flex;margin-inline-start:8px}
+.nav ::slotted(*),.act ::slotted(*){--md-icon-size:24px}
 .clear{display:none;width:32px;height:32px;margin-inline-end:-8px;border:0;padding:0;border-radius:50%;background:none;color:var(--md-sys-color-on-surface-variant);cursor:pointer;align-items:center;justify-content:center;flex:none}
 .clear svg{width:20px;height:20px;fill:currentColor}.clear:hover{background:color-mix(in srgb,var(--md-sys-color-on-surface) 8%,transparent)}
 .bar.has .clear{display:inline-flex}:host(:not([clearable])) .clear{display:none!important}
 .in::-webkit-search-cancel-button{display:none}`;
   build() {
-    this.shadowRoot.innerHTML = `<div class="bar" part="container"><span class="lead"><slot name="leading-icon"></slot></span><input class="in" part="input" type="search" enterkeyhint="search" autocomplete="off"><button class="clear" type="button" aria-label="Clear" tabindex="-1">${CLOSE_SVG}</button><span class="trail"><slot name="trailing-icon"></slot></span></div>`;
+    this.shadowRoot.innerHTML = `<span class="nav" part="navigation"><slot name="navigation-icon"></slot></span><div class="bar" part="container"><span class="lead"><slot name="leading-icon"></slot></span><input class="in" part="input" type="search" enterkeyhint="search" autocomplete="off"><button class="clear" type="button" aria-label="Clear" tabindex="-1">${CLOSE_SVG}</button><span class="trail"><slot name="trailing-icon"></slot></span></div><span class="act" part="actions"><slot name="actions"></slot></span>`;
     this._in = this.$('.in'); this._bar = this.$('.bar'); const i = this._in;
     i.addEventListener('input', () => { this._p.value = i.value; this._f(); this._schedule(); }); i.addEventListener('change', e => this.redispatch(e));
     i.addEventListener('keydown', e => { if (e.key === 'Enter') this.emit('search', { bubbles: true, composed: true }); else if (e.key === 'Escape' && this.value) { e.preventDefault(); this.clear(); } });
     this.$('.clear').addEventListener('click', () => { this.clear(); i.focus(); });
-    for (const [n, a] of [['leading-icon', 'hasLeadingIcon'], ['trailing-icon', 'hasTrailingIcon']]) { const s = this.$(`slot[name=${n}]`); const f = () => { this[a] = s.assignedNodes().length > 0; }; s.addEventListener('slotchange', f); f(); }
+    for (const [n, a] of [['leading-icon', 'hasLeadingIcon'], ['trailing-icon', 'hasTrailingIcon'], ['navigation-icon', 'hasNavigationIcon'], ['actions', 'hasActions']]) { const s = this.$(`slot[name=${n}]`); const f = () => { this[a] = s.assignedNodes().length > 0; }; s.addEventListener('slotchange', f); f(); }
     this.bindHold(this._bar, 'hold');
   }
   _f() { this._internals && this._internals.setFormValue(this.disabled ? null : this.value); }

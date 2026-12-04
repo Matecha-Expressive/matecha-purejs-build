@@ -37,6 +37,7 @@ Class `MdAssistChip`, `MdSuggestionChip` — extends `MdChip`
 | `target` | `target` | String |  | ✓ |
 | `download` | `download` | String |  |  |
 | `has-icon` | `hasIcon` | Boolean |  | ✓ |
+| `shape` | `shape` | String |  | ✓ |
 
 **Methods:** `actionHTML()`, `setTabbable()`, `focus()`, `blur()`
 
@@ -61,6 +62,7 @@ Class `MdFilterChip` — extends `MdChip`
 | `target` | `target` | String |  | ✓ |
 | `download` | `download` | String |  |  |
 | `has-icon` | `hasIcon` | Boolean |  | ✓ |
+| `shape` | `shape` | String |  | ✓ |
 | `selected` | `selected` | Boolean |  | ✓ |
 | `removable` | `removable` | Boolean |  | ✓ |
 | `has-selected-icon` | `hasSelectedIcon` | Boolean |  | ✓ |
@@ -90,6 +92,7 @@ Class `MdInputChip` — extends `MdChip`
 | `target` | `target` | String |  | ✓ |
 | `download` | `download` | String |  |  |
 | `has-icon` | `hasIcon` | Boolean |  | ✓ |
+| `shape` | `shape` | String |  | ✓ |
 | `selected` | `selected` | Boolean |  | ✓ |
 | `remove-only` | `removeOnly` | Boolean |  | ✓ |
 | `avatar` | `avatar` | Boolean |  | ✓ |

@@ -29,6 +29,7 @@ overflow:hidden;transition:background-color .2s,transform .3s var(--mate-spring-
 .lead:hover,.clear:hover{background:color-mix(in srgb,currentColor 8%,transparent)}.lead:active,.clear:active{transform:scale(.9)}
 .lead svg,.clear svg{width:24px;height:24px;fill:currentColor;display:block}
 .lead ::slotted(*){--md-icon-size:24px}
+.nav{display:contents}.nav ::slotted(*){--md-icon-size:24px;flex:none;color:var(--md-search-view-icon-color,var(--md-sys-color-on-surface))}
 :host(:not([fullscreen])) .lead{cursor:default}:host(:not([fullscreen])) .lead:hover{background:none}:host(:not([fullscreen])) .lead:active{transform:none}
 .ic-back{display:none}:host([fullscreen]) .ic-back{display:block}:host([fullscreen]) .ic-search{display:none}
 .in{flex:1;min-width:0;height:100%;border:0;margin:0;padding:0 4px;outline:none;background:transparent;color:inherit;font:inherit;letter-spacing:.01em;caret-color:var(--md-sys-color-primary);-webkit-appearance:none;appearance:none}
@@ -45,7 +46,7 @@ overflow:hidden;transition:background-color .2s,transform .3s var(--mate-spring-
 .surface .head>*{opacity:0;transition:opacity .15s ease .05s}.root.on .surface .head>*{opacity:1}
 :host([quick]) .surface *{transition:none!important}`;
   build() {
-    this.shadowRoot.innerHTML = `<div class="root" part="root"><div class="scrim" part="scrim"></div><div class="surface" part="surface" role="dialog" aria-modal="true"><div class="head" part="header"><button class="lead" part="leading" type="button" aria-label="Back"><md-ripple></md-ripple><slot name="leading-icon"><span class="ic-back">${_SV_BACK}</span><span class="ic-search">${_SV_SEARCH}</span></slot></button><input class="in" part="input" type="search" enterkeyhint="search" autocomplete="off" spellcheck="false"><button class="clear" part="clear" type="button" aria-label="Clear"><md-ripple></md-ripple>${CLOSE_SVG}</button><slot name="trailing-icon"></slot></div><div class="divider"></div><div class="body is-empty" part="body"><slot></slot><div class="empty" part="empty"><slot name="empty"></slot></div></div></div></div>`;
+    this.shadowRoot.innerHTML = `<div class="root" part="root"><div class="scrim" part="scrim"></div><div class="surface" part="surface" role="dialog" aria-modal="true"><div class="head" part="header"><span class="nav" part="navigation"><slot name="navigation-icon"></slot></span><button class="lead" part="leading" type="button" aria-label="Back"><md-ripple></md-ripple><slot name="leading-icon"><span class="ic-back">${_SV_BACK}</span><span class="ic-search">${_SV_SEARCH}</span></slot></button><input class="in" part="input" type="search" enterkeyhint="search" autocomplete="off" spellcheck="false"><button class="clear" part="clear" type="button" aria-label="Clear"><md-ripple></md-ripple>${CLOSE_SVG}</button><slot name="trailing-icon"></slot></div><div class="divider"></div><div class="body is-empty" part="body"><slot></slot><div class="empty" part="empty"><slot name="empty"></slot></div></div></div></div>`;
     this._root = this.$('.root'); this._s = this.$('.surface'); this._in = this.$('.in'); this._body = this.$('.body'); this._clear = this.$('.clear'); this._lead = this.$('.lead'); this._shown = false; this._a = null;
     const i = this._in;
     i.addEventListener('input', () => { this._p.value = i.value; this._schedule(); });

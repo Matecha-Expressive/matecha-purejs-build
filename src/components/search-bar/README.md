@@ -27,14 +27,16 @@ Class `MdSearchBar`
 | Attribute | Property | Type | Default | Reflects |
 |---|---|---|---|---|
 | `value` | `value` | String |  |  |
-| `placeholder` | `placeholder` | String | `'Search'` |  |
+| `placeholder` | `placeholder` | String | `"Search"` |  |
 | `disabled` | `disabled` | Boolean |  | ✓ |
 | `name` | `name` | String |  | ✓ |
 | `label` | `label` | String |  |  |
 | `clearable` | `clearable` | Boolean | `true` | ✓ |
-| `alignment` | `alignment` | String | `'center'` | ✓ |
+| `alignment` | `alignment` | String | `"center"` | ✓ |
 | `has-leading-icon` | `hasLeadingIcon` | Boolean |  | ✓ |
 | `has-trailing-icon` | `hasTrailingIcon` | Boolean |  | ✓ |
+| `has-navigation-icon` | `hasNavigationIcon` | Boolean |  | ✓ |
+| `has-actions` | `hasActions` | Boolean |  | ✓ |
 | `size` | `size` | String |  | ✓ |
 | `bar-height` | `barHeight` | Number | `0` |  |
 
@@ -44,9 +46,9 @@ Class `MdSearchBar`
 
 **Events:** `search`, `input`, `clear`
 
-**Slots:** `leading-icon`, `trailing-icon`
+**Slots:** `navigation-icon`, `leading-icon`, `trailing-icon`, `actions`
 
-**CSS parts:** `container`, `input`
+**CSS parts:** `navigation`, `container`, `input`, `actions`
 
 ## CSS custom properties
 

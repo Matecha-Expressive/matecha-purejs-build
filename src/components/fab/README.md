@@ -33,14 +33,14 @@ Class `MdFab`, `MdBrandedFab` — extends `MdButtonBase`, `MdFabBase`
 | `target` | `target` | String |  | ✓ |
 | `trailing-icon` | `trailingIcon` | Boolean |  | ✓ |
 | `has-icon` | `hasIcon` | Boolean |  | ✓ |
-| `type` | `type` | String | `'submit'` | ✓ |
+| `type` | `type` | String | `"submit"` | ✓ |
 | `value` | `value` | String |  | ✓ |
 | `name` | `name` | String |  | ✓ |
 | `toggle` | `toggle` | Boolean |  | ✓ |
 | `selected` | `selected` | Boolean |  | ✓ |
 | `shape` | `shape` | String |  | ✓ |
-| `size` | `size` | String | `'medium'` | ✓ |
-| `variant` | `variant` | String | `'surface'` | ✓ |
+| `size` | `size` | String | `"medium"` | ✓ |
+| `variant` | `variant` | String | `"surface"` | ✓ |
 | `label` | `label` | String |  | ✓ |
 | `lowered` | `lowered` | Boolean |  | ✓ |
 

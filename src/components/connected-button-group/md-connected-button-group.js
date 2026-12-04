@@ -20,6 +20,7 @@ class MdConnectedButton extends MateElement {
 background:var(--md-connected-button-container-color,var(--md-sys-color-surface-container));color:var(--md-connected-button-label-text-color,var(--md-sys-color-on-surface));font:500 13px/20px var(--md-ref-typeface-plain,Inter,sans-serif);border-radius:6px;-webkit-appearance:none;appearance:none;
 transition:padding .38s var(--mate-spring-fast),background-color .25s,color .25s,border-radius .32s cubic-bezier(.2,0,0,1)}
 :host([data-pos=first]) .cb{border-radius:20px 6px 6px 20px}:host([data-pos=last]) .cb{border-radius:6px 20px 20px 6px}:host([data-pos=single]) .cb{border-radius:20px}
+:host([data-vertical]) .cb{width:100%}:host([data-vertical][data-pos=first]) .cb{border-radius:20px 20px 6px 6px}:host([data-vertical][data-pos=last]) .cb{border-radius:6px 6px 20px 20px}:host([data-vertical][data-pos=single]) .cb{border-radius:20px}
 :host([selected]) .cb{background:var(--md-connected-button-selected-container-color,var(--md-sys-color-primary));color:var(--md-connected-button-selected-label-text-color,var(--md-sys-color-on-primary));padding:0 20px;border-radius:20px;--md-ripple-hover-color:var(--md-sys-color-on-primary);--md-ripple-pressed-opacity:0;--md-ripple-pressed-color:var(--md-sys-color-on-primary)}
 .cb.hold{border-radius:10px!important}
 .icon{display:none;align-items:center;justify-content:center;--md-icon-size:20px}:host([has-icon]) .icon{display:inline-flex}.icon ::slotted(*){font-size:20px}
